@@ -1,6 +1,6 @@
 > Every page on christopherabraham.com in one list: SEO services, guides, and anonymized case studies, grouped by section with a one line summary of each.
 >
-> Source: https://christopherabraham.com/sitemap/ · Updated 2026-11-19 · By Christopher Abraham
+> Source: https://christopherabraham.com/sitemap/ · Updated 2026-11-28 · By Christopher Abraham
 
 # Site map
 
@@ -110,6 +110,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Reading the new Google Business Profile performance reports](https://christopherabraham.com/guides/gbp-performance-reports/): Google is testing a rebuilt Performance section for Business Profiles. How to read each new report, Overview first, and what the numbers mean.
 - [Google Business Profile video verification: plan the take before you press record](https://christopherabraham.com/guides/gbp-video-verification/): Passing Google Business Profile video verification the first time: what Google wants on camera for storefronts and service areas, and what to do if it fails.
 - [XML sitemaps that tell the truth](https://christopherabraham.com/guides/xml-sitemaps/): What an XML sitemap should hold in 2026: canonical URLs that answer 200, honest lastmod dates, no priority games, and how I audit one against a crawl.
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/): How I practice SEO: follow Google's published rules to the letter, refuse the shortcuts, build every page to stand on its own, and keep what I build.
 - [How to choose the next SEO fix when developer time is scarce](https://christopherabraham.com/guides/prioritize-seo-work/): Choose the next SEO task using business value, affected pages, evidence, dependencies, and effort, then keep a clear record of what shipped and what changed.
 - [Service-area businesses on Google Business Profile](https://christopherabraham.com/guides/service-area-business/): How a business that travels to customers should set up its Google Business Profile: removing the address, choosing service areas, and the phone number.
 - [Black Friday sale pages that keep their rankings](https://christopherabraham.com/guides/black-friday-pages/): Build one Black Friday URL and reuse it every year: what Google advises for sale pages, when to publish, what to do in January, and how to track the results.
@@ -163,4 +164,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [llm.txt](https://christopherabraham.com/llm.txt): the same summary as llms.txt, at the other common address.
 - [robots.txt](https://christopherabraham.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
 
-Updated November 19, 2026
+Updated November 28, 2026

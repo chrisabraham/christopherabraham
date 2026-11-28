@@ -97,6 +97,8 @@ SERVICE_GROUPS[1][1].append("services/ai-visibility/")
 
 # Additional guide, October 24, 2026, written by Claude Code.
 FILES += ["guides/xml-sitemaps"]
+# Additional guide, November 28, 2026.
+FILES += ["guides/complete-compliance"]
 
 FILES += ["guides/prioritize-seo-work"]
 

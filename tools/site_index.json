@@ -1399,7 +1399,8 @@
   "black hat SEO": {
    "kind": "topic",
    "pages": [
-    "guides/seo-advice-to-refuse"
+    "guides/seo-advice-to-refuse",
+    "guides/complete-compliance"
    ],
    "subs": {},
    "see": [],
@@ -3620,7 +3621,8 @@
     "guides/update-recovery-2026",
     "guides/ai-content-seo",
     "guides/disavow-links",
-    "guides/why-google-wont-index-your-site"
+    "guides/why-google-wont-index-your-site",
+    "guides/complete-compliance"
    ],
    "subs": {
     "scaled content abuse": [
@@ -4469,7 +4471,8 @@
   "keyword stuffing": {
    "kind": "topic",
    "pages": [
-    "guides/meta-keywords"
+    "guides/meta-keywords",
+    "guides/complete-compliance"
    ],
    "subs": {},
    "see": [],
@@ -4601,7 +4604,8 @@
     "guides/hiring-an-seo",
     "guides/earned-mentions",
     "guides/buying-backlinks",
-    "guides/disavow-links"
+    "guides/disavow-links",
+    "guides/complete-compliance"
    ],
    "subs": {},
    "see": [
@@ -6270,7 +6274,8 @@
    "pages": [
     "case-studies/card-price-index",
     "guides/why-google-wont-index-your-site",
-    "services/indexing-audit"
+    "services/indexing-audit",
+    "guides/complete-compliance"
    ],
    "subs": {},
    "see": [],
@@ -6855,7 +6860,8 @@
     "guides/update-recovery-2026",
     "guides/ai-content-seo",
     "guides/glossary",
-    "guides/why-google-wont-index-your-site"
+    "guides/why-google-wont-index-your-site",
+    "guides/complete-compliance"
    ],
    "subs": {},
    "see": [],
@@ -7060,7 +7066,8 @@
   "search tactics to refuse": {
    "kind": "topic",
    "pages": [
-    "guides/seo-advice-to-refuse"
+    "guides/seo-advice-to-refuse",
+    "guides/complete-compliance"
    ],
    "subs": {},
    "see": [],
@@ -8869,6 +8876,17 @@
    ],
    "main": []
   },
+  "white hat SEO": {
+   "kind": "topic",
+   "pages": [
+    "guides/complete-compliance"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/complete-compliance"
+   ]
+  },
   "white label services": {
    "kind": "topic",
    "pages": [
@@ -9280,6 +9298,7 @@
   "guides/out-of-stock-products",
   "metanoia",
   "services/gbp-reinstatement",
-  "services/github-pages-website"
+  "services/github-pages-website",
+  "guides/complete-compliance"
  ]
 }

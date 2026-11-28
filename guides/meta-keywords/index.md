@@ -74,9 +74,9 @@ For the elements that do carry weight, see [on-page SEO](https://christopherabra
 
 More guides on content, titles, and earned links:
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/)
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 - [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
 - [Will Google penalize AI-written content? What Google actually says](https://christopherabraham.com/guides/ai-content-seo/)
-- [Topic clusters for AI search, without your pages competing with each other](https://christopherabraham.com/guides/topic-clusters/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)

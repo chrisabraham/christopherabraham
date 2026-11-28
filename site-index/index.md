@@ -1,10 +1,10 @@
 > A back of the book index to christopherabraham.com: every person, tool, platform, and SEO problem the pages cover, listed A to Z with links to each page.
 >
-> Source: https://christopherabraham.com/site-index/ · Updated 2026-11-19 · By Christopher Abraham
+> Source: https://christopherabraham.com/site-index/ · Updated 2026-11-28 · By Christopher Abraham
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 678 headings across 134 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 679 headings across 135 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -245,7 +245,7 @@ People are listed surname first. Cross-references point to related headings. For
   - after the sale, [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
   - one permanent URL, [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
 
-- black hat SEO, [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
+- black hat SEO, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
 - blogger outreach, [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [About](https://christopherabraham.com/about/)
 - Bolt, [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/)
 - book launch websites, **[Launch Site](https://christopherabraham.com/services/launch-site/)**
@@ -570,7 +570,7 @@ People are listed surname first. Cross-references point to related headings. For
   - users, owners, and verification tokens, [Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)
 
 - Google SEO Starter Guide, [WordPress SEO 101](https://christopherabraham.com/guides/wordpress-seo-101/), [Near Duplicates and H1s](https://christopherabraham.com/guides/near-duplicates-and-h1s/)
-- Google spam policies, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
+- Google spam policies, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
   - expired domain abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/)
   - manipulating AI answers, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/)
   - scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/)
@@ -711,7 +711,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Kent, Alan (Google Search Relations), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
 - keyword cannibalization, [Topic Clusters](https://christopherabraham.com/guides/topic-clusters/)
 - keyword research, [On-Page SEO](https://christopherabraham.com/services/on-page-seo/), [SEO Coaching](https://christopherabraham.com/services/seo-coaching/)
-- keyword stuffing, [Meta Keywords](https://christopherabraham.com/guides/meta-keywords/)
+- keyword stuffing, [Meta Keywords](https://christopherabraham.com/guides/meta-keywords/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/)
 - Knowledge Graph, [Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)
 - known unknowns, [Screaming Frog Licence](https://christopherabraham.com/guides/screaming-frog-licence/)
 - Krayev, Sergey, [Client Reviews](https://christopherabraham.com/about/reviews/)
@@ -735,7 +735,7 @@ People are listed surname first. Cross-references point to related headings. For
   - Agentic Browsing category, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/)
 
 - Linderholm, Owen, [Client Reviews](https://christopherabraham.com/about/reviews/)
-- link building, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/). *See also* [backlinks, buying](https://christopherabraham.com/site-index/#ix-backlinks-buying)
+- link building, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/). *See also* [backlinks, buying](https://christopherabraham.com/site-index/#ix-backlinks-buying)
 - LinkedIn, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), [About](https://christopherabraham.com/about/), [Editorial Policy](https://christopherabraham.com/about/editorial-policy/)
 - LinkedIn Post Inspector, [Social Share Cards](https://christopherabraham.com/guides/social-share-cards/)
 - Liquid, [Skills and Proof](https://christopherabraham.com/about/skills/)
@@ -957,7 +957,7 @@ People are listed surname first. Cross-references point to related headings. For
 - product availability, **[Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/)**
 - product feeds, **[Merchant Center Free Listings](https://christopherabraham.com/guides/merchant-center-free-listings/)**, [Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [AI Shopping Readiness](https://christopherabraham.com/services/ai-shopping-readiness/)
 - Products, [Products](https://christopherabraham.com/products/)
-- programmatic SEO, **[Card Price Index](https://christopherabraham.com/case-studies/card-price-index/)**, [Indexing Audit](https://christopherabraham.com/services/indexing-audit/), **[Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)**
+- programmatic SEO, **[Card Price Index](https://christopherabraham.com/case-studies/card-price-index/)**, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Indexing Audit](https://christopherabraham.com/services/indexing-audit/), **[Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)**
 - prompt sets, [AI Search](https://christopherabraham.com/services/ai-search/), [SEO Retainer](https://christopherabraham.com/services/seo-retainer/)
 - Proxima (later Proxicom), [About](https://christopherabraham.com/about/)
 - pull requests, [Home](https://christopherabraham.com/), [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [Schema](https://christopherabraham.com/services/schema/), **[SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)**, [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)
@@ -1033,7 +1033,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Salt Lake (Honolulu neighborhood), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), [About Page for AI](https://christopherabraham.com/guides/about-page-ai/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - sameAs links, [AI Search](https://christopherabraham.com/services/ai-search/), [Schema](https://christopherabraham.com/services/schema/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), **[Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)**, [Third-Party Proof](https://christopherabraham.com/guides/third-party-proof/), [Lapsed Domains](https://christopherabraham.com/guides/lapsed-domains/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/)
 - Sanity, [Services](https://christopherabraham.com/services/), [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), **[Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)**
-- scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Glossary](https://christopherabraham.com/guides/glossary/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
+- scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Glossary](https://christopherabraham.com/guides/glossary/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
 - schema markup, [AI visibility](https://christopherabraham.com/services/ai-visibility/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [Client Reviews](https://christopherabraham.com/about/reviews/). *See also* [structured data](https://christopherabraham.com/site-index/#ix-structured-data)
 - Schema.org, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
 - Schema.org validator, [Schema](https://christopherabraham.com/services/schema/), [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
@@ -1061,7 +1061,7 @@ People are listed surname first. Cross-references point to related headings. For
 - search everywhere optimization, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - Search performance reporting, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - Search Status Dashboard, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
-- search tactics to refuse, [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
+- search tactics to refuse, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
 - Seasonal local SEO, **[Seasonal Local SEO](https://christopherabraham.com/guides/seasonal-local-seo/)**
 - seasonal retail, **[Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)**
 - seasonality, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/), [Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)
@@ -1324,6 +1324,7 @@ People are listed surname first. Cross-references point to related headings. For
 - website inquiry testing, [Website inquiry audit](https://christopherabraham.com/services/inquiry-path-audit/), **[Test website inquiries](https://christopherabraham.com/guides/test-website-inquiries/)**
 - website ownership, **[GitHub Pages Website](https://christopherabraham.com/services/github-pages-website/)**
 - Whisper, [Shrink Video for Transcription](https://christopherabraham.com/guides/shrink-video-for-transcription/). *See also* [transcription](https://christopherabraham.com/site-index/#ix-transcription)
+- white hat SEO, **[Complete Compliance](https://christopherabraham.com/guides/complete-compliance/)**
 - white label services, [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Glossary](https://christopherabraham.com/guides/glossary/)
 - Wikidata, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Wikipedia, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Client Reviews](https://christopherabraham.com/about/reviews/)
@@ -1380,4 +1381,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
-Updated November 19, 2026
+Updated November 28, 2026

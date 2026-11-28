@@ -46,7 +46,7 @@ More guides on content, titles, and earned links:
 - [I turn down backlink work. Here's the one agency I recommend instead](https://christopherabraham.com/guides/buying-backlinks/)
 - [Meta keywords in 2026: ignored, mostly harmless, used honestly](https://christopherabraham.com/guides/meta-keywords/)
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/)
-- [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)

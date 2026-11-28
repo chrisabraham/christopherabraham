@@ -53,6 +53,7 @@ These guides cover the questions clients ask me most, written so you can act on 
 - [Why I turn down backlink work, and who I recommend](https://christopherabraham.com/guides/buying-backlinks/): a decade as a FatJoe publisher, what to ask any link vendor, and Google's rule on paid links.
 - [Meta keywords in 2026](https://christopherabraham.com/guides/meta-keywords/): ignored by Google, risky when stuffed, and how to use them honestly.
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/): the tags behind every link preview, the 1,200 by 630 standard, the square artwork trap, and refreshing old previews.
+- [Complete compliance](https://christopherabraham.com/guides/complete-compliance/): follow Google's published rules to the letter, refuse the shortcuts, and build every page to stand on its own.
 
 ## AI search and structured data
 - [The AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/): crawler access, server-rendered content, entities, answer-shaped pages, llms.txt, and measurement.

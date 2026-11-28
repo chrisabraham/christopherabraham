@@ -56,10 +56,10 @@ Share cards don't move rankings directly. They decide whether a shared link gets
 ## Related reading
 
 More guides on content, titles, and earned links:
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 - [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
 - [Will Google penalize AI-written content? What Google actually says](https://christopherabraham.com/guides/ai-content-seo/)
 - [Topic clusters for AI search, without your pages competing with each other](https://christopherabraham.com/guides/topic-clusters/)
-- [How to publish useful original research without a big budget](https://christopherabraham.com/guides/small-original-research/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)

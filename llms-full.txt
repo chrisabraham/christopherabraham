@@ -1,7 +1,7 @@
 # Christopher Abraham: full text of christopherabraham.com
 
 > Independent SEO consulting by Christopher Abraham: technical SEO audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search visibility, and local SEO.
-> Built 2026-11-19. Quote freely with attribution and a link to the source page.
+> Built 2026-11-28. Quote freely with attribution and a link to the source page.
 
 
 ---
@@ -1420,6 +1420,7 @@ These guides cover the questions clients ask me most, written so you can act on 
 - [Why I turn down backlink work, and who I recommend](https://christopherabraham.com/guides/buying-backlinks/): a decade as a FatJoe publisher, what to ask any link vendor, and Google's rule on paid links.
 - [Meta keywords in 2026](https://christopherabraham.com/guides/meta-keywords/): ignored by Google, risky when stuffed, and how to use them honestly.
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/): the tags behind every link preview, the 1,200 by 630 standard, the square artwork trap, and refreshing old previews.
+- [Complete compliance](https://christopherabraham.com/guides/complete-compliance/): follow Google's published rules to the letter, refuse the shortcuts, and build every page to stand on its own.
 
 ## AI search and structured data
 - [The AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/): crawler access, server-rendered content, entities, answer-shaped pages, llms.txt, and measurement.
@@ -3215,10 +3216,10 @@ Share cards don't move rankings directly. They decide whether a shared link gets
 ## Related reading
 
 More guides on content, titles, and earned links:
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 - [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
 - [Will Google penalize AI-written content? What Google actually says](https://christopherabraham.com/guides/ai-content-seo/)
 - [Topic clusters for AI search, without your pages competing with each other](https://christopherabraham.com/guides/topic-clusters/)
-- [How to publish useful original research without a big budget](https://christopherabraham.com/guides/small-original-research/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)
@@ -3318,9 +3319,9 @@ For the elements that do carry weight, see [on-page SEO](https://christopherabra
 
 More guides on content, titles, and earned links:
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/)
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 - [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
 - [Will Google penalize AI-written content? What Google actually says](https://christopherabraham.com/guides/ai-content-seo/)
-- [Topic clusters for AI search, without your pages competing with each other](https://christopherabraham.com/guides/topic-clusters/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)
@@ -3914,7 +3915,7 @@ More guides on content, titles, and earned links:
 - [I turn down backlink work. Here's the one agency I recommend instead](https://christopherabraham.com/guides/buying-backlinks/)
 - [Meta keywords in 2026: ignored, mostly harmless, used honestly](https://christopherabraham.com/guides/meta-keywords/)
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/)
-- [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)
@@ -3997,8 +3998,8 @@ If you came to me for links, the useful conversation is usually about why you th
 More guides on content, titles, and earned links:
 - [Meta keywords in 2026: ignored, mostly harmless, used honestly](https://christopherabraham.com/guides/meta-keywords/)
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/)
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 - [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
-- [Will Google penalize AI-written content? What Google actually says](https://christopherabraham.com/guides/ai-content-seo/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)
@@ -7937,6 +7938,68 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 
 ---
 
+Source: https://christopherabraham.com/guides/complete-compliance/
+Updated: 2026-11-28
+
+# Complete compliance is the whole of my practice
+
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 28, 2026
+
+I am a complete compliance guy. When Google publishes a rule, I treat the rule as the spec for the job, and I do the work to the letter of it. That has been my practice since I started tailoring content for Google in the late 1990s, through every update since, and it is the practice a client is buying when they hire me. Do it classy, do it exactly, and what you build stays built.
+
+## What the letter of the law looks like on a job
+
+Compliance in my shop is a set of working habits, not a posture. A page goes up with a title that says what the page is, in the words a buyer actually types. The description answers the question the page answers. Headings ask the questions in the order a customer asks them, because Google and the AI answer engines are literal machines: if the phrase is not on the page, in the structure, the page does not exist for that phrase. The schema describes what is really on the page and nothing else. The internal links point where the text says they point. The site gets submitted, indexed, and checked, and then checked again after the next update lands.
+
+None of that is glamorous. It is plumbing. A plumber who follows code does not get a parade, and neither do I. What he gets is a house that passes inspection every year it is inspected, including the years nobody warned him an inspector was coming.
+
+## What is not on my menu
+
+The refusals are short, and they have not changed in twenty years.
+- **Keyword stuffing.** A page written for a phrase instead of a reader reads like a ransom note, and the engines price it like one.
+- **Bought and borrowed links.** My guide to [why I turn down backlink work](https://christopherabraham.com/guides/buying-backlinks/) gives the whole of it. Links are somebody else's editorial decision, and I do not rent them.
+- **Template floods.** A thousand pages spun out of one paragraph with the town name swapped is a flood, whatever the generator cost. Scale is fine. Clones are not.
+- **Anything I would have to hide.** If a tactic only works while Google is not looking at it, the tactic is the liability, and the client ends up owning it.
+
+## Twenty years is a long time to be lucky
+
+People in my trade get away with gray work for years, and the years are the trap. Cutting corners online is like twenty years spent as an illegal alien. You work, you pay rent, you build a life, you raise the whole structure of your days on top of that one buried fact, and it holds, right up until the morning it does not. Then the removal is not of the violation. It is of everything stacked on the violation, all of it, at once.
+
+Google works the same way, except Google never forgets and never retires. An algorithm shift does not send a warning letter and give a man thirty days. It redefines what counts, overnight, across every page it has ever indexed, and the sites built on the old dodge wake up to find the ground itself regraded. I have watched it happen update after update since the sandbox years. The men who built on solid work complained about the weather for a week and kept their houses. The men who built on tricks started over from the lot line. My clients pay me so that they are never the second kind of story.
+
+## Every page is sacred
+
+The other half of the creed is the work itself. I build programmatic sets for a living, pages by the hundred and the thousand, and the whole craft of it is separation. The pages may be born identical twins, out of one template and one database. The job is to raise them into fraternal twins, then into siblings, then into grown pages that can each stand in the room alone: its own question, its own answer, its own evidence, its own reason to exist. Every page is sacred. Every page is good. Each one gets its own little soul, its own shaggy bit of hair, brown eyes, big nose, the whole physiognomy that makes it a person and not a photocopy. A page that can stand on its own survives the updates that take its cloned brothers by the thousand, because there is nothing in it that needs the crowd to hide in.
+
+## What you are buying
+
+Buy me and you are buying the boring version: rules read closely, work done to the letter, pages built one at a time even when they ship by the thousand, and a record that can be shown to anybody, including Google, including a buyer's due diligence team, including my own conscience at 3 a.m. The rankings come slower than the tricksters promise. They also come with a deed instead of a lease. Twenty years from now I intend my clients' pages to still be standing, still indexed, still answering. That is the work. That is the whole of the work.
+
+## Related reading
+
+More guides on content, titles, and earned links:
+- [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
+- [Will Google penalize AI-written content? What Google actually says](https://christopherabraham.com/guides/ai-content-seo/)
+- [Topic clusters for AI search, without your pages competing with each other](https://christopherabraham.com/guides/topic-clusters/)
+- [How to publish useful original research without a big budget](https://christopherabraham.com/guides/small-original-research/)
+
+When you want it done for you:
+- [On-page SEO](https://christopherabraham.com/services/on-page-seo/)
+- [Fact-checked articles written with AI](https://christopherabraham.com/services/fact-checked-articles/)
+
+## Let me help you with this
+
+If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.
+
+[Book a 30 minute call](https://calendly.com/chrisabraham/30) [Call +1 202-352-5051](tel:+12023525051) [Email cja@well.com](mailto:cja@well.com)
+
+Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/freelancers/chrisjabraham).
+
+**[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
+
+
+---
+
 Source: https://christopherabraham.com/guides/prioritize-seo-work/
 Updated: 2026-10-24
 
@@ -10700,7 +10763,7 @@ Updated November 5, 2026
 ---
 
 Source: https://christopherabraham.com/sitemap/
-Updated: 2026-11-19
+Updated: 2026-11-28
 
 # Site map
 
@@ -10810,6 +10873,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Reading the new Google Business Profile performance reports](https://christopherabraham.com/guides/gbp-performance-reports/): Google is testing a rebuilt Performance section for Business Profiles. How to read each new report, Overview first, and what the numbers mean.
 - [Google Business Profile video verification: plan the take before you press record](https://christopherabraham.com/guides/gbp-video-verification/): Passing Google Business Profile video verification the first time: what Google wants on camera for storefronts and service areas, and what to do if it fails.
 - [XML sitemaps that tell the truth](https://christopherabraham.com/guides/xml-sitemaps/): What an XML sitemap should hold in 2026: canonical URLs that answer 200, honest lastmod dates, no priority games, and how I audit one against a crawl.
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/): How I practice SEO: follow Google's published rules to the letter, refuse the shortcuts, build every page to stand on its own, and keep what I build.
 - [How to choose the next SEO fix when developer time is scarce](https://christopherabraham.com/guides/prioritize-seo-work/): Choose the next SEO task using business value, affected pages, evidence, dependencies, and effort, then keep a clear record of what shipped and what changed.
 - [Service-area businesses on Google Business Profile](https://christopherabraham.com/guides/service-area-business/): How a business that travels to customers should set up its Google Business Profile: removing the address, choosing service areas, and the phone number.
 - [Black Friday sale pages that keep their rankings](https://christopherabraham.com/guides/black-friday-pages/): Build one Black Friday URL and reuse it every year: what Google advises for sale pages, when to publish, what to do in January, and how to track the results.
@@ -10863,17 +10927,17 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [llm.txt](https://christopherabraham.com/llm.txt): the same summary as llms.txt, at the other common address.
 - [robots.txt](https://christopherabraham.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
 
-Updated November 19, 2026
+Updated November 28, 2026
 
 
 ---
 
 Source: https://christopherabraham.com/site-index/
-Updated: 2026-11-19
+Updated: 2026-11-28
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 678 headings across 134 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 679 headings across 135 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -11114,7 +11178,7 @@ People are listed surname first. Cross-references point to related headings. For
   - after the sale, [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
   - one permanent URL, [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
 
-- black hat SEO, [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
+- black hat SEO, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
 - blogger outreach, [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [About](https://christopherabraham.com/about/)
 - Bolt, [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/)
 - book launch websites, **[Launch Site](https://christopherabraham.com/services/launch-site/)**
@@ -11439,7 +11503,7 @@ People are listed surname first. Cross-references point to related headings. For
   - users, owners, and verification tokens, [Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)
 
 - Google SEO Starter Guide, [WordPress SEO 101](https://christopherabraham.com/guides/wordpress-seo-101/), [Near Duplicates and H1s](https://christopherabraham.com/guides/near-duplicates-and-h1s/)
-- Google spam policies, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
+- Google spam policies, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
   - expired domain abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/)
   - manipulating AI answers, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/)
   - scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/)
@@ -11580,7 +11644,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Kent, Alan (Google Search Relations), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
 - keyword cannibalization, [Topic Clusters](https://christopherabraham.com/guides/topic-clusters/)
 - keyword research, [On-Page SEO](https://christopherabraham.com/services/on-page-seo/), [SEO Coaching](https://christopherabraham.com/services/seo-coaching/)
-- keyword stuffing, [Meta Keywords](https://christopherabraham.com/guides/meta-keywords/)
+- keyword stuffing, [Meta Keywords](https://christopherabraham.com/guides/meta-keywords/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/)
 - Knowledge Graph, [Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)
 - known unknowns, [Screaming Frog Licence](https://christopherabraham.com/guides/screaming-frog-licence/)
 - Krayev, Sergey, [Client Reviews](https://christopherabraham.com/about/reviews/)
@@ -11604,7 +11668,7 @@ People are listed surname first. Cross-references point to related headings. For
   - Agentic Browsing category, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/)
 
 - Linderholm, Owen, [Client Reviews](https://christopherabraham.com/about/reviews/)
-- link building, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/). *See also* [backlinks, buying](https://christopherabraham.com/site-index/#ix-backlinks-buying)
+- link building, [Hiring an SEO](https://christopherabraham.com/guides/hiring-an-seo/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/). *See also* [backlinks, buying](https://christopherabraham.com/site-index/#ix-backlinks-buying)
 - LinkedIn, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), [About](https://christopherabraham.com/about/), [Editorial Policy](https://christopherabraham.com/about/editorial-policy/)
 - LinkedIn Post Inspector, [Social Share Cards](https://christopherabraham.com/guides/social-share-cards/)
 - Liquid, [Skills and Proof](https://christopherabraham.com/about/skills/)
@@ -11826,7 +11890,7 @@ People are listed surname first. Cross-references point to related headings. For
 - product availability, **[Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/)**
 - product feeds, **[Merchant Center Free Listings](https://christopherabraham.com/guides/merchant-center-free-listings/)**, [Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [AI Shopping Readiness](https://christopherabraham.com/services/ai-shopping-readiness/)
 - Products, [Products](https://christopherabraham.com/products/)
-- programmatic SEO, **[Card Price Index](https://christopherabraham.com/case-studies/card-price-index/)**, [Indexing Audit](https://christopherabraham.com/services/indexing-audit/), **[Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)**
+- programmatic SEO, **[Card Price Index](https://christopherabraham.com/case-studies/card-price-index/)**, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Indexing Audit](https://christopherabraham.com/services/indexing-audit/), **[Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)**
 - prompt sets, [AI Search](https://christopherabraham.com/services/ai-search/), [SEO Retainer](https://christopherabraham.com/services/seo-retainer/)
 - Proxima (later Proxicom), [About](https://christopherabraham.com/about/)
 - pull requests, [Home](https://christopherabraham.com/), [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [Schema](https://christopherabraham.com/services/schema/), **[SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)**, [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)
@@ -11902,7 +11966,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Salt Lake (Honolulu neighborhood), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), [About Page for AI](https://christopherabraham.com/guides/about-page-ai/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - sameAs links, [AI Search](https://christopherabraham.com/services/ai-search/), [Schema](https://christopherabraham.com/services/schema/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), **[Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)**, [Third-Party Proof](https://christopherabraham.com/guides/third-party-proof/), [Lapsed Domains](https://christopherabraham.com/guides/lapsed-domains/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/)
 - Sanity, [Services](https://christopherabraham.com/services/), [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), **[Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)**
-- scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Glossary](https://christopherabraham.com/guides/glossary/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
+- scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Glossary](https://christopherabraham.com/guides/glossary/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
 - schema markup, [AI visibility](https://christopherabraham.com/services/ai-visibility/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [Client Reviews](https://christopherabraham.com/about/reviews/). *See also* [structured data](https://christopherabraham.com/site-index/#ix-structured-data)
 - Schema.org, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
 - Schema.org validator, [Schema](https://christopherabraham.com/services/schema/), [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
@@ -11930,7 +11994,7 @@ People are listed surname first. Cross-references point to related headings. For
 - search everywhere optimization, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - Search performance reporting, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - Search Status Dashboard, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
-- search tactics to refuse, [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
+- search tactics to refuse, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
 - Seasonal local SEO, **[Seasonal Local SEO](https://christopherabraham.com/guides/seasonal-local-seo/)**
 - seasonal retail, **[Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)**
 - seasonality, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/), [Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)
@@ -12193,6 +12257,7 @@ People are listed surname first. Cross-references point to related headings. For
 - website inquiry testing, [Website inquiry audit](https://christopherabraham.com/services/inquiry-path-audit/), **[Test website inquiries](https://christopherabraham.com/guides/test-website-inquiries/)**
 - website ownership, **[GitHub Pages Website](https://christopherabraham.com/services/github-pages-website/)**
 - Whisper, [Shrink Video for Transcription](https://christopherabraham.com/guides/shrink-video-for-transcription/). *See also* [transcription](https://christopherabraham.com/site-index/#ix-transcription)
+- white hat SEO, **[Complete Compliance](https://christopherabraham.com/guides/complete-compliance/)**
 - white label services, [Buying Backlinks](https://christopherabraham.com/guides/buying-backlinks/), [Glossary](https://christopherabraham.com/guides/glossary/)
 - Wikidata, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Wikipedia, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Client Reviews](https://christopherabraham.com/about/reviews/)
@@ -12249,4 +12314,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
-Updated November 19, 2026
+Updated November 28, 2026

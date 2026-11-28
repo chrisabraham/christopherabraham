@@ -57,8 +57,8 @@ If you came to me for links, the useful conversation is usually about why you th
 More guides on content, titles, and earned links:
 - [Meta keywords in 2026: ignored, mostly harmless, used honestly](https://christopherabraham.com/guides/meta-keywords/)
 - [Social share cards: Open Graph tags and images that fit](https://christopherabraham.com/guides/social-share-cards/)
+- [Complete compliance is the whole of my practice](https://christopherabraham.com/guides/complete-compliance/)
 - [When to keep your brand name in your page titles, and when to let it go](https://christopherabraham.com/guides/brand-name-in-titles/)
-- [Will Google penalize AI-written content? What Google actually says](https://christopherabraham.com/guides/ai-content-seo/)
 
 When you want it done for you:
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/)
