@@ -22,6 +22,12 @@ The refusals are short, and they have not changed in twenty years.
 - **Template floods.** A thousand pages spun out of one paragraph with the town name swapped is a flood, whatever the generator cost. Scale is fine. Clones are not.
 - **Anything I would have to hide.** If a tactic only works while Google is not looking at it, the tactic is the liability, and the client ends up owning it.
 
+## In the land of the blind
+
+Everybody in this trade is trying to take advantage. Everybody hires a shyster, everybody sells snake oil, everybody tries to be goofy with SEO—machine automation, keyword stuffing, every sneaky thing in the catalog. When the whole field games the system, the gaming stops being an advantage. It becomes the baseline, and the baseline is invisible.
+
+In the land of the blind, the one-eyed man is king. A practitioner who is completely compliant—a Boy Scout, a choir boy, the one who does everything by the book—stands out precisely because nobody else will. I believe the indexes appreciate that, and I believe Google respects it. Google has spent more than a decade on E-E-A-T: experience, expertise, authoritativeness, and trust, rated page by page by human beings reading for exactly the signals a shortcut cannot fake. Compliance is not just the safe way to work. In a field of snakes, it is the notable way—the one that can be seen.
+
 ## Twenty years is a long time to be lucky
 
 People in my trade get away with gray work for years, and the years are the trap. Cutting corners online is like twenty years spent as an illegal alien. You work, you pay rent, you build a life, you raise the whole structure of your days on top of that one buried fact, and it holds, right up until the morning it does not. Then the removal is not of the violation. It is of everything stacked on the violation, all of it, at once.
