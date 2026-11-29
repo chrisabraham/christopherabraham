@@ -12,7 +12,7 @@ llms.txt is a plain Markdown file at the root of a website that tells language m
 
 A web page is built for browsers: navigation, footers, scripts, styling. A language model reading it has to dig the content out of all that. llms.txt offers a shortcut: a short, clean summary of the site, with links to the pages that matter, ideally pointing at Markdown versions that contain nothing but content.
 
-Be realistic about its reach. No major search engine has said it uses llms.txt for ranking, and AI crawlers still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.
+Be realistic about its reach. Google has said the quiet part in writing: Google Search does not use llms.txt, and no major search engine has said it uses the file for ranking. AI crawlers still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.
 
 ## The format
 

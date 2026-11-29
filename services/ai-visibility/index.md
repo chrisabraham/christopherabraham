@@ -20,7 +20,7 @@ I run the searches that bring you business through Google AI Overviews, ChatGPT,
 
 The sprint repairs what the audit finds, in two layers.
 - The technical base: a full crawl, a Search Console review, titles and meta descriptions, and broken links and redirects.
-- The claim layer: entity schema with sameAs links, an llms.txt file, one canonical page that explains what the business is, and FAQ markup, so an assistant has something precise to quote.
+- The claim layer: entity schema with sameAs links, an llms.txt file, one canonical page that explains what the business is, and FAQ markup, so an assistant has something precise to quote. Each piece does its own job, stated plainly: schema keeps the entity record consistent and earns rich-result eligibility—Google states no special schema is required for its AI features; llms.txt serves the assistants and agents that read it, and Google Search does not use it; the canonical page and the FAQ content are the record answers are built from.
 
 Changes I can make directly, I make. Anything inside your developer's codebase reaches them as a ticket with the exact change and a way to check it, the same way I work on [release QA](https://christopherabraham.com/services/seo-release-qa/). The sprint is scoped and priced in conversation, once the audit shows what needs doing: [book a thirty minute call](https://calendly.com/chrisabraham/30) to talk it through.
 
