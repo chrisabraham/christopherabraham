@@ -5500,7 +5500,7 @@ https://news.example/sponsored/old-placement.html&lt;/code&gt;&lt;/pre&gt;
 
 &lt;h2&gt;What it's for&lt;/h2&gt;
 &lt;p&gt;A web page is built for browsers: navigation, footers, scripts, styling. A language model reading it has to dig the content out of all that. llms.txt offers a shortcut: a short, clean summary of the site, with links to the pages that matter, ideally pointing at Markdown versions that contain nothing but content.&lt;/p&gt;
-&lt;p&gt;Be realistic about its reach. No major search engine has said it uses llms.txt for ranking, and AI crawlers still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.&lt;/p&gt;
+&lt;p&gt;Be realistic about its reach. Google has said the quiet part in writing: Google Search does not use llms.txt, and no major search engine has said it uses the file for ranking. AI crawlers still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.&lt;/p&gt;
 
 &lt;h2&gt;The format&lt;/h2&gt;
 &lt;p&gt;The proposal defines a simple structure:&lt;/p&gt;
