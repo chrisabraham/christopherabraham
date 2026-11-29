@@ -100,6 +100,9 @@ FILES += ["guides/xml-sitemaps"]
 # Additional guide, November 28, 2026.
 FILES += ["guides/complete-compliance"]
 
+# Additional guide, November 29, 2026.
+FILES += ["guides/missing-from-ai-overviews"]
+
 FILES += ["guides/prioritize-seo-work"]
 
 # Five guides and three services, October 26, 2026, written by Claude Code.

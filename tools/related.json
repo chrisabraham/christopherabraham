@@ -110,7 +110,8 @@
     "llms-txt",
     "small-business-schema",
     "reddit-ai-answers",
-    "ai-mode-bookings"
+    "ai-mode-bookings",
+    "missing-from-ai-overviews"
    ],
    "services": [
     "ai-search",

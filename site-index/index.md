@@ -4,7 +4,7 @@
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 679 headings across 135 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 681 headings across 136 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -142,7 +142,7 @@ People are listed surname first. Cross-references point to related headings. For
   - restaurants, [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/)
   - testing, [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/)
 
-- AI Overviews, [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/). *See also* [Google AI Overviews](https://christopherabraham.com/site-index/#ix-google-ai-overviews)
+- AI Overviews, [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), **[Missing From AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)**. *See also* [Google AI Overviews](https://christopherabraham.com/site-index/#ix-google-ai-overviews)
   - share of commercial searches, [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/)
 
 - AI search, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), **[AI Search](https://christopherabraham.com/services/ai-search/)**, [SEO Retainer](https://christopherabraham.com/services/seo-retainer/), [AI catnip](https://christopherabraham.com/guides/ai-catnip/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), [Recruiting Answers](https://christopherabraham.com/case-studies/recruiting-answers/), [AI Visibility Baseline](https://christopherabraham.com/case-studies/ai-visibility-baseline/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [SEO Coaching](https://christopherabraham.com/services/seo-coaching/). *See also* [AI answers, correcting](https://christopherabraham.com/site-index/#ix-ai-answers-correcting); [share of voice, AI](https://christopherabraham.com/site-index/#ix-share-of-voice-ai)
@@ -588,7 +588,7 @@ People are listed surname first. Cross-references point to related headings. For
   - does not scroll, [Scroll-Gated Products](https://christopherabraham.com/case-studies/scroll-gated-products/)
   - never clicks Accept, [Consent Banner](https://christopherabraham.com/case-studies/consent-banner/)
 
-- Google-Extended, [AI Search](https://christopherabraham.com/services/ai-search/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Glossary](https://christopherabraham.com/guides/glossary/)
+- Google-Extended, [AI Search](https://christopherabraham.com/services/ai-search/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Glossary](https://christopherabraham.com/guides/glossary/), [Missing From AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)
 - GPTBot, [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), [AI Search](https://christopherabraham.com/services/ai-search/), [AI catnip](https://christopherabraham.com/guides/ai-catnip/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Glossary](https://christopherabraham.com/guides/glossary/). *See also* [AI crawlers](https://christopherabraham.com/site-index/#ix-ai-crawlers)
 - Greymatter, [About](https://christopherabraham.com/about/)
 - Grok, [Home](https://christopherabraham.com/), [Skills and Proof](https://christopherabraham.com/about/skills/), [Editorial Policy](https://christopherabraham.com/about/editorial-policy/), [Colophon](https://christopherabraham.com/about/colophon/)
@@ -856,6 +856,7 @@ People are listed surname first. Cross-references point to related headings. For
   - archive pages, [Movable Type Novel](https://christopherabraham.com/case-studies/movable-type-novel/)
   - not for canonical selection, [Near Duplicates and H1s](https://christopherabraham.com/guides/near-duplicates-and-h1s/)
 
+- nosnippet, **[Missing From AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)**
 - null MX, [Non-Sending Domain](https://christopherabraham.com/guides/non-sending-domain/), [Lapsed Domains](https://christopherabraham.com/guides/lapsed-domains/)
 - num=100 change (2025), [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/)
 - Nuxt, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
@@ -968,7 +969,7 @@ People are listed surname first. Cross-references point to related headings. For
 
 ## Q
 - quality rater guidelines, [Third-Party Proof](https://christopherabraham.com/guides/third-party-proof/), [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/)
-- query fan-out, [Topic Clusters](https://christopherabraham.com/guides/topic-clusters/), [Glossary](https://christopherabraham.com/guides/glossary/)
+- query fan-out, [Topic Clusters](https://christopherabraham.com/guides/topic-clusters/), [Glossary](https://christopherabraham.com/guides/glossary/), [Missing From AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
@@ -1059,6 +1060,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Search Engine Land, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/)
 - Search Engine Roundtable, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
 - search everywhere optimization, [Skills and Proof](https://christopherabraham.com/about/skills/)
+- Search generative AI setting, **[Missing From AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)**. *See also* [AI Overviews](https://christopherabraham.com/site-index/#ix-ai-overviews)
 - Search performance reporting, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - Search Status Dashboard, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
 - search tactics to refuse, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)

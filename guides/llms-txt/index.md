@@ -93,7 +93,7 @@ More guides on aI search and structured data:
 - [The schema markup a small business actually needs](https://christopherabraham.com/guides/small-business-schema/)
 - [Reddit and AI answers: what a moderator wants brands to know](https://christopherabraham.com/guides/reddit-ai-answers/)
 - [When Google's AI does the booking, be bookable](https://christopherabraham.com/guides/ai-mode-bookings/)
-- [The AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/)
+- [Why your website is missing from Google AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)
 
 When you want it done for you:
 - [AEO and GEO consulting for companies and agencies](https://christopherabraham.com/services/ai-search/)

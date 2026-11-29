@@ -676,7 +676,8 @@
    "kind": "topic",
    "pages": [
     "services/ai-visibility",
-    "the-machine-answers-first"
+    "the-machine-answers-first",
+    "guides/missing-from-ai-overviews"
    ],
    "subs": {
     "share of commercial searches": [
@@ -687,7 +688,9 @@
    "see": [
     "Google AI Overviews"
    ],
-   "main": []
+   "main": [
+    "guides/missing-from-ai-overviews"
+   ]
   },
   "AI search": {
    "kind": "topic",
@@ -3689,7 +3692,8 @@
    "pages": [
     "services/ai-search",
     "guides/ai-search-checklist",
-    "guides/glossary"
+    "guides/glossary",
+    "guides/missing-from-ai-overviews"
    ],
    "subs": {},
    "see": [],
@@ -6351,7 +6355,8 @@
    "kind": "topic",
    "pages": [
     "guides/topic-clusters",
-    "guides/glossary"
+    "guides/glossary",
+    "guides/missing-from-ai-overviews"
    ],
    "subs": {},
    "see": [],
@@ -9162,6 +9167,30 @@
    "subs": {},
    "see": [],
    "main": []
+  },
+  "Search generative AI setting": {
+   "kind": "topic",
+   "pages": [
+    "guides/missing-from-ai-overviews"
+   ],
+   "subs": {},
+   "see": [
+    "AI Overviews"
+   ],
+   "main": [
+    "guides/missing-from-ai-overviews"
+   ]
+  },
+  "nosnippet": {
+   "kind": "topic",
+   "pages": [
+    "guides/missing-from-ai-overviews"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/missing-from-ai-overviews"
+   ]
   }
  },
  "reviewed": [
@@ -9299,6 +9328,7 @@
   "metanoia",
   "services/gbp-reinstatement",
   "services/github-pages-website",
-  "guides/complete-compliance"
+  "guides/complete-compliance",
+  "guides/missing-from-ai-overviews"
  ]
 }

@@ -52,9 +52,9 @@ My own community has nothing for sale and never has; I explain why on [off the c
 
 More guides on aI search and structured data:
 - [When Google's AI does the booking, be bookable](https://christopherabraham.com/guides/ai-mode-bookings/)
+- [Why your website is missing from Google AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)
 - [The AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - [AI catnip for fall 2026: become the source worth citing](https://christopherabraham.com/guides/ai-catnip/)
-- [How to write an llms.txt file](https://christopherabraham.com/guides/llms-txt/)
 
 When you want it done for you:
 - [AEO and GEO consulting for companies and agencies](https://christopherabraham.com/services/ai-search/)

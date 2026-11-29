@@ -5,8 +5,84 @@
   <link>https://christopherabraham.com/guides/</link>
   <description>Guides to indexing, audits, schema, redirects, site speed, and AI search</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
   <atom:link href="https://christopherabraham.com/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Why your website is missing from Google AI Overviews</title>
+    <link>https://christopherabraham.com/guides/missing-from-ai-overviews/</link>
+    <guid isPermaLink="true">https://christopherabraham.com/guides/missing-from-ai-overviews/</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A site can rank well and still never appear in Google AI Overviews. I check three gates in order: a Search Console setting, the index, and the page itself.</description>
+    <content:encoded>&lt;h1&gt;Why your website is missing from Google AI Overviews&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-11-29"&gt;November 29, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;Your site ranks. Your pages get traffic. Then a buyer asks Google a question in your market, an AI Overview answers it, and your business is not among the sources, while competitors with weaker sites are. Nothing looks broken, because the failure usually is not in your content at all. It is at one of three gates that stand in front of the answer, and I check them in a fixed order.&lt;/p&gt;
+
+&lt;h2&gt;The first gate: a setting most owners have never opened&lt;/h2&gt;
+&lt;p&gt;Search Console holds a setting called Search generative AI. It manages whether content from your site is used for grounding or displayed, links included, in generative AI features on Google Search and Discover, such as AI Overviews and AI Mode. The choices are Include, the default, and an exclusion that removes your links and content from those features. It does not touch your ordinary rankings, and it is not used as a ranking signal for the rest of Search. A site set to Exclude keeps every blue link it has earned and earns no AI citations at all, and no standard report announces the difference.&lt;/p&gt;
+&lt;p&gt;The setting reached every website worldwide on August 31, 2026, after a first rollout in the United Kingdom. It arrived inside Settings, a screen most owners open once, at verification, and never again. I learned that this setting existed on the morning of November 29, 2026, and I work in Search Console every day. If it hid from me, it can hide from anyone. The check takes a minute: select the property, open Settings, open Search generative AI, and read what it says. Do it for the domain property if you have one, and for every URL prefix property in real use, because a sub property can inherit the choice from its parent and the screen may be reporting a decision made one level up. A full walkthrough, with the inheritance cases, is published free on my practice site: &lt;a href="https://gerris.ai/guides/search-generative-ai-setting/"&gt;the Search generative AI setting, step by step&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;The second gate: the index&lt;/h2&gt;
+&lt;p&gt;Google states the eligibility rule flatly: only pages that are indexed and eligible to be shown in Search with a snippet can be shown as supporting links in AI Overviews or AI Mode. A page outside the index is not a candidate, whatever it says. The two failure states I meet most are crawled, currently not indexed, where Google read the page and declined to store it, and discovered, currently not indexed, where the crawl has not yet been spent. Each has a cause, and the cause is the repair: crawl budget spent on junk URLs, canonical signals that contradict each other, a sitemap advertising pages the site itself disowns, thin templated duplicates competing with the real page. My &lt;a href="https://christopherabraham.com/guides/page-indexing-report/"&gt;page indexing report guide&lt;/a&gt; covers how to read the evidence. Until the money pages are verifiably in the index, every later step in this guide is premature.&lt;/p&gt;
+
+&lt;h2&gt;The third gate: the page's own snippet settings&lt;/h2&gt;
+&lt;p&gt;A page can be indexed, ranking, and still disqualified by its own tags. The robots meta directives nosnippet and max-snippet, and the data-nosnippet attribute on a passage, govern how much of your text may appear in Search results, AI Overviews and AI Mode included, and Google adds that nosnippet and max-snippet can also keep content from being used as a direct input to the AI features. Set deliberately, that is a surgical tool: a price under negotiation stays out of answers while the page stays in. Left on by accident, it is a silent disqualification, and accidents are the norm. Themes ship with it. Plugins set it. A staging migration carries it live, usually onto the money pages, because those are the pages themes and plugins touch most. I extract the robots directives and the X-Robots-Tag headers from every money page and compare them against what the owner intended. The gap between the two is where citations quietly die.&lt;/p&gt;
+
+&lt;h2&gt;After the gates: ranking and corroboration&lt;/h2&gt;
+&lt;p&gt;Passing the gates makes a page eligible. It does not cite it. Google's own description of the pipeline runs in this order: the ranked results for the question, then related searches the model runs itself to cover the other parts of the question, then an answer synthesized from what it retrieved, then links to the pages that support each claim. The citation follows the claim. The page that states the price supports the price sentence; the page that states the warranty supports the warranty sentence. A competitor with a thinner site and one plainly stated fact takes the citation for that fact from a stronger site that implied it or buried it. This is why the arithmetic of citations is the arithmetic of footprint: a November 2026 benchmark of 136 sites found AI Overviews citing a near constant share of each site's ranking keywords, between 9.5% and 12.8% at every size, while the counts rose with the footprint itself. Grow the number of real buyer questions your pages genuinely answer, state the facts on those pages plainly and early, and keep the same facts identical on your site, your Business Profile, and your listings, so the checking step finds no contradiction to settle against you.&lt;/p&gt;
+
+&lt;h2&gt;The order I check them in&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;The setting.&lt;/strong&gt; Search Console, Settings, Search generative AI, read for every property in use. One minute, and it is either the whole problem or ruled out.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The index.&lt;/strong&gt; The Page indexing report and URL Inspection on the homepage and the money pages, with every exclusion named before anything is fixed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The snippet posture.&lt;/strong&gt; Every robots directive and header on the money pages, against the owner's intent.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The record.&lt;/strong&gt; Only then the content work: the questions the pages answer, the facts they state, and whether your site, profile, and listings tell one story.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;That order is the front half of my &lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI Visibility Audit&lt;/a&gt;, which runs it alongside the 24 buyer questions and the source comparison for $750 fixed. Owners who would rather run the order themselves have everything they need on this page and in the walkthrough it links to. The gates are not a secret. They are just unmarked, and unmarked is not the same as hidden once somebody points.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Questions I get asked about this&lt;/h2&gt;
+&lt;h3&gt;My rankings are fine. Can this still be a settings problem?&lt;/h3&gt;
+&lt;p&gt;Yes, and that is the usual shape of it. The Search generative AI exclusion and a stray nosnippet both leave ordinary rankings untouched while removing the page from the AI features. Healthy blue links and total AI absence is a settings signature, not a content signature.&lt;/p&gt;
+&lt;h3&gt;Does the Search generative AI setting affect my normal Google rankings?&lt;/h3&gt;
+&lt;p&gt;No. Google states the control is not used as a ranking or inclusion signal for other parts of Search. It governs grounding and display inside the generative AI features only, and it does not govern model training either. Training is the Google-Extended token in robots.txt, a different switch for a different use.&lt;/p&gt;
+&lt;h3&gt;I set Include. When will I appear in AI Overviews?&lt;/h3&gt;
+&lt;p&gt;Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and corroboration over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.&lt;/p&gt;
+&lt;h3&gt;Does an llms.txt file fix this?&lt;/h3&gt;
+&lt;p&gt;No. Google has stated in writing that Google Search does not use llms.txt. The file has real readers among the other assistants and agents, and I keep one on my own sites, but it opens none of the three gates. My &lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;llms.txt guide&lt;/a&gt; gives the file its honest scope.&lt;/p&gt;
+&lt;/section&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/small-business-schema/"&gt;The schema markup a small business actually needs&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/schema/"&gt;Schema markup and entity SEO&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"&gt;Google Search Central: Attribution and factuality in Search generative AI features&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls"&gt;Google Search Central: Control how your content is used for generative AI at Google&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content:encoded>
+  </item>
   <item>
     <title>Complete compliance is the whole of my practice</title>
     <link>https://christopherabraham.com/guides/complete-compliance/</link>
@@ -259,8 +335,8 @@
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/reddit-ai-answers/"&gt;Reddit and AI answers: what a moderator wants brands to know&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-mode-bookings/"&gt;When Google&amp;#x27;s AI does the booking, be bookable&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;Why your website is missing from Google AI Overviews&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -982,10 +1058,10 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;h2&gt;Related reading&lt;/h2&gt;
   &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
   &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;Why your website is missing from Google AI Overviews&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/small-business-schema/"&gt;The schema markup a small business actually needs&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -2983,9 +3059,9 @@ https://news.example/sponsored/old-placement.html&lt;/code&gt;&lt;/pre&gt;
   &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-mode-bookings/"&gt;When Google&amp;#x27;s AI does the booking, be bookable&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;Why your website is missing from Google AI Overviews&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -5511,7 +5587,7 @@ Phone: +1-703-555-0100. Email: office@example.com.
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/small-business-schema/"&gt;The schema markup a small business actually needs&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/reddit-ai-answers/"&gt;Reddit and AI answers: what a moderator wants brands to know&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-mode-bookings/"&gt;When Google&amp;#x27;s AI does the booking, be bookable&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;Why your website is missing from Google AI Overviews&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;

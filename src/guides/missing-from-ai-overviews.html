@@ -1,0 +1,45 @@
+name: Missing From AI Overviews
+title: Why Your Website Is Missing From Google AI Overviews
+description: A site can rank well and still never appear in Google AI Overviews. I check three gates in order: a Search Console setting, the index, and the page itself.
+keywords: not in AI Overviews, AI Overviews eligibility, Search generative AI setting, why am I not in AI Overviews
+type: guide
+published: 2026-11-29
+sources: Google Search Central: Attribution and factuality in Search generative AI features | https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality ;; Google Search Central: Control how your content is used for generative AI at Google | https://developers.google.com/search/docs/fundamentals/gen-ai-controls ;; Google Search Central: AI features and your website | https://developers.google.com/search/docs/appearance/ai-features
+updated: 2026-11-29
+---
+<h1>Why your website is missing from Google AI Overviews</h1>
+<p class="lead">Your site ranks. Your pages get traffic. Then a buyer asks Google a question in your market, an AI Overview answers it, and your business is not among the sources, while competitors with weaker sites are. Nothing looks broken, because the failure usually is not in your content at all. It is at one of three gates that stand in front of the answer, and I check them in a fixed order.</p>
+
+<h2>The first gate: a setting most owners have never opened</h2>
+<p>Search Console holds a setting called Search generative AI. It manages whether content from your site is used for grounding or displayed, links included, in generative AI features on Google Search and Discover, such as AI Overviews and AI Mode. The choices are Include, the default, and an exclusion that removes your links and content from those features. It does not touch your ordinary rankings, and it is not used as a ranking signal for the rest of Search. A site set to Exclude keeps every blue link it has earned and earns no AI citations at all, and no standard report announces the difference.</p>
+<p>The setting reached every website worldwide on August 31, 2026, after a first rollout in the United Kingdom. It arrived inside Settings, a screen most owners open once, at verification, and never again. I learned that this setting existed on the morning of November 29, 2026, and I work in Search Console every day. If it hid from me, it can hide from anyone. The check takes a minute: select the property, open Settings, open Search generative AI, and read what it says. Do it for the domain property if you have one, and for every URL prefix property in real use, because a sub property can inherit the choice from its parent and the screen may be reporting a decision made one level up. A full walkthrough, with the inheritance cases, is published free on my practice site: <a href="https://gerris.ai/guides/search-generative-ai-setting/">the Search generative AI setting, step by step</a>.</p>
+
+<h2>The second gate: the index</h2>
+<p>Google states the eligibility rule flatly: only pages that are indexed and eligible to be shown in Search with a snippet can be shown as supporting links in AI Overviews or AI Mode. A page outside the index is not a candidate, whatever it says. The two failure states I meet most are crawled, currently not indexed, where Google read the page and declined to store it, and discovered, currently not indexed, where the crawl has not yet been spent. Each has a cause, and the cause is the repair: crawl budget spent on junk URLs, canonical signals that contradict each other, a sitemap advertising pages the site itself disowns, thin templated duplicates competing with the real page. My <a href="{root}guides/page-indexing-report/">page indexing report guide</a> covers how to read the evidence. Until the money pages are verifiably in the index, every later step in this guide is premature.</p>
+
+<h2>The third gate: the page's own snippet settings</h2>
+<p>A page can be indexed, ranking, and still disqualified by its own tags. The robots meta directives nosnippet and max-snippet, and the data-nosnippet attribute on a passage, govern how much of your text may appear in Search results, AI Overviews and AI Mode included, and Google adds that nosnippet and max-snippet can also keep content from being used as a direct input to the AI features. Set deliberately, that is a surgical tool: a price under negotiation stays out of answers while the page stays in. Left on by accident, it is a silent disqualification, and accidents are the norm. Themes ship with it. Plugins set it. A staging migration carries it live, usually onto the money pages, because those are the pages themes and plugins touch most. I extract the robots directives and the X-Robots-Tag headers from every money page and compare them against what the owner intended. The gap between the two is where citations quietly die.</p>
+
+<h2>After the gates: ranking and corroboration</h2>
+<p>Passing the gates makes a page eligible. It does not cite it. Google's own description of the pipeline runs in this order: the ranked results for the question, then related searches the model runs itself to cover the other parts of the question, then an answer synthesized from what it retrieved, then links to the pages that support each claim. The citation follows the claim. The page that states the price supports the price sentence; the page that states the warranty supports the warranty sentence. A competitor with a thinner site and one plainly stated fact takes the citation for that fact from a stronger site that implied it or buried it. This is why the arithmetic of citations is the arithmetic of footprint: a November 2026 benchmark of 136 sites found AI Overviews citing a near constant share of each site's ranking keywords, between 9.5% and 12.8% at every size, while the counts rose with the footprint itself. Grow the number of real buyer questions your pages genuinely answer, state the facts on those pages plainly and early, and keep the same facts identical on your site, your Business Profile, and your listings, so the checking step finds no contradiction to settle against you.</p>
+
+<h2>The order I check them in</h2>
+<ol>
+<li><strong>The setting.</strong> Search Console, Settings, Search generative AI, read for every property in use. One minute, and it is either the whole problem or ruled out.</li>
+<li><strong>The index.</strong> The Page indexing report and URL Inspection on the homepage and the money pages, with every exclusion named before anything is fixed.</li>
+<li><strong>The snippet posture.</strong> Every robots directive and header on the money pages, against the owner's intent.</li>
+<li><strong>The record.</strong> Only then the content work: the questions the pages answer, the facts they state, and whether your site, profile, and listings tell one story.</li>
+</ol>
+<p>That order is the front half of my <a href="{root}services/ai-visibility/">AI Visibility Audit</a>, which runs it alongside the 24 buyer questions and the source comparison for $750 fixed. Owners who would rather run the order themselves have everything they need on this page and in the walkthrough it links to. The gates are not a secret. They are just unmarked, and unmarked is not the same as hidden once somebody points.</p>
+
+<section class="faq">
+<h2>Questions I get asked about this</h2>
+<h3>My rankings are fine. Can this still be a settings problem?</h3>
+<p>Yes, and that is the usual shape of it. The Search generative AI exclusion and a stray nosnippet both leave ordinary rankings untouched while removing the page from the AI features. Healthy blue links and total AI absence is a settings signature, not a content signature.</p>
+<h3>Does the Search generative AI setting affect my normal Google rankings?</h3>
+<p>No. Google states the control is not used as a ranking or inclusion signal for other parts of Search. It governs grounding and display inside the generative AI features only, and it does not govern model training either. Training is the Google-Extended token in robots.txt, a different switch for a different use.</p>
+<h3>I set Include. When will I appear in AI Overviews?</h3>
+<p>Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and corroboration over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.</p>
+<h3>Does an llms.txt file fix this?</h3>
+<p>No. Google has stated in writing that Google Search does not use llms.txt. The file has real readers among the other assistants and agents, and I keep one on my own sites, but it opens none of the three gates. My <a href="{root}guides/llms-txt/">llms.txt guide</a> gives the file its honest scope.</p>
+</section>

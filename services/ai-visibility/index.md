@@ -1,6 +1,6 @@
 > A fixed-price audit of what Google AI Overviews, ChatGPT, Perplexity, and Gemini say about your business, a sprint to fix the sources, and monthly checks.
 >
-> Source: https://christopherabraham.com/services/ai-visibility/ · Updated 2026-10-29 · By Christopher Abraham
+> Source: https://christopherabraham.com/services/ai-visibility/ · Updated 2026-11-29 · By Christopher Abraham
 
 # AI visibility: what the answer engines say about your business, and how to change it
 
@@ -14,7 +14,7 @@ An AI answer is assembled from whatever the system can find and cross-check: you
 
 ### 1. AI Visibility Audit: $750, fixed price
 
-I run the searches that bring you business through Google AI Overviews, ChatGPT, Perplexity, and Gemini and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
+I run the searches that bring you business through Google AI Overviews, ChatGPT, Perplexity, and Gemini and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. The audit also reads the settings most sites have never had checked: the Search generative AI setting in Search Console, the Google-Extended line in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A visibility problem that is really a settings problem gets named as one, in the report, before anyone proposes content work. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
 
 ### 2. The Claim Sprint
 
@@ -58,4 +58,4 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 29, 2026
+Updated November 29, 2026
