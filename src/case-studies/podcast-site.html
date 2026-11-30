@@ -5,7 +5,7 @@ keywords: podcast website case study, podcast SEO, GitHub Pages, static site
 updated: 2026-10-15
 ---
 <h1>My own podcast: 458 episodes, each with a page of its own</h1>
-<p class="lead">My show, <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>, has published episodes since 2019, and for most of that time it lived only where the platforms put it. On October 8, 2026, I built it a website from its RSS feed with Claude Code. This is the site I point to when someone asks what a podcast website from me looks like, because you can open any page of it right now.</p>
+<p class="lead">My show, <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>, has published episodes since 2019, and for most of that time it lived only where the platforms put it. On October 8, 2026, I built it a website from its RSS feed with Claude Code. This is the site I point to when someone asks what a <a href="https://christopherabraham.com/services/podcast-website/">podcast website</a> from me looks like, because you can open any page of it right now.</p>
 
 <h2>What the build produced</h2>
 <p>Claude Code handled the original build described here. For ongoing site work I use OpenAI Codex as well, with the same requirements for stable episode URLs, readable HTML, and a checked build.</p>
@@ -13,10 +13,10 @@ updated: 2026-10-15
   <li>458 episode pages, one per episode, each at an address recorded once and never changed.</li>
   <li>Full transcripts on 151 episodes, every one the host provides, rendered in the HTML where crawlers can read them.</li>
   <li>A written description for each of more than 230 distinct cover images, done by looking at the art and quoting any words on it.</li>
-  <li>PodcastEpisode and Person structured data, a 467-address sitemap, an llms.txt file, and IndexNow notices when pages change.</li>
+  <li>PodcastEpisode and Person <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">structured data</a>, a 467-address sitemap, an llms.txt file, and <a href="https://gerris.ai/guides/what-is-indexnow/">IndexNow</a> notices when pages change.</li>
   <li>An articles section, where episodes that drew a response grow into longer written pieces.</li>
 </ul>
-<p>The generator is a single Python file. GitHub Pages hosts the site, Cloudflare handles DNS, and the domain is the only bill.</p>
+<p>The generator is a single Python file. <a href="https://gerris.ai/services/github-pages-websites/">GitHub Pages</a> hosts the site, Cloudflare handles DNS, and the domain is the only bill.</p>
 
 <h2>It runs every morning</h2>
 <p>A scheduled GitHub Actions job reads the feed at 9:17 UTC, adds any new episode, picks up transcripts that arrive late, rebuilds, and commits. I record and upload as I always have; the site follows on its own.</p>

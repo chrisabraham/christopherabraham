@@ -11,7 +11,7 @@ updated: 2026-10-06
 <p class="lead">Most people own a few domains that never send a single email: a personal brand site, a parked name, an old company domain, a campaign microsite. Spammers love those domains, because with no email records in place, receiving servers have no instructions for rejecting forged mail. Four DNS records close the gap in about ten minutes.</p>
 
 <h2>Why an unused domain is a risk</h2>
-<p>Anyone can put any address in the "From" line of an email. Receiving servers decide whether to trust it by checking the sending domain's DNS: SPF lists who may send, DKIM proves a message was signed, and DMARC tells receivers what to do when those checks fail. A domain with none of these records gives receivers nothing to go on, so forged messages have a better chance of reaching inboxes, with your name on them.</p>
+<p>Anyone can put any address in the "From" line of an email. Receiving servers decide whether to trust it by checking the sending domain's DNS: SPF lists who may send, DKIM proves a message was signed, and <a href="https://gerriscorp.com/guides/email-authentication/">DMARC</a> tells receivers what to do when those checks fail. A domain with none of these records gives receivers nothing to go on, so forged messages have a better chance of reaching inboxes, with your name on them.</p>
 
 <h2>The four records</h2>
 <table>
@@ -56,4 +56,4 @@ updated: 2026-10-06
 <h2>Where to send people instead</h2>
 <p>If your website lists an email address, it should be on a domain that really does handle mail. A personal site can happily publish an address hosted elsewhere, while its own domain stays locked down.</p>
 
-<p>For the full setup of parking a domain on Cloudflare and GitHub Pages, see <a href="{root}guides/parked-domain-launch/">launching a site on a parked domain</a>. Domains that do send email need SPF, DKIM, and DMARC configured for every service that sends on their behalf, a different job entirely.</p>
+<p>For the full setup of parking a domain on Cloudflare and <a href="https://gerris.ai/services/github-pages-websites/">GitHub Pages</a>, see <a href="{root}guides/parked-domain-launch/">launching a site on a parked domain</a>. Domains that do send email need SPF, DKIM, and DMARC configured for every service that sends on their behalf, a different job entirely.</p>

@@ -8,7 +8,7 @@ sources: GitHub Docs: Managing a custom domain for your GitHub Pages site | http
 updated: 2026-10-06
 ---
 <h1>Launch a site on a parked domain with Cloudflare and GitHub Pages</h1>
-<p class="lead">Many people own a domain that has sat for years on a registrar's parking page, showing ads or a "this domain may be for sale" banner. Putting a real site there is quick once you know the order of operations. This is the sequence I use for static sites on GitHub Pages with DNS at Cloudflare.</p>
+<p class="lead">Many people own a domain that has sat for years on a registrar's parking page, showing ads or a "this domain may be for sale" banner. Putting a real site there is quick once you know the order of operations. This is the sequence I use for static sites on <a href="https://gerris.ai/services/github-pages-websites/">GitHub Pages</a> with DNS at Cloudflare.</p>
 
 <h2>Before you start: inventory the domain</h2>
 <p>Look up the current DNS records with a public DNS lookup tool or a DNS-over-HTTPS query. Note the nameservers, A and AAAA records, MX records, and TXT records. A parked domain usually has the registrar's parking nameservers, a couple of parking A records, and often a null MX or no mail at all. If the domain receives email, write down every mail-related record before you touch anything; moving nameservers without copying them breaks email.</p>
@@ -48,7 +48,7 @@ updated: 2026-10-06
   <li>In the repository's Pages settings, set the custom domain.</li>
   <li>Wait for GitHub to issue the certificate, then turn on <strong>Enforce HTTPS</strong>.</li>
 </ol>
-<p>Check that http, https, and www all end up at the https bare domain with a single 301 redirect.</p>
+<p>Check that http, https, and www all end up at the https bare domain with a single <a href="https://gerriscorp.com/guides/301-redirects/">301 redirect</a>.</p>
 
 <h2>The caching trap</h2>
 <p>Your own computer, your router, and your internet provider cache DNS answers. For a while after the switch, you may keep seeing the old parking page while the rest of the world sees your new site. Before panicking, check public resolvers such as Google's and Cloudflare's DNS-over-HTTPS services, or request the page directly from one of GitHub's IP addresses. If those show your site, the launch worked and your local cache will catch up.</p>
@@ -58,10 +58,10 @@ updated: 2026-10-06
 
 <h2>After launch</h2>
 <ul>
-  <li>Verify the domain in Google Search Console as a Domain property, using a TXT record in Cloudflare, and submit your sitemap.</li>
-  <li>Import the site into Bing Webmaster Tools and set up IndexNow.</li>
+  <li>Verify the domain in Google <a href="https://gerriscorp.com/services/search-console/">Search Console</a> as a Domain property, using a TXT record in Cloudflare, and submit your sitemap.</li>
+  <li>Import the site into Bing Webmaster Tools and set up <a href="https://gerris.ai/guides/what-is-indexnow/">IndexNow</a>.</li>
   <li>Verify the domain in your GitHub account settings, so no one else can claim it for their Pages site.</li>
-  <li>Leave Cloudflare's AI bot blocking off if you want AI assistants to read and cite the site.</li>
+  <li>Leave Cloudflare's AI bot blocking off if you want <a href="https://gerriscorp.com/guides/ai-assistants/">AI assistants</a> to read and cite the site.</li>
 </ul>
 
 <p>For a full migration from an existing site rather than a parked domain, see <a href="{root}services/migrations/">site migrations and 301 redirects</a>.</p>
