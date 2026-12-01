@@ -27,7 +27,7 @@ You get the article and a short report of what changed in the check and why, wit
 
 ## Built for search and AI answers
 
-Each article gets a search-sized title and description, structured data, an image with real alt text, and internal links to the pages it supports. Google's guidance doesn't penalize content for being written with AI; it targets content that is unhelpful, inaccurate, or mass produced. I covered the details in [what Google says about AI-written content](https://christopherabraham.com/guides/ai-content-seo/). Accurate, sourced articles are also the kind AI assistants cite; see [how to correct what AI says about you](https://christopherabraham.com/guides/correct-ai-answers/).
+Each article gets a search-sized title and description, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), an image with real alt text, and internal links to the pages it supports. Google's guidance doesn't penalize content for being written with AI; it targets content that is unhelpful, inaccurate, or mass produced. I covered the details in [what Google says about AI-written content](https://christopherabraham.com/guides/ai-content-seo/). Accurate, sourced articles are also the kind [AI assistants](https://gerriscorp.com/guides/ai-assistants/) cite; see [how to correct what AI says about you](https://christopherabraham.com/guides/correct-ai-answers/).
 
 ## What I won't write
 

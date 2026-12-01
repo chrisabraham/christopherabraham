@@ -7,7 +7,7 @@
 A Business Profile can be visible on Google Maps and still be locked. Until it's verified, nobody can correct the phone number, the hours, or the category, whether they're the owner or a manager. I work on the profiles stuck at that gate: video verifications that keep failing, listings with no reachable owner, and service-area businesses Google keeps asking to prove themselves.
 
 ## The cases I take
-- **Failed video verification.** The video was rejected, sometimes more than once, and the dashboard offers no explanation.
+- **Failed [video verification](https://christopherabraham.com/guides/gbp-video-verification/).** The video was rejected, sometimes more than once, and the dashboard offers no explanation.
 - **Visible but unverified.** The listing shows in public with wrong or outdated details, and every edit is blocked until verification succeeds.
 - **Owner unknown or gone.** A former employee, an old agency, or a founder's personal account owns the profile, and nobody current has owner access.
 - **Service-area doubts.** A business that travels to customers, with a hidden address, a home office, or a vehicle as its main proof of existence.

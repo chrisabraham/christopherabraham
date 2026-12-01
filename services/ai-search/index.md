@@ -12,7 +12,7 @@ I run AI search work for B2B technology companies and support agencies as the se
 
 ## The vocabulary, briefly
 
-The field has too many acronyms for one idea. GEO (generative engine optimization), AEO (answer engine optimization), AIO, LLMO, and AI SEO all describe making a site easy for AI systems to find, understand, trust, and cite. In practice it's good technical SEO, clear entities, and content written so a single paragraph can stand on its own as an answer.
+The field has too many acronyms for one idea. GEO ([generative engine optimization](https://gerris.ai/guides/what-is-generative-engine-optimization/)), AEO ([answer engine optimization](https://gerris.ai/guides/what-is-answer-engine-optimization/)), AIO, LLMO, and AI SEO all describe making a site easy for AI systems to find, understand, trust, and cite. In practice it's good technical SEO, clear entities, and content written so a single paragraph can stand on its own as an answer.
 
 ## What I test
 - **A prompt set built from your buyers' questions.** "Best X for Y," "Is Z legitimate," "Who does A near B," and comparisons with named competitors, run across the major assistants.
@@ -41,7 +41,7 @@ An llms.txt file that summarizes your site and links to clean Markdown versions 
 
 ## The first month
 
-The first month produces a baseline and a ranked list of fixes. I start with access: the site or its repository, Google Search Console as an owner, Google Analytics, and Bing Webmaster Tools. I crawl the whole site with Screaming Frog, including a JavaScript rendering pass, and check redirects, broken pages, sitemaps, canonicals, structured data, and what crawlers receive in the first HTML response. Search Console and Bing show which AI-related queries and referrals already exist.
+The first month produces a baseline and a ranked list of fixes. I start with access: the site or its repository, Google [Search Console](https://gerriscorp.com/services/search-console/) as an owner, Google Analytics, and Bing Webmaster Tools. I crawl the whole site with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), including a JavaScript rendering pass, and check redirects, broken pages, sitemaps, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and what crawlers receive in the first HTML response. Search Console and Bing show which AI-related queries and referrals already exist.
 
 At the same time I run the question set across the assistants and record who gets named, who gets cited, and what each answer says about you. By the end of the month you have the baseline, the gaps between what the assistants say and what is true, and the fixes in order of payoff, written so a developer can act on them.
 

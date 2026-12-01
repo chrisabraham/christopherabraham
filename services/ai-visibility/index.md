@@ -8,13 +8,13 @@ For buying searches, the first thing a customer reads is increasingly a paragrap
 
 ## Why the answer gets it wrong
 
-An AI answer is assembled from whatever the system can find and cross-check: your website, your Google Business Profile, directory listings, reviews, and what other sites say about you. When those sources disagree on your name, address, services, or hours, the system picks whichever version it can corroborate, and that is often a competitor's. "Best," "near me," and "which should I choose" searches have shifted the most, and those are the searches where a customer makes up their mind.
+An AI answer is assembled from whatever the system can find and cross-check: your website, your [Google Business Profile](https://gerriscorp.com/services/google-business-profile/), directory listings, reviews, and what other sites say about you. When those sources disagree on your name, address, services, or hours, the system picks whichever version it can corroborate, and that is often a competitor's. "Best," "near me," and "which should I choose" searches have shifted the most, and those are the searches where a customer makes up their mind.
 
 ## Three ways to work with me
 
 ### 1. AI Visibility Audit: $750, fixed price
 
-I run the searches that bring you business through Google AI Overviews, ChatGPT, Perplexity, and Gemini and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. The audit also reads the settings most sites have never had checked: the Search generative AI setting in Search Console, the Google-Extended line in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A visibility problem that is really a settings problem gets named as one, in the report, before anyone proposes content work. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
+I run the searches that bring you business through Google [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/), ChatGPT, Perplexity, and Gemini and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. The audit also reads the settings most sites have never had checked: the Search [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) in [Search Console](https://gerriscorp.com/services/search-console/), the Google-Extended line in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A visibility problem that is really a settings problem gets named as one, in the report, before anyone proposes content work. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
 
 ### 2. The Claim Sprint
 

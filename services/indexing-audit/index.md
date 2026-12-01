@@ -7,7 +7,7 @@
 Your pages exist, Google knows about them, and most of them are not in the index. An indexing audit finds out why. It is a comprehensive technical diagnosis of a site Google crawls but will not index, delivered as causes with evidence and a fix list in priority order. The price is a flat $750, invoiced in advance.
 
 ## Who it's for
-- Sites where Search Console shows hundreds or thousands of pages in "Crawled, currently not indexed" or "Discovered, currently not indexed."
+- Sites where [Search Console](https://gerriscorp.com/services/search-console/) shows hundreds or thousands of pages in "Crawled, currently not indexed" or "Discovered, currently not indexed."
 - Programmatic sites that published pages at scale and watched Google accept only a fraction of them.
 - Sites that lost indexed pages after a migration, redesign, or template change.
 - Owners who have been told to just wait, and want a verdict instead.
@@ -16,15 +16,15 @@ Your pages exist, Google knows about them, and most of them are not in the index
 
 ### A full crawl
 
-I crawl the entire site with Screaming Frog, in text and rendered modes, and reconcile the crawl against your sitemaps and the URLs Search Console knows. Every page falls into a bucket: indexed, blocked, declined, or unreachable, and the buckets are grouped by template so the patterns are visible.
+I crawl the entire site with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), in text and rendered modes, and reconcile the crawl against your sitemaps and the URLs Search Console knows. Every page falls into a bucket: indexed, blocked, declined, or unreachable, and the buckets are grouped by template so the patterns are visible.
 
 ### Search Console and Bing diagnosis
 
-I read the Page indexing report reason by reason, inspect live examples from each cluster with URL Inspection, and run the same check in Bing Webmaster Tools. Where the two engines disagree, the disagreement itself is evidence, because they render pages and apply robots rules differently.
+I read the [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) reason by reason, inspect live examples from each cluster with URL Inspection, and run the same check in Bing Webmaster Tools. Where the two engines disagree, the disagreement itself is evidence, because they render pages and apply robots rules differently.
 
 ### Robots, sitemap, and internal linking review
 
-The robots.txt file, meta robots tags, and X-Robots-Tag headers, checked for rules that fence off pages or resources by accident. The sitemap, checked for dead, redirected, and noncanonical URLs. Internal linking, checked for orphan pages, excessive click depth, and important pages reachable only through scripted navigation.
+The robots.txt file, meta robots tags, and X-Robots-Tag headers, checked for rules that fence off pages or resources by accident. The sitemap, checked for dead, redirected, and noncanonical URLs. [Internal linking](https://christopherabraham.com/guides/internal-linking/), checked for orphan pages, excessive click depth, and important pages reachable only through scripted navigation.
 
 ### Backlink audit
 
@@ -32,7 +32,7 @@ I sample the referring domains pointing at the site and separate genuine links f
 
 ### Structure for AI search
 
-Indexed pages are the raw material AI answer engines cite, so the audit also covers how the pages are built: schema and structured data, content chunked into answerable sections, and real differentiation between pages that share a template, so each page gives an answer engine something quotable.
+Indexed pages are the raw material AI answer engines cite, so the audit also covers how the pages are built: schema and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), content chunked into answerable sections, and real differentiation between pages that share a template, so each page gives an answer engine something quotable.
 
 ## What you receive
 - A findings report: which pages are blocked, which are declined, the mechanism behind each group, and the evidence for every claim.

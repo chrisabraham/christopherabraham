@@ -37,7 +37,7 @@ Store replatforms leave a trail of old product URLs, image paths, and collection
 
 ## Shopping and AI results
 
-Product schema and a clean Merchant Center feed help products appear in Google's shopping surfaces. The same clear product facts help AI assistants answer "what's the best..." questions with your products in the list.
+Product schema and a clean [Merchant Center](https://christopherabraham.com/guides/merchant-center-free-listings/) feed help products appear in Google's shopping surfaces. The same clear product facts help [AI assistants](https://gerriscorp.com/guides/ai-assistants/) answer "what's the best..." questions with your products in the list.
 
 ## Reviews and user content
 
@@ -45,7 +45,7 @@ Customer reviews are some of the most useful text on a product page, for shopper
 
 ## Revenue first
 
-I prioritize by revenue, not page count: the categories and products that earn the most get attention first, and seasonal pages go live early enough to be indexed before the rush. Changes that risk volatility are scheduled outside your peak season.
+I prioritize by revenue, not page count: the categories and products that earn the most get attention first, and seasonal pages go live early enough to be indexed before the rush. Changes that risk volatility are scheduled outside your [peak season](https://christopherabraham.com/services/peak-season-readiness/).
 
 Two stores I've worked on: [a Magento retailer whose product content never rendered for Googlebot](https://christopherabraham.com/case-studies/scroll-gated-products/) and [a specialty shop cleaning up after a move to Shopify](https://christopherabraham.com/case-studies/shopify-cleanup/).
 

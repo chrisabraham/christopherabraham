@@ -12,13 +12,13 @@ This review fits independent shops on Shopify, WooCommerce, BigCommerce, and sim
 
 ## What I review
 
-First the feed. I read your Merchant Center diagnostics and your product data the way the assistants receive it: one row per variant, real stock, prices that match the page, accurate shipping and tax, images of the actual item, and identifiers that hold steady between updates. Then the product pages, checking that titles, descriptions, and structured data agree with the feed and with each other, and that the facts a shopper asks about, such as size, material, compatibility, and care, are written out in text rather than buried in an image.
+First the feed. I read your [Merchant Center](https://christopherabraham.com/guides/merchant-center-free-listings/) diagnostics and your product data the way the assistants receive it: one row per variant, real stock, prices that match the page, accurate shipping and tax, images of the actual item, and identifiers that hold steady between updates. Then the product pages, checking that titles, descriptions, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) agree with the feed and with each other, and that the facts a shopper asks about, such as size, material, compatibility, and care, are written out in text rather than buried in an image.
 
 Next come the trust pages. Shipping, returns, warranty, and contact pages need stable addresses and plain wording, because both OpenAI's feed rules and Google's merchant requirements point to them. Finally I run real shopping questions through ChatGPT and AI Mode, the kind your customers ask, and record whether you appear, how you are described, and which shops appear instead.
 
 ## What I fix
 
-On your platform I correct feed attributes, variant structure, and product markup, and I rewrite the product facts and policy pages that are thin or contradictory. Where a fix needs a developer or an app change, I write it up as a specific task with the field, the current value, and the correct value. I also add campaign tagging to feed links so shopping traffic from AI assistants shows up separately in your analytics.
+On your platform I correct feed attributes, variant structure, and product markup, and I rewrite the product facts and policy pages that are thin or contradictory. Where a fix needs a developer or an app change, I write it up as a specific task with the field, the current value, and the correct value. I also add campaign tagging to feed links so shopping traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) shows up separately in your analytics.
 
 ## Programs and waitlists
 
