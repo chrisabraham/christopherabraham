@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 13, 2026
 
-When an AI assistant describes your company, it isn't reading your About page alone. It's drawing on what other people have written: trade press, local news, newsletters, review roundups, niche sites, interviews. Those mentions used to be valued mostly for the links they carried. Now the words themselves travel into the answers. I've been earning that kind of coverage for clients since I helped develop long-tail blogger outreach in 2006, and the fundamentals have barely changed. The stakes have.
+When an AI assistant describes your company, it isn't reading your [About page](https://christopherabraham.com/guides/about-page-ai/) alone. It's drawing on what other people have written: trade press, local news, newsletters, review roundups, niche sites, interviews. Those mentions used to be valued mostly for the links they carried. Now the words themselves travel into the answers. I've been earning that kind of coverage for clients since I helped develop long-tail blogger outreach in 2006, and the fundamentals have barely changed. The stakes have.
 
 ## Why mentions matter more than they used to
 
@@ -24,11 +24,11 @@ Everyone wants the national newspaper. Far fewer people pitch the newsletter wit
 
 ## Say your name the same way every time
 
-A mention only helps if machines can connect it to you. Use one consistent business name, one description, and the same founder name everywhere, and make sure your own site states those facts plainly, with structured data that ties your profiles together. If you trade under two names, my guide to [connecting two names into one entity](https://christopherabraham.com/guides/two-names-one-entity/) covers the method.
+A mention only helps if machines can connect it to you. Use one consistent business name, one description, and the same founder name everywhere, and make sure your own site states those facts plainly, with [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) that ties your profiles together. If you trade under two names, my guide to [connecting two names into one entity](https://christopherabraham.com/guides/two-names-one-entity/) covers the method.
 
 ## The rules on paying
 
-Paying for coverage isn't forbidden, but it changes what you must disclose. In the United States, the FTC's Endorsement Guides, revised in 2023, require clear disclosure of any material connection between a brand and the person talking about it: payment, free product, or employment. The revision also says agencies, PR firms, and reputation management companies can share liability for deceptive endorsements they help create. In August 2024 the FTC announced a separate final rule banning fake reviews and testimonials, including ones attributed to people who don't exist, which took effect that October.
+Paying for coverage isn't forbidden, but it changes what you must disclose. In the United States, the FTC's Endorsement Guides, revised in 2023, require clear disclosure of any material connection between a brand and the person talking about it: payment, free product, or employment. The revision also says agencies, PR firms, and [reputation management](https://gerriscorp.com/services/reputation/) companies can share liability for deceptive endorsements they help create. In August 2024 the FTC announced a separate final rule banning fake reviews and testimonials, including ones attributed to people who don't exist, which took effect that October.
 
 Google has its own rule. Its spam policies treat buying or selling links that pass ranking credit as link spam, and it asks that paid placements carry `rel="sponsored"`. A sponsored article can still describe you well; it just shouldn't pretend to be editorial or pass link value.
 

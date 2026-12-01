@@ -17,7 +17,7 @@ AI answers are stitched together from whatever the system retrieves plus whateve
 
 ## Step 1: Collect the errors properly
 
-Run the same handful of questions across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google with AI Overviews and AI Mode. Ask the plain questions a stranger would ask: who is this, what do they do, where are they based, what have they done. Save each answer with the date and the sources it cites. Run the set two or three times, because answers vary between runs, and an error that shows up every time matters more than a one-off.
+Run the same handful of questions across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google with [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode. Ask the plain questions a stranger would ask: who is this, what do they do, where are they based, what have they done. Save each answer with the date and the sources it cites. Run the set two or three times, because answers vary between runs, and an error that shows up every time matters more than a one-off.
 
 ## Step 2: Trace each error to a source
 
@@ -28,10 +28,10 @@ Most assistants now show citations. Follow them. For each wrong fact, sort it in
 
 ## Step 3: Fix what you control first
 
-Your own pages carry the most weight, because they're the most authoritative source about you. On your About page:
+Your own pages carry the most weight, because they're the most authoritative source about you. On your [About page](https://christopherabraham.com/guides/about-page-ai/):
 - State the correct facts in plain sentences, with the specific words that remove ambiguity: the full place name, the full company name, the exact role.
 - Where a mistake is common, correct it explicitly. A line like "Salt Lake, the Honolulu neighborhood, not the city in Utah" gives every crawler the correction in your own words.
-- Add Person or Organization structured data with your name, alternate names, job title, location, and links to your official profiles.
+- Add Person or Organization [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) with your name, alternate names, job title, location, and links to your official profiles.
 - Keep the page fast and in plain HTML, so crawlers that don't run JavaScript still read every word.
 
 ## Step 4: Fix or outweigh other sources

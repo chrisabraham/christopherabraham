@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-Core Web Vitals are Google's three measurements of how a page feels to a real person: how fast it shows up, how quickly it responds, and whether it holds still. They're a modest ranking factor and a large conversion factor. Here's what each one means and what usually fixes it.
+[Core Web Vitals](https://gerriscorp.com/guides/core-web-vitals/) are Google's three measurements of how a page feels to a real person: how fast it shows up, how quickly it responds, and whether it holds still. They're a modest ranking factor and a large conversion factor. Here's what each one means and what usually fixes it.
 
 ## The three measurements
 
@@ -24,7 +24,7 @@ How much content jumps around while the page loads, the effect that makes you ta
 
 ## Field data versus lab data
 
-This confuses almost everyone. **Field data** comes from real Chrome users visiting your site over the past 28 days, collected in the Chrome UX Report. It's what Google uses for ranking and what Search Console's Core Web Vitals report shows. A page passes when 75% of visits meet the "good" threshold.
+This confuses almost everyone. **Field data** comes from real Chrome users visiting your site over the past 28 days, collected in the Chrome UX Report. It's what Google uses for ranking and what [Search Console](https://gerriscorp.com/services/search-console/)'s Core Web Vitals report shows. A page passes when 75% of visits meet the "good" threshold.
 
 **Lab data** is a single simulated test, like the score at the top of PageSpeed Insights or Lighthouse in your browser. It's useful for diagnosing causes, but it isn't the number Google judges you on. A site can score 95 in the lab and fail in the field because real visitors use slower phones and networks, or the reverse.
 
@@ -72,6 +72,7 @@ For hands-on help, see [Core Web Vitals and Cloudflare](https://christopherabrah
 ## Related reading
 
 More guides on migrations, redirects, and speed:
+- [Don't Spook Google: The Restomod Doctrine for Websites](https://christopherabraham.com/guides/dont-spook-google/)
 - [Ten rules for 301 redirects that keep your rankings](https://christopherabraham.com/guides/redirect-rules/)
 - [Moving a website? Check its images and PDFs before closing the old host](https://christopherabraham.com/guides/media-migration/)
 

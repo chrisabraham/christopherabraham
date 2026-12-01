@@ -22,7 +22,7 @@ Cyber Monday is a separate search with its own audience, so it can earn its own 
 
 ## When to publish
 
-Google Trends shows searches for Black Friday building for weeks before the day, every year. Publish the page, or refresh last year's, by early November. If you can't reveal the deals yet, say what's coming: which departments, when the sale opens, how to get notified. That gives Google something real to index. On the day the deals go live, update the page and request recrawling of that URL in Search Console's URL Inspection tool.
+Google Trends shows searches for Black Friday building for weeks before the day, every year. Publish the page, or refresh last year's, by early November. If you can't reveal the deals yet, say what's coming: which departments, when the sale opens, how to get notified. That gives Google something real to index. On the day the deals go live, update the page and request recrawling of that URL in [Search Console](https://gerriscorp.com/services/search-console/)'s URL Inspection tool.
 
 Link to the page from the home page and the main navigation while the sale runs. That link is the strongest signal you can send about which page matters this month.
 
@@ -30,7 +30,7 @@ Link to the page from the home page and the main navigation while the sale runs.
 
 Write a few paragraphs a shopper would read: what's on sale, the dates, shipping cutoffs for delivery before the holidays, the return window for gifts, and how the discount is applied. Then link to the actual sale products and categories. A page that's only a banner and a countdown clock has nothing for a search engine or an AI assistant to quote.
 
-Prices belong on the product pages. If those pages carry merchant listing structured data, the sale price can appear in Google's shopping results. Check that the price in the markup matches the visible price on the day the sale starts; when they disagree, Google has two prices and no reason to trust either.
+Prices belong on the product pages. If those pages carry merchant listing [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), the sale price can appear in Google's shopping results. Check that the price in the markup matches the visible price on the day the sale starts; when they disagree, Google has two prices and no reason to trust either.
 
 ## After the sale
 

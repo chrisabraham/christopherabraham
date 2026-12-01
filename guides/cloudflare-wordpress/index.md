@@ -19,7 +19,7 @@ Every DNS record in Cloudflare shows a cloud. A gray cloud means DNS only: Cloud
 - Compresses files on the way out.
 - Provides HTTPS certificates at no cost.
 - Absorbs denial of service attacks before they reach your host.
-- Tells Bing and other engines that support IndexNow when your content changes, through a free feature called Crawler Hints.
+- Tells Bing and other engines that support [IndexNow](https://gerris.ai/guides/what-is-indexnow/) when your content changes, through a free feature called Crawler Hints.
 
 ## The paid features that matter for WordPress
 - **Automatic Platform Optimization (APO):** caches whole WordPress pages at Cloudflare's edge, so even the first byte arrives fast from anywhere. It works with the official Cloudflare WordPress plugin, comes included with the Pro plan and above, and costs $5 a month on the free plan.
@@ -34,7 +34,7 @@ Even though Cloudflare can cost nothing, when a WordPress site runs through it I
 4. **Set SSL/TLS to Full (strict)**, which requires a valid certificate on your host; most hosts provide one free. Flexible mode can trap WordPress in an endless redirect loop.
 5. **Switch on Always Use HTTPS,** then HSTS once every page loads securely.
 6. **Install the official Cloudflare WordPress plugin,** connect it, and turn on APO if you have it, so your cache clears automatically when you publish or edit.
-7. **Check the bot and AI crawler settings.** Make sure search engines and the AI crawlers you want, such as the ones behind ChatGPT search and Perplexity, aren't blocked. I let them in; being cited by AI assistants is part of being found.
+7. **Check the bot and AI crawler settings.** Make sure search engines and the [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) you want, such as the ones behind ChatGPT search and Perplexity, aren't blocked. I let them in; being cited by [AI assistants](https://gerriscorp.com/guides/ai-assistants/) is part of being found.
 8. **Turn on Crawler Hints** under Caching.
 9. **Test** your home page and a post in PageSpeed Insights before and after.
 

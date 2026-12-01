@@ -8,13 +8,13 @@ A custom closet and wardrobe company with showrooms in several states ran everyt
 
 ## The engagement
 
-A fixed-price project in milestones, delivering recommendations and structured data ready for the developer to install.
+A fixed-price project in milestones, delivering recommendations and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) ready for the developer to install.
 
 ## What I delivered
 
 ### A clear entity model
 
-The company described as the parent organization, and each showroom as a branch of it, so search engines and AI assistants can tell which is the brand and which is one of its locations. The JSON-LD states that relationship explicitly.
+The company described as the parent organization, and each showroom as a branch of it, so search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) can tell which is the brand and which is one of its locations. The JSON-LD states that relationship explicitly.
 
 ### Organization and product markup
 
@@ -22,7 +22,7 @@ Home page and product JSON-LD, validated and ready to install.
 
 ### Location pages matched to profiles
 
-Each Google Business Profile linking to a page about that specific showroom, rather than to the home page.
+Each [Google Business Profile](https://gerriscorp.com/services/google-business-profile/) linking to a page about that specific showroom, rather than to the home page.
 
 ### Profiles and town pages with separate jobs
 

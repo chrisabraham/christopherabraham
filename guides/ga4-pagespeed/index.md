@@ -42,7 +42,7 @@ The fix keeps every analytics command and moves only the script download. The pa
 </script>
 ```
 
-Keep your consent mode defaults above the config line, exactly where they were. They are commands in the same queue and run before anything is sent.
+Keep your [consent mode](https://gerriscorp.com/guides/ga4-consent-mode/) defaults above the config line, exactly where they were. They are commands in the same queue and run before anything is sent.
 
 ## The result
 

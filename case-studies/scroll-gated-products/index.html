@@ -930,7 +930,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    "dateModified": "2026-10-06",
    "image": "https://christopherabraham.com/cards/case-studies-scroll-gated-products.png",
    "inLanguage": "en-US",
-   "wordCount": 315
+   "wordCount": 317
   }
  ]
 }
@@ -966,10 +966,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p>Forensic diagnosis and technical direction. The client's contractor owned implementation; I owned the evidence and the specification.</p>
 
 <h2>What the crawl showed</h2>
-<p>I crawled the site twice with Screaming Frog, once reading raw HTML and once rendering JavaScript, and compared extracted word counts by template. Category pages yielded thousands of words. Flagship product pages, each weighing more than 1.2 MB, yielded only 250 to 400.</p>
+<p>I crawled the site twice with <a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a>, once reading raw HTML and once rendering JavaScript, and compared extracted word counts by template. Category pages yielded thousands of words. Flagship product pages, each weighing more than 1.2 MB, yielded only 250 to 400.</p>
 
 <h2>The mechanism</h2>
-<p>The product template wrapped its specifications, FAQs, and reviews in Alpine.js directives that created those sections only when a shopper scrolled them into view: an <code>x-intersect</code> trigger around an <code>x-if</code> block. Googlebot renders pages in a tall viewport without scrolling the way people do, so those sections were never built. Search Console agreed: a selective cluster of product URLs sat in "Crawled, currently not indexed" while the rest of the site was fine.</p>
+<p>The product template wrapped its specifications, FAQs, and reviews in Alpine.js directives that created those sections only when a shopper scrolled them into view: an <code>x-intersect</code> trigger around an <code>x-if</code> block. Googlebot renders pages in a tall viewport without scrolling the way people do, so those sections were never built. <a href="https://gerriscorp.com/services/search-console/">Search Console</a> agreed: a selective cluster of product URLs sat in "Crawled, currently <a href="https://christopherabraham.com/services/indexing/">not indexed</a>" while the rest of the site was fine.</p>
 
 <h2>The second problem, kept separate</h2>
 <p>During the same months, a burst of spam backlinks from cloud-hosting ranges arrived, along with a redirect fault. Tempting as it was to blame everything on one cause, I documented that track separately and requested fuller Search Console access to investigate it on its own evidence.</p>

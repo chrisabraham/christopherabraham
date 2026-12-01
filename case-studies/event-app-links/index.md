@@ -4,7 +4,7 @@
 
 # Event discovery app: 2,000 pages with no way in
 
-A nightlife and event discovery app built on Create React App needed roughly 2,000 event pages in Google. After three months, Search Console showed impressions for the home page and close to nothing anywhere else.
+A nightlife and event discovery app built on Create React App needed roughly 2,000 event pages in Google. After three months, [Search Console](https://gerriscorp.com/services/search-console/) showed impressions for the home page and close to nothing anywhere else.
 
 ## The engagement
 

@@ -20,7 +20,7 @@ The archive pages repeat chapter text, so they are now noindex, follow and left 
 
 ## Cutting over in the right order
 
-The old host also ran the domain's DNS, so canceling hosting would have taken DNS down with it. I moved DNS first, with the old records and the Search Console verification record copied exactly, and only then switched the site. A check script confirmed all 953 URLs, the https and www redirects, and the canonicals before I told Google and Bing.
+The old host also ran the domain's DNS, so canceling hosting would have taken DNS down with it. I moved DNS first, with the old records and the [Search Console](https://gerriscorp.com/services/search-console/) verification record copied exactly, and only then switched the site. A check script confirmed all 953 URLs, the https and www redirects, and the canonicals before I told Google and Bing.
 
 ## The point
 

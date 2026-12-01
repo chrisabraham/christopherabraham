@@ -12,11 +12,11 @@ Forensic diagnosis and technical direction. The client's contractor owned implem
 
 ## What the crawl showed
 
-I crawled the site twice with Screaming Frog, once reading raw HTML and once rendering JavaScript, and compared extracted word counts by template. Category pages yielded thousands of words. Flagship product pages, each weighing more than 1.2 MB, yielded only 250 to 400.
+I crawled the site twice with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), once reading raw HTML and once rendering JavaScript, and compared extracted word counts by template. Category pages yielded thousands of words. Flagship product pages, each weighing more than 1.2 MB, yielded only 250 to 400.
 
 ## The mechanism
 
-The product template wrapped its specifications, FAQs, and reviews in Alpine.js directives that created those sections only when a shopper scrolled them into view: an `x-intersect` trigger around an `x-if` block. Googlebot renders pages in a tall viewport without scrolling the way people do, so those sections were never built. Search Console agreed: a selective cluster of product URLs sat in "Crawled, currently not indexed" while the rest of the site was fine.
+The product template wrapped its specifications, FAQs, and reviews in Alpine.js directives that created those sections only when a shopper scrolled them into view: an `x-intersect` trigger around an `x-if` block. Googlebot renders pages in a tall viewport without scrolling the way people do, so those sections were never built. [Search Console](https://gerriscorp.com/services/search-console/) agreed: a selective cluster of product URLs sat in "Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)" while the rest of the site was fine.
 
 ## The second problem, kept separate
 

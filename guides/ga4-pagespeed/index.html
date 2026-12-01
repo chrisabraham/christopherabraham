@@ -1048,7 +1048,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     addEventListener('load', function () { setTimeout(load, 4000); });
   })();
 &lt;/script&gt;</code></pre>
-<p>Keep your consent mode defaults above the config line, exactly where they were. They are commands in the same queue and run before anything is sent.</p>
+<p>Keep your <a href="https://gerriscorp.com/guides/ga4-consent-mode/">consent mode</a> defaults above the config line, exactly where they were. They are commands in the same queue and run before anything is sent.</p>
 
 <h2 id="section-the-result" tabindex="-1">The result</h2>
 <p>I tested the original and the deferred version of the same page side by side, twice each, with Lighthouse in mobile mode on the same machine. The original scored 73 and 80, with 1,760 and 890 milliseconds of blocking time. The deferred version scored 100 both times, with 40 and 30 milliseconds. The two pages I measured on this site afterward scored 98 and 100.</p>

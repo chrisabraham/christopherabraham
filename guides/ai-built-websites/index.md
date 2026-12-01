@@ -16,7 +16,7 @@ Defaults change quickly, so check rather than assume. Lovable is a good example.
 
 ## The two minute test
 
-Open a page, then open its source with View Source (not the inspector, which shows the page after scripts run). Search the source for a sentence from the middle of the page. If it's there, crawlers that don't run JavaScript can read it. If the source is mostly a single empty `div` and a script tag, your content exists only after rendering. For a fuller picture, run the URL through Search Console's URL Inspection tool and look at the rendered HTML Google captured. My [text browser test](https://christopherabraham.com/guides/lynx-test/) is another quick way to see a page the way the simplest bots do.
+Open a page, then open its source with View Source (not the inspector, which shows the page after scripts run). Search the source for a sentence from the middle of the page. If it's there, crawlers that don't run JavaScript can read it. If the source is mostly a single empty `div` and a script tag, your content exists only after rendering. For a fuller picture, run the URL through [Search Console](https://gerriscorp.com/services/search-console/)'s URL Inspection tool and look at the rendered HTML Google captured. My [text browser test](https://christopherabraham.com/guides/lynx-test/) is another quick way to see a page the way the simplest bots do.
 
 ## Check that every page has its own address
 
@@ -24,20 +24,20 @@ Search engines index URLs. If the "Services" and "About" sections are views insi
 
 ## Check the links are real links
 
-Generated code often moves between pages with a button and a click handler. It works for people and is invisible to crawlers. Google says plainly that it can follow links only when they're `<a>` elements with an `href`. Crawl the site with a crawler such as Screaming Frog; if it finds only the home page, your navigation is the reason. Ask the builder to change navigation to its router's link component, which produces real anchors.
+Generated code often moves between pages with a button and a click handler. It works for people and is invisible to crawlers. Google says plainly that it can follow links only when they're `<a>` elements with an `href`. Crawl the site with a crawler such as [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/); if it finds only the home page, your navigation is the reason. Ask the builder to change navigation to its router's link component, which produces real anchors.
 
 ## Check titles and descriptions per page
 
-A common result of a fast build is one title, written for the home page, on every URL. Look at the browser tab on five different pages. Each needs its own title and meta description, present in the HTML the server sends. The same goes for the canonical tag: one that points every page at the home page tells Google to ignore the rest.
+A common result of a fast build is one title, written for the home page, on every URL. Look at the browser tab on five different pages. Each needs its own title and meta description, present in the HTML the server sends. The same goes for the [canonical tag](https://gerriscorp.com/guides/canonical-tags/): one that points every page at the home page tells Google to ignore the rest.
 
 ## Check what a missing page returns
 
-Type a nonsense address on your site. Single page apps often show a friendly "not found" message while telling crawlers everything is fine, with a 200 status code. Google calls these soft 404s, and a site with many of them wastes crawling on pages that don't exist. A missing page should return a real 404, and a moved page a 301 redirect.
+Type a nonsense address on your site. Single page apps often show a friendly "not found" message while telling crawlers everything is fine, with a 200 status code. Google calls these soft 404s, and a site with many of them wastes crawling on pages that don't exist. A missing page should return a real 404, and a moved page a [301 redirect](https://gerriscorp.com/guides/301-redirects/).
 
 ## Give crawlers a map and an open door
 - **A sitemap.** An XML sitemap listing every real page, submitted in Google Search Console and Bing Webmaster Tools.
 - **A robots.txt that allows the bots you want.** Check it by hand; generated files sometimes block everything, a leftover from a staging setup.
-- **Structured data.** Organization or LocalBusiness markup in the server HTML, matching what the page says. My [small business schema guide](https://christopherabraham.com/guides/small-business-schema/) has examples.
+- **[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).** Organization or LocalBusiness markup in the server HTML, matching what the page says. My [small business schema guide](https://christopherabraham.com/guides/small-business-schema/) has examples.
 
 ## Own the code
 

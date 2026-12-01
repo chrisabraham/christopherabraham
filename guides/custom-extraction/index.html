@@ -1006,7 +1006,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <main id="main">
 <h1>Screaming Frog custom extraction recipes for sitewide SEO audits</h1>
 <p class="byline">By <a href="../../about/">Christopher Abraham</a> · Published <time datetime="2026-10-13">October 13, 2026</time></p>
-<p class="lead">The standard Screaming Frog tabs answer the standard questions. Custom extraction answers yours. With a few lines of XPath or regex, every URL in a crawl gets a new column holding exactly the fact you need, and a question like "which templates are missing a canonical?" becomes a sort and a filter. These are the extractors I load into almost every audit.</p>
+<p class="lead">The standard <a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a> tabs answer the standard questions. Custom extraction answers yours. With a few lines of XPath or regex, every URL in a crawl gets a new column holding exactly the fact you need, and a question like "which templates are missing a canonical?" becomes a sort and a filter. These are the extractors I load into almost every audit.</p>
 
 <details class="guide-contents">
   <summary>On this page</summary>
@@ -1042,10 +1042,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 
 <h2 id="section-indexing-and-canonical-recipes" tabindex="-1">Indexing and canonical recipes</h2>
 <ul>
-  <li><strong>Canonical count</strong> (XPath, Function Value): <code>count(//link[@rel='canonical'])</code>. More than one canonical tag on a page is a conflict worth fixing at once.</li>
+  <li><strong>Canonical count</strong> (XPath, Function Value): <code>count(//link[@rel='canonical'])</code>. More than one <a href="https://gerriscorp.com/guides/canonical-tags/">canonical tag</a> on a page is a conflict worth fixing at once.</li>
   <li><strong>Canonical target</strong> (XPath, Extract Inner HTML): <code>//link[@rel='canonical']/@href</code>. Screaming Frog reports canonicals already; I extract it anyway when I need it beside other custom columns in one export.</li>
   <li><strong>Robots meta</strong> (XPath, Extract Inner HTML): <code>//meta[@name='robots']/@content</code>. Catches noindex left behind from a staging site.</li>
-  <li><strong>Hreflang values</strong> (XPath, Extract Inner HTML): <code>//link[@rel='alternate'][@hreflang]/@hreflang</code>. A quick check that every language version lists the same set.</li>
+  <li><strong><a href="https://gerriscorp.com/guides/hreflang/">Hreflang</a> values</strong> (XPath, Extract Inner HTML): <code>//link[@rel='alternate'][@hreflang]/@hreflang</code>. A quick check that every language version lists the same set.</li>
 </ul>
 
 <h2 id="section-structured-data-recipes" tabindex="-1">Structured data recipes</h2>

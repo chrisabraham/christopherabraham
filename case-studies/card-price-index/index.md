@@ -8,14 +8,14 @@ A new site publishing prices for more than 20,000 trading cards, generated progr
 
 ## The engagement
 
-Hourly technical SEO focused on crawling and indexing, working with the owner over Microsoft Teams and with access to the GitHub repository where the site is built.
+Hourly [technical SEO](https://gerriscorp.com/services/technical-seo/) focused on crawling and indexing, working with the owner over Microsoft Teams and with access to the GitHub repository where the site is built.
 
 ## Thinking in collections
 
 A site like this can't be managed page by page. The useful questions are about groups: which page types deserve to be indexed, which URL variations the site's tools and filters create, and how a crawler reaches a card page five levels deep.
 
 ## What I put in place
-- **One sitemap per content type**, so Search Console reports coverage for each group on its own.
+- **One sitemap per content type**, so [Search Console](https://gerriscorp.com/services/search-console/) reports coverage for each group on its own.
 - **A baseline by segment**, so every later change is judged against numbers rather than impressions.
 - **Robots rules for parameter-driven tools** whose endless URL variations add nothing to the index and pull crawl attention from the pages that matter.
 - **Lag-aware checks.** Reports trail reality, so live behavior gets checked before any change is called a success or a failure.

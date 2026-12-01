@@ -4,7 +4,7 @@
 
 # My own podcast: 458 episodes, each with a page of its own
 
-My show, [The Chris Abraham Show](https://thechrisabrahamshow.com/), has published episodes since 2019, and for most of that time it lived only where the platforms put it. On October 8, 2026, I built it a website from its RSS feed with Claude Code. This is the site I point to when someone asks what a podcast website from me looks like, because you can open any page of it right now.
+My show, [The Chris Abraham Show](https://thechrisabrahamshow.com/), has published episodes since 2019, and for most of that time it lived only where the platforms put it. On October 8, 2026, I built it a website from its RSS feed with Claude Code. This is the site I point to when someone asks what a [podcast website](https://christopherabraham.com/services/podcast-website/) from me looks like, because you can open any page of it right now.
 
 ## What the build produced
 
@@ -12,10 +12,10 @@ Claude Code handled the original build described here. For ongoing site work I u
 - 458 episode pages, one per episode, each at an address recorded once and never changed.
 - Full transcripts on 151 episodes, every one the host provides, rendered in the HTML where crawlers can read them.
 - A written description for each of more than 230 distinct cover images, done by looking at the art and quoting any words on it.
-- PodcastEpisode and Person structured data, a 467-address sitemap, an llms.txt file, and IndexNow notices when pages change.
+- PodcastEpisode and Person [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), a 467-address sitemap, an llms.txt file, and [IndexNow](https://gerris.ai/guides/what-is-indexnow/) notices when pages change.
 - An articles section, where episodes that drew a response grow into longer written pieces.
 
-The generator is a single Python file. GitHub Pages hosts the site, Cloudflare handles DNS, and the domain is the only bill.
+The generator is a single Python file. [GitHub Pages](https://gerris.ai/services/github-pages-websites/) hosts the site, Cloudflare handles DNS, and the domain is the only bill.
 
 ## It runs every morning
 

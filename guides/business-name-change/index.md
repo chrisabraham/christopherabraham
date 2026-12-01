@@ -22,9 +22,9 @@ A rename is a tempting moment to add a keyword or a town to the listing name. Do
 
 ## The website and the old name
 
-Search engines and AI assistants will keep meeting your old name for years, in reviews, articles, and directory listings you can't edit. Help them connect the dots.
-- Say it plainly on the About page: the business was formerly known as the old name, and when the change happened.
-- In your Organization or LocalBusiness structured data, set the new name as `name` and keep the old one as `alternateName`.
+Search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) will keep meeting your old name for years, in reviews, articles, and directory listings you can't edit. Help them connect the dots.
+- Say it plainly on the [About page](https://christopherabraham.com/guides/about-page-ai/): the business was formerly known as the old name, and when the change happened.
+- In your Organization or LocalBusiness [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), set the new name as `name` and keep the old one as `alternateName`.
 - If the domain changes too, redirect every old page to its closest new equivalent with permanent 301 redirects, and keep them in place for the long term.
 - Update titles and headings, but don't erase the old name entirely from the site while people still search for it.
 
@@ -38,7 +38,7 @@ Reviews stay attached to the profile through a rename, and new ones will mention
 
 ## Watch the first month
 
-For a few weeks, check that the profile shows the new name, that searches for the old name still find you, and that Search Console isn't reporting a wave of errors from old URLs. Branded searches are the early signal: if people searching either name reach you, the rename worked.
+For a few weeks, check that the profile shows the new name, that searches for the old name still find you, and that [Search Console](https://gerriscorp.com/services/search-console/) isn't reporting a wave of errors from old URLs. Branded searches are the early signal: if people searching either name reach you, the rename worked.
 
 ## Tell your best customers yourself
 

@@ -16,7 +16,7 @@ Alongside crawls and exports, I ran a read-only analysis of the Next.js reposito
 
 ## A conservative disavow
 
-I reviewed the backlink profile and rebuilt the disavow file to drop truly toxic domains while keeping legitimate ones. Over-disavowing throws away the very equity a migration is trying to keep.
+I reviewed the backlink profile and rebuilt the [disavow](https://christopherabraham.com/guides/disavow-links/) file to drop truly toxic domains while keeping legitimate ones. Over-disavowing throws away the very equity a migration is trying to keep.
 
 ## After launch
 

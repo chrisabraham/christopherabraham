@@ -11,7 +11,7 @@ A local junk removal company had a modern website: content in Sanity, hosting on
 - Many pages shared the same title and meta description.
 - Heading levels were skipped or repeated.
 - Missing pages answered with a 200 status, producing soft 404s.
-- Canonical tags and structured data were missing or inconsistent.
+- Canonical tags and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) were missing or inconsistent.
 
 ## Division of labor
 
@@ -20,7 +20,7 @@ The developer handled the infrastructure: prerendered HTML and deployment change
 ## How the result was checked
 - Crawls before and after prerendering, comparing extracted text.
 - Raw HTML fetched from production to confirm content was present without scripts.
-- Search Console's live URL test on representative pages.
+- [Search Console](https://gerriscorp.com/services/search-console/)'s live URL test on representative pages.
 - A sitewide review of titles, descriptions, canonicals, and status codes.
 
 ## Why this way of working helps

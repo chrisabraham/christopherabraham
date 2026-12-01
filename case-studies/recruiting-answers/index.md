@@ -8,7 +8,7 @@ An AI research company was hiring engineers in Palo Alto and across the Bay Area
 
 ## The engagement
 
-A defined AI search visibility audit with recommendations.
+A defined [AI search visibility](https://gerris.ai/guides/how-to-measure-ai-search-visibility/) audit with recommendations.
 
 ## What I examined
 - Whether, and how, the company appeared when assistants were asked the questions engineers ask about jobs, employers, and compensation.
@@ -18,7 +18,7 @@ A defined AI search visibility audit with recommendations.
 
 ## What I recommended
 - Careers pages and FAQs rewritten around candidates' actual questions.
-- Metadata and structured data for careers and company pages.
+- Metadata and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) for careers and company pages.
 - Compensation facts drawn from the company's approved figures, stated clearly enough for assistants to quote correctly.
 - Third-party references worth pursuing, since assistants treat outside sources as corroboration.
 

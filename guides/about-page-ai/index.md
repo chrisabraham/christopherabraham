@@ -14,7 +14,7 @@ Open with your current work in one or two sentences: your role, your specialty, 
 
 ## Prefer facts to adjectives
 
-"Passionate, results-driven innovator" tells a machine nothing it can verify. "Technical SEO consultant in Arlington, Virginia, Top Rated on Upwork with more than 125 completed jobs" gives it four checkable facts. Rewrite every claim into something specific: a number, a name, a place, a credential, a link.
+"Passionate, results-driven innovator" tells a machine nothing it can verify. "[Technical SEO](https://gerriscorp.com/services/technical-seo/) consultant in Arlington, Virginia, Top Rated on Upwork with more than 125 completed jobs" gives it four checkable facts. Rewrite every claim into something specific: a number, a name, a place, a credential, a link.
 
 ## Include a summary table
 
@@ -34,7 +34,7 @@ If assistants already get something wrong about you, say the right version plain
 
 ## Handle names deliberately
 
-If you go by more than one name, say so in a sentence and list the names in your structured data's alternateName. Include your full name with your middle name once; it separates you from namesakes and matches formal records.
+If you go by more than one name, say so in a sentence and list the names in your [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/)'s alternateName. Include your full name with your middle name once; it separates you from namesakes and matches formal records.
 
 ## Be careful with dates
 
@@ -58,7 +58,7 @@ End with a short list of places to verify you: your marketplace profile, LinkedI
 
 ## Keep it fast and plain
 
-An About page should be readable with scripts off: plain HTML text, a compressed headshot with descriptive alt text, and no content hidden in sliders or tabs. Many AI crawlers never run JavaScript.
+An About page should be readable with scripts off: plain HTML text, a compressed headshot with descriptive alt text, and no content hidden in sliders or tabs. Many [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) never run JavaScript.
 
 ## A quick checklist
 - Current role, specialty, and location in the first two sentences.

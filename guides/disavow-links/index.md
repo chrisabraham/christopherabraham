@@ -21,7 +21,7 @@ Third party backlink tools count everything they find, and they find a lot of ga
 Spikes also coincide with real traffic losses often enough to be framed for them. This year a client's tool showed close to nine times the usual monthly count of new referring links in the same weeks that branded searches fell. The links were real and ugly. They were also not the only thing that changed that month, so they went into the investigation as one hypothesis with a test, rather than as the answer.
 
 ## When a spike deserves attention
-- **Search Console shows a manual action** for unnatural links to your site. This is the case the tool was built for.
+- **[Search Console](https://gerriscorp.com/services/search-console/) shows a manual action** for unnatural links to your site. This is the case the tool was built for.
 - **Someone bought links in your name.** A previous agency, an old owner, or an overeager employee paid for placements, link exchanges, or private blog network posts. Google's spam policies treat those as link schemes whoever arranged them.
 - **The pattern is targeted.** Hundreds of exact match commercial anchors pointing at one money page look like an attempt to trip a filter, which is different from random scraper noise.
 - **The links point at real pages and the timing fits a loss** that survives every other test. Even then, the disavow is a contained experiment, not a cure.

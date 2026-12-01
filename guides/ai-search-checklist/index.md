@@ -6,11 +6,11 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-AI assistants answer questions by retrieving pages, reading them quickly, and quoting what's clear. This checklist covers what has to be true for your site to be retrieved, understood, and cited. Work through it in order; the early items block everything after them.
+[AI assistants](https://gerriscorp.com/guides/ai-assistants/) answer questions by retrieving pages, reading them quickly, and quoting what's clear. This checklist covers what has to be true for your site to be retrieved, understood, and cited. Work through it in order; the early items block everything after them.
 
 ## 1. Can AI crawlers reach you?
 - **robots.txt** allows the crawlers you want. The main ones: GPTBot and OAI-SearchBot (OpenAI), ClaudeBot and Claude-SearchBot (Anthropic), PerplexityBot, Google-Extended (Gemini training), Applebot-Extended, Bingbot (which also feeds Copilot), and CCBot (Common Crawl).
-- **Your CDN and firewall** let them through. Cloudflare, Sucuri, and hosting firewalls can block AI crawlers by default, regardless of robots.txt. Check the setting and check the logs.
+- **Your CDN and firewall** let them through. Cloudflare, Sucuri, and hosting firewalls can block [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) by default, regardless of robots.txt. Check the setting and check the logs.
 - **Pages respond quickly** and without errors. Retrieval systems working against a time limit skip slow pages.
 
 Blocking AI crawlers is a legitimate business choice. Just make it deliberately, knowing that a blocked site can't be cited.
@@ -39,19 +39,19 @@ Googlebot renders JavaScript. Most AI crawlers don't. If the answer isn't in the
 - Pages show who wrote them and when they were last updated.
 
 ## 5. Have you published files for machines?
-- **XML sitemap** with accurate last-modified dates, submitted to Google and Bing.
+- **[XML sitemap](https://christopherabraham.com/guides/xml-sitemaps/)** with accurate last-modified dates, submitted to Google and Bing.
 - **IndexNow** enabled, so Bing learns about changes within minutes.
 - **llms.txt** at your site root: a short Markdown summary of who you are with links to your most important pages. It's an emerging convention, inexpensive to add, and some AI tools already read it.
 - Optionally, clean Markdown versions of key pages linked from llms.txt.
 
 ## 6. Does the rest of the web agree?
-- Your Google Business Profile, Bing Places listing, and Apple Business Connect are complete and consistent.
+- Your [Google Business Profile](https://gerriscorp.com/services/google-business-profile/), Bing Places listing, and Apple Business Connect are complete and consistent.
 - Industry directories and review sites list current information.
 - You know which third-party pages assistants cite when they answer questions in your category, and whether you appear on them.
 - Outdated or wrong information elsewhere has been corrected at the source where possible.
 
 ## 7. Are you measuring it?
-- A fixed set of 20 to 50 prompts your buyers would ask, run across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's AI Overviews.
+- A fixed set of 20 to 50 prompts your buyers would ask, run across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/).
 - The same prompts repeated monthly. Answers vary, so trends matter more than any single answer.
 - For each run: whether you appear, how you're described, whether facts are correct, and which sources are cited.
 - AI assistant referrals segmented in GA4, using referrers such as chatgpt.com, perplexity.ai, gemini.google.com, and copilot.microsoft.com.

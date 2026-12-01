@@ -4,7 +4,7 @@
 
 # Health-testing store: recovering after the SEO plugin went dark
 
-On a WooCommerce store that sells health tests, someone switched off the SEO plugin for a short time. Afterward, indexed pages, organic visits, and referrals from AI assistants all dropped. The owner isn't technical and needed the problem found, fixed, and the recovery demonstrated.
+On a WooCommerce store that sells health tests, someone switched off the SEO plugin for a short time. Afterward, indexed pages, organic visits, and referrals from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) all dropped. The owner isn't technical and needed the problem found, fixed, and the recovery demonstrated.
 
 ## The engagement
 
@@ -12,12 +12,12 @@ Three paid milestones: diagnosis, fixes, and verification. Because the store han
 
 ## Why a few hours matter
 
-On WordPress, the SEO plugin quietly produces titles, descriptions, canonicals, robots directives, structured data, and the XML sitemaps. With it off, crawlers that visit see pages with no canonicals, default titles, and sitemaps that have vanished. Switching it back on doesn't erase what search engines recorded while it was off; they have to recrawl and reconsider.
+On WordPress, the SEO plugin quietly produces titles, descriptions, canonicals, robots directives, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and the XML sitemaps. With it off, crawlers that visit see pages with no canonicals, default titles, and sitemaps that have vanished. Switching it back on doesn't erase what search engines recorded while it was off; they have to recrawl and reconsider.
 
 ## The work
 - URL Inspection on the priority product and information pages.
 - Crawl stats reviewed for changes in Googlebot's visit rate and what it fetched.
-- Sitemaps checked and resubmitted to Google Search Console and Bing Webmaster Tools.
+- Sitemaps checked and resubmitted to Google [Search Console](https://gerriscorp.com/services/search-console/) and Bing Webmaster Tools.
 - A watch list of priority pages for the recovery period.
 - Structured data, Cloudflare settings, and ghost traffic in GA4 reviewed in the same scope.
 

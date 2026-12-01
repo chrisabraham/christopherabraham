@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 24, 2026
 
-Google is testing a rebuilt Performance section inside Google Business Profile, with an Overview that leads with recommendations and separate sections for Engagement, Reviews, Audience, and Search trends. The test arrived about a day after Google launched its new Business Home portal, and it changes what an owner should look at first. I covered the announcement in [my weblog post on the rebuilt scoreboard](https://chrisabraham.net/2026/10/google-rebuilds-the-scoreboard.html) and promised a full guide to reading the new reports. This is that guide, section by section, in the order I read them myself.
+Google is testing a rebuilt Performance section inside [Google Business Profile](https://gerriscorp.com/services/google-business-profile/), with an Overview that leads with recommendations and separate sections for Engagement, Reviews, Audience, and Search trends. The test arrived about a day after Google launched its new Business Home portal, and it changes what an owner should look at first. I covered the announcement in [my weblog post on the rebuilt scoreboard](https://chrisabraham.net/2026/10/google-rebuilds-the-scoreboard.html) and promised a full guide to reading the new reports. This is that guide, section by section, in the order I read them myself.
 
 ## First, check whether you have it
 

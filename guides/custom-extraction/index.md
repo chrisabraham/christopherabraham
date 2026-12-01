@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 13, 2026
 
-The standard Screaming Frog tabs answer the standard questions. Custom extraction answers yours. With a few lines of XPath or regex, every URL in a crawl gets a new column holding exactly the fact you need, and a question like "which templates are missing a canonical?" becomes a sort and a filter. These are the extractors I load into almost every audit.
+The standard [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) tabs answer the standard questions. Custom extraction answers yours. With a few lines of XPath or regex, every URL in a crawl gets a new column holding exactly the fact you need, and a question like "which templates are missing a canonical?" becomes a sort and a filter. These are the extractors I load into almost every audit.
 
 ## Setting it up
 
@@ -27,10 +27,10 @@ One setting matters more than any recipe. Screaming Frog extracts from the raw H
 - **H2 count** (XPath, Function Value): `count(//h2)`. A zero on a long page usually means the template styles its subheads as plain text.
 
 ## Indexing and canonical recipes
-- **Canonical count** (XPath, Function Value): `count(//link[@rel='canonical'])`. More than one canonical tag on a page is a conflict worth fixing at once.
+- **Canonical count** (XPath, Function Value): `count(//link[@rel='canonical'])`. More than one [canonical tag](https://gerriscorp.com/guides/canonical-tags/) on a page is a conflict worth fixing at once.
 - **Canonical target** (XPath, Extract Inner HTML): `//link[@rel='canonical']/@href`. Screaming Frog reports canonicals already; I extract it anyway when I need it beside other custom columns in one export.
 - **Robots meta** (XPath, Extract Inner HTML): `//meta[@name='robots']/@content`. Catches noindex left behind from a staging site.
-- **Hreflang values** (XPath, Extract Inner HTML): `//link[@rel='alternate'][@hreflang]/@hreflang`. A quick check that every language version lists the same set.
+- **[Hreflang](https://gerriscorp.com/guides/hreflang/) values** (XPath, Extract Inner HTML): `//link[@rel='alternate'][@hreflang]/@hreflang`. A quick check that every language version lists the same set.
 
 ## Structured data recipes
 

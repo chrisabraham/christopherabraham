@@ -44,7 +44,7 @@ Different crawler purposes also deserve separate decisions. OpenAI documents OAI
 
 ## Use IndexNow without confusing notification with a citation
 
-IndexNow tells participating search engines that a URL was added, changed, or removed. It can improve discovery of a meaningful update. Bing is a participant; Google is not listed among the participating endpoints in the documentation checked for this guide. An accepted notification is not a promise to index or recommend the page.
+[IndexNow](https://gerris.ai/guides/what-is-indexnow/) tells participating search engines that a URL was added, changed, or removed. It can improve discovery of a meaningful update. Bing is a participant; Google is not listed among the participating endpoints in the documentation checked for this guide. An accepted notification is not a promise to index or recommend the page.
 
 The useful connection to AI search is indirect: fresher search indexes can help products that retrieve from those indexes. IndexNow does not deliver every article to every AI crawler. I would pair it with a valid sitemap, ordinary internal links, and Bing Webmaster Tools rather than describe it as a universal AI feed.
 

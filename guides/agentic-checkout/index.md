@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 28, 2026
 
-Every week a shop owner asks me how to get a buy button inside ChatGPT. The honest answer changed twice in the last year, and most of the advice still circulating describes a program that has since been reorganized. Here is where buying inside AI assistants actually stands, and the work that pays off no matter which program wins.
+Every week a shop owner asks me how to get a buy button inside ChatGPT. The honest answer changed twice in the last year, and most of the advice still circulating describes a program that has since been reorganized. Here is where buying inside [AI assistants](https://gerriscorp.com/guides/ai-assistants/) actually stands, and the work that pays off no matter which program wins.
 
 ## What OpenAI launched, and what it changed
 
@@ -24,7 +24,7 @@ Product pages still matter when no feed exists. ChatGPT's shopping answers draw 
 
 Google took a different road. Its Universal Commerce Protocol is an open standard for agentic commerce, and its first job is direct buying inside AI Mode in Google Search and on Gemini on the web. The shopper pays with Google Pay using details saved in Google Wallet, while the merchant stays the seller of record.
 
-The details matter for a small shop. According to Google's Merchant Center help, the feature covers eligible products in the United States, Canada, and Australia, and it is open to select merchants through an early access interest form. A product shows the Buy button only when its listing carries the `native_commerce` attribute with checkout eligibility set. The merchant also needs a Google Pay and Wallet Console account, and a payment provider can handle that onboarding. Google lists multi item carts, loyalty account linking, and order tracking and returns as roadmap items, which tells you how early this is.
+The details matter for a small shop. According to Google's [Merchant Center](https://christopherabraham.com/guides/merchant-center-free-listings/) help, the feature covers eligible products in the United States, Canada, and Australia, and it is open to select merchants through an early access interest form. A product shows the Buy button only when its listing carries the `native_commerce` attribute with checkout eligibility set. The merchant also needs a Google Pay and Wallet Console account, and a payment provider can handle that onboarding. Google lists multi item carts, loyalty account linking, and order tracking and returns as roadmap items, which tells you how early this is.
 
 Your Merchant Center feed is the foundation for all of it. If your feed is messy today, the buy button is not your next step. My guide to [Merchant Center free listings](https://christopherabraham.com/guides/merchant-center-free-listings/) covers the feed errors to fix first.
 
@@ -33,7 +33,7 @@ Your Merchant Center feed is the foundation for all of it. If your feed is messy
 None of this requires you to bet on a winner. The same five pieces of work help in ChatGPT, in AI Mode, and in plain Google Shopping:
 - Clean your product data: one variant per row, real stock levels, prices that match the page, and images of the actual item.
 - Publish shipping, returns, and contact pages at stable addresses, written plainly enough that a machine can quote them.
-- Mark up product pages with structured data that matches the visible page. My [schema guide for small businesses](https://christopherabraham.com/guides/small-business-schema/) has the code.
+- Mark up product pages with [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) that matches the visible page. My [schema guide for small businesses](https://christopherabraham.com/guides/small-business-schema/) has the code.
 - Join the waitlists that fit your market, and read the requirements before you apply rather than after.
 - Tag the traffic. OpenAI suggests a `utm_medium=feed` parameter on feed links, so you can tell ChatGPT shoppers apart in analytics.
 

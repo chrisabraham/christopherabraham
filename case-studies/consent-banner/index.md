@@ -4,7 +4,7 @@
 
 # Film review site: a consent tool that emptied every article for Google
 
-A WordPress site publishing film reviews in English and Italian had a strange split: Bing indexed it normally, while Google left almost every review out. No crawl errors, no manual action, just a long list of pages marked "Crawled, currently not indexed."
+A WordPress site publishing film reviews in English and Italian had a strange split: Bing indexed it normally, while Google left almost every review out. No crawl errors, no manual action, just a long list of pages marked "Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)."
 
 ## The engagement
 

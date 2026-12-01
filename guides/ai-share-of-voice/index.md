@@ -19,9 +19,9 @@ The set stays stable from month to month. New questions go on the end so earlier
 I split every set into three groups, because they measure different things and a single blended number hides the gap that matters.
 - **Branded questions** name you: "Who is this company?" "Is this consultant any good?" They test whether assistants know you and describe you correctly.
 - **Open questions** are the ones buyers ask before they have a name: "Who should I hire to fix my JavaScript indexing?" "Recommend an agency for a B2B AI search program." These measure whether you are in the consideration set at all.
-- **How-to questions** ask for an answer your content provides: "How do I fix Crawled, currently not indexed?" They show whether your guides get cited as a source.
+- **How-to questions** ask for an answer your content provides: "How do I fix Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)?" They show whether your guides get cited as a source.
 
-Pull the wording from places buyers speak in their own words: Search Console queries, sales call notes, the first lines of inbound emails, and the questions clients ask on a first call. Sixteen questions is a workable start for one person or a small firm. A client program usually runs forty to a hundred.
+Pull the wording from places buyers speak in their own words: [Search Console](https://gerriscorp.com/services/search-console/) queries, sales call notes, the first lines of inbound emails, and the questions clients ask on a first call. Sixteen questions is a workable start for one person or a small firm. A client program usually runs forty to a hundred.
 
 ## Record four things from every answer
 
@@ -43,7 +43,7 @@ The names that appear when you are absent tell you what the assistants are worki
 
 ## Know the limits before you report the number
 
-An API call with web search is close to what a person sees in the assistant's app, and the two are not identical. The app adds memory, personalization, and the user's location. Google says AI Overviews and AI Mode use different models and techniques, so their answers and links vary between the two features as well. Report the trend across runs, name the engine and the date on every figure, and keep the raw answers so anyone can check a number against the words behind it.
+An API call with web search is close to what a person sees in the assistant's app, and the two are not identical. The app adds memory, personalization, and the user's location. Google says [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode use different models and techniques, so their answers and links vary between the two features as well. Report the trend across runs, name the engine and the date on every figure, and keep the raw answers so anyone can check a number against the words behind it.
 
 Bing Webmaster Tools now reports citations of your pages in Copilot answers, and Search Console includes AI features in its performance data. Use both beside the question set: they count what actually happened on those platforms, and the question set shows what you would see if you asked.
 

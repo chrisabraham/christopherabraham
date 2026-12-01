@@ -20,7 +20,7 @@ When a brand is also a common word, Google needs extra help deciding that a sear
 
 ## Result
 
-While I worked on it, the gym's Business Profile reports showed monthly interactions rising from 269 to 1,019 over about six months. Phone calls went from 7 a month to 56, direction requests from 108 to 754, and website visits from the profile from 153 to 209. In one spring month, Search Console recorded 138 clicks from 3,240 impressions, and the brand plus town search alone brought 40 of those clicks. A new facility was also becoming better known in that period, so I credit the work with removing the confusion rather than with every new member.
+While I worked on it, the gym's Business Profile reports showed monthly interactions rising from 269 to 1,019 over about six months. Phone calls went from 7 a month to 56, direction requests from 108 to 754, and website visits from the profile from 153 to 209. In one spring month, [Search Console](https://gerriscorp.com/services/search-console/) recorded 138 clicks from 3,240 impressions, and the brand plus town search alone brought 40 of those clicks. A new facility was also becoming better known in that period, so I credit the work with removing the confusion rather than with every new member.
 
 ## What I'd do the same way today
 

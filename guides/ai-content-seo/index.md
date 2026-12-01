@@ -14,9 +14,9 @@ When ChatGPT arrived, Google published its position plainly: appropriate use of 
 
 ## What changed on October 1, 2026
 
-Google rewrote its page on using generative AI content, and it now says: "It is critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing." The same review applies to the parts of a page people forget about: title tags, meta descriptions, structured data, and image alt text, all of which can appear in search results. If an AI tool wrote your metadata, a person should check it.
+Google rewrote its page on using generative AI content, and it now says: "It is critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing." The same review applies to the parts of a page people forget about: title tags, meta descriptions, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and image alt text, all of which can appear in search results. If an AI tool wrote your metadata, a person should check it.
 
-The page also suggests telling readers how content was created, in a way that makes sense for your audience. Sellers using Google Merchant Center have firmer rules: AI-generated product images need embedded metadata saying so, and AI-generated product titles and descriptions must be labeled.
+The page also suggests telling readers how content was created, in a way that makes sense for your audience. Sellers using Google [Merchant Center](https://christopherabraham.com/guides/merchant-center-free-listings/) have firmer rules: AI-generated product images need embedded metadata saying so, and AI-generated product titles and descriptions must be labeled.
 
 ## Fake authors are now named as deception
 
@@ -36,7 +36,7 @@ In July 2026, Ahrefs examined pages ranking in Google and estimated how much of 
 
 ## A safe way to use AI for your site
 1. **Use AI where it's strong:** research, outlines, first drafts, summaries of your own notes, and variations to choose from.
-2. **Add what only you have:** your prices, process, photos, customer stories, mistakes, and opinions. This is the part search engines and AI assistants can't find anywhere else.
+2. **Add what only you have:** your prices, process, photos, customer stories, mistakes, and opinions. This is the part search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) can't find anywhere else.
 3. **Fact check every claim,** every number, every quote, and every link before publishing. Treat the draft as a confident intern's work.
 4. **Review the metadata too:** titles, descriptions, structured data, and alt text.
 5. **Put a real name on it,** the person who knows the subject and stands behind the page.

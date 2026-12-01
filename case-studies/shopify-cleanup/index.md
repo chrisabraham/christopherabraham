@@ -16,7 +16,7 @@ A family-owned fly fishing retailer moved its store from Squarespace to Shopify.
 
 ## Hands-on work
 
-First, a pass through product titles, descriptions, metadata, and category assignments. Then structured data, done in a duplicate of the live theme so the store was never at risk. I added Organization markup and a Product block, then discovered the theme already emitted a more complete Product block of its own. I traced the overlap and left exactly one valid block. Review stars needed the reviews app's metafield namespace confirmed before they could be wired in correctly.
+First, a pass through product titles, descriptions, metadata, and category assignments. Then [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), done in a duplicate of the live theme so the store was never at risk. I added Organization markup and a Product block, then discovered the theme already emitted a more complete Product block of its own. I traced the overlap and left exactly one valid block. Review stars needed the reviews app's metafield namespace confirmed before they could be wired in correctly.
 
 ## Checks
 

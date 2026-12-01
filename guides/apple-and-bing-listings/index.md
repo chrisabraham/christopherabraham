@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 26, 2026
 
-Local SEO conversations start and end with the Google Business Profile, and for good reason. But every iPhone owner who asks Siri for a nearby locksmith, taps a business in Apple Maps, or opens directions from a text message is reading Apple's data. Every search in Bing, and the local results that Microsoft's products draw from it, reads Bing's. Both listings are free, both take an afternoon, and most of the small businesses I check have claimed neither.
+[Local SEO](https://christopherabraham.com/services/local-seo/) conversations start and end with the [Google Business Profile](https://gerriscorp.com/services/google-business-profile/), and for good reason. But every iPhone owner who asks Siri for a nearby locksmith, taps a business in Apple Maps, or opens directions from a text message is reading Apple's data. Every search in Bing, and the local results that Microsoft's products draw from it, reads Bing's. Both listings are free, both take an afternoon, and most of the small businesses I check have claimed neither.
 
 ## Apple: the place card
 
@@ -33,7 +33,7 @@ The fastest route is the import from Google. Bing can read an existing Google Bu
 
 ## Why these two matter for AI answers
 
-AI assistants answer local questions from whatever business data their systems can reach. Bing's index feeds a number of them, and Apple's data feeds Siri and Apple Maps on every iPhone. If Google says you close at 6 and Apple says 5, an assistant has two answers to pick between, and a customer may drive across town to a locked door. Consistent data across the three big map providers removes the conflict before any AI system has to resolve it.
+[AI assistants](https://gerriscorp.com/guides/ai-assistants/) answer local questions from whatever business data their systems can reach. Bing's index feeds a number of them, and Apple's data feeds Siri and Apple Maps on every iPhone. If Google says you close at 6 and Apple says 5, an assistant has two answers to pick between, and a customer may drive across town to a locked door. Consistent data across the three big map providers removes the conflict before any AI system has to resolve it.
 
 ## Keep one master record
 
