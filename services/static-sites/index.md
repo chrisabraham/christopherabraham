@@ -8,13 +8,13 @@ A static website is a folder of finished HTML files. Nothing runs when a visitor
 
 ## Proof you're reading
 
-This site is one. It's handwritten HTML, a small Python generator, GitHub Pages, and Cloudflare, described on the [colophon](https://christopherabraham.com/about/colophon/). The build refuses to publish a page whose title or description is the wrong length, repeats another page, or borrows phrasing from elsewhere. Those rules live in code, so they hold on the hundredth page the same as the first.
+This site is one. It's handwritten HTML, a small Python generator, [GitHub Pages](https://gerris.ai/services/github-pages-websites/), and Cloudflare, described on the [colophon](https://christopherabraham.com/about/colophon/). The build refuses to publish a page whose title or description is the wrong length, repeats another page, or borrows phrasing from elsewhere. Those rules live in code, so they hold on the hundredth page the same as the first.
 
 ## What every site gets
 - **Titles, descriptions, and headings** checked on every build, with one H1 per page and no duplicates.
-- **Structured data** for the person or business behind the site, breadcrumbs, and the right type for each page.
+- **[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/)** for the person or business behind the site, breadcrumbs, and the right type for each page.
 - **Open Graph and X card tags** with a correctly sized share image for every page.
-- **A sitemap, robots.txt, and llms.txt**, with AI crawlers allowed unless you say otherwise.
+- **A sitemap, robots.txt, and llms.txt**, with [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) allowed unless you say otherwise.
 - **Accessible markup and colors**, tested in a text browser, because what a screen reader can follow a crawler can follow.
 - **Speed**: no page builder, no unused scripts, images sized for the screen.
 
@@ -30,7 +30,7 @@ Content lives in plain files in a Git repository you own. You can edit a page on
 
 ## Built for podcasts, too
 
-A podcast feed is a natural source for a static site, with a page per episode added automatically. That's its own service: [podcast website SEO](https://christopherabraham.com/services/podcast-website/).
+A podcast feed is a natural source for a [static site](https://christopherabraham.com/services/github-pages-website/), with a page per episode added automatically. That's its own service: [podcast website SEO](https://christopherabraham.com/services/podcast-website/).
 
 ## How it's delivered
 

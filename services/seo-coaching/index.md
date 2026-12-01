@@ -4,7 +4,7 @@
 
 # SEO coaching and consultations
 
-Some owners want the work done. Others want to understand it well enough to do it themselves, or to judge the people they pay to do it. For the second group I run one-to-one sessions on a video call, screen shared, inside your own Search Console, analytics, and website, so everything you learn is about the site you actually have. Owners on Upwork have hired me to teach them the SEO process from the start, to sit in on a strategy decision, and to answer one hard question in an hour.
+Some owners want the work done. Others want to understand it well enough to do it themselves, or to judge the people they pay to do it. For the second group I run one-to-one sessions on a video call, screen shared, inside your own [Search Console](https://gerriscorp.com/services/search-console/), analytics, and website, so everything you learn is about the site you actually have. Owners on Upwork have hired me to teach them the SEO process from the start, to sit in on a strategy decision, and to answer one hard question in an hour.
 
 ## Who books these sessions
 - Owners who run their own WordPress, Shopify, Squarespace, or Wix site and want a checklist they can work through themselves after the call.
@@ -20,7 +20,7 @@ You name the question before the call, so the hour goes to your site rather than
 - **Keyword and page strategy.** Which searches your home page and service pages should answer, where two pages compete for the same query, and what to write next.
 - **On-page basics done properly.** Titles, descriptions, headings, internal links, and image text, worked through on your own templates.
 - **Technical triage.** A crawl walked through together, so you can see what a crawler sees and tell a real problem from a cosmetic one.
-- **Local search.** Your Google Business Profile, categories, services, and the location pages behind them.
+- **Local search.** Your [Google Business Profile](https://gerriscorp.com/services/google-business-profile/), categories, services, and the location pages behind them.
 - **AI search.** How ChatGPT, Perplexity, Gemini, and Google's AI answers describe you today, checked live during the call.
 - **Vetting help.** How to read an agency proposal or a monthly report, and the questions that show whether someone knows the work. The [hiring guide](https://christopherabraham.com/guides/hiring-an-seo/) covers the same ground in writing.
 

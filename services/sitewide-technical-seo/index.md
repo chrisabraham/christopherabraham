@@ -18,8 +18,8 @@ A sample of fifty pages tells you what fifty pages look like. The expensive prob
 - **Duplicate and near-duplicate content,** with a decision for each cluster: rewrite to differentiate, merge and redirect, or canonicalize.
 - **Redirects and links:** chains, loops, internal links still aimed at old URLs, and orphaned pages.
 - **Images and alt text:** oversized files and missing or meaningless alternatives.
-- **Structured data coverage:** which templates emit JSON-LD, which don't, and whether it matches the visible page.
-- **Rendering faults,** including hydration errors, found by loading each page in headless Chrome and collecting what the console reports.
+- **[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) coverage:** which templates emit JSON-LD, which don't, and whether it matches the visible page.
+- **Rendering faults,** including [hydration errors](https://gerriscorp.com/guides/hydration-errors/), found by loading each page in headless Chrome and collecting what the console reports.
 
 ## From a crawl row to its cause
 
@@ -48,11 +48,11 @@ After each release, I crawl again and compare the two crawls row by row, so you 
 
 ## What the industry calls this work
 
-If you're searching for someone to do this, the labels you'll see are technical SEO, technical SEO implementation, SEO engineering, and SEO QA. On sites built in React or Next.js it goes by JavaScript SEO, Next.js SEO, or headless SEO, and covers rendering (SSR, SSG, CSR, and hydration). The underlying checks are crawlability, indexability, canonicalization, duplicate and near-duplicate content, heading hierarchy, template level SEO, internal linking, structured data and JSON-LD for entity SEO, Core Web Vitals (LCP, INP, and CLS), and site migrations with redirect mapping. Newer labels for the AI side are GEO and AEO, which includes making sure AI crawlers such as GPTBot, ClaudeBot, and PerplexityBot can read your pages. I do it in Git, through pull requests and deploy previews. I don't do paid search; this is all organic.
+If you're searching for someone to do this, the labels you'll see are technical SEO, technical SEO implementation, [SEO engineering](https://gerriscorp.com/services/seo-engineering/), and SEO QA. On sites built in React or Next.js it goes by JavaScript SEO, Next.js SEO, or headless SEO, and covers rendering (SSR, SSG, CSR, and hydration). The underlying checks are crawlability, indexability, canonicalization, duplicate and near-duplicate content, heading hierarchy, template level SEO, [internal linking](https://christopherabraham.com/guides/internal-linking/), structured data and JSON-LD for entity SEO, Core Web Vitals (LCP, INP, and CLS), and site migrations with redirect mapping. Newer labels for the AI side are GEO and AEO, which includes making sure AI crawlers such as GPTBot, ClaudeBot, and PerplexityBot can read your pages. I do it in Git, through pull requests and deploy previews. I don't do paid search; this is all organic.
 
 ## Tools
 
-Screaming Frog SEO Spider with JavaScript rendering, near-duplicate detection, and custom extraction; Playwright for scripted headless Chrome; OpenAI Codex and Claude Code for reading and testing codebases; Google Search Console; and Bing Webmaster Tools.
+Screaming Frog SEO Spider with JavaScript rendering, near-duplicate detection, and [custom extraction](https://christopherabraham.com/guides/custom-extraction/); Playwright for scripted headless Chrome; OpenAI Codex and Claude Code for reading and testing codebases; Google Search Console; and Bing Webmaster Tools.
 
 ## Who it suits
 

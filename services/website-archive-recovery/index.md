@@ -4,7 +4,7 @@
 
 # Website archive recovery
 
-Websites disappear. A host shuts down, a hosting bill lapses, an old content system stops running on a new server, or a database gets corrupted and the last backup is years old. The writing, the photos, and the links other sites made to it seem gone. Often they aren't. Between the Internet Archive's Wayback Machine, scattered backups, and old exports, most of a lost site can be found again. I find it, rebuild it as a fast static site, and put it back at the addresses the world still links to.
+Websites disappear. A host shuts down, a hosting bill lapses, an old content system stops running on a new server, or a database gets corrupted and the last backup is years old. The writing, the photos, and the links other sites made to it seem gone. Often they aren't. Between the Internet Archive's Wayback Machine, scattered backups, and old exports, most of a lost site can be found again. I find it, rebuild it as a fast [static site](https://christopherabraham.com/services/static-sites/), and put it back at the addresses the world still links to.
 
 ## Who it's for
 - Writers and artists whose blog, serial, or portfolio went dark with an old host.
@@ -18,7 +18,7 @@ First I count what existed. The Wayback Machine keeps an index of every address 
 
 Then I rebuild. Content is pulled from the best source for each page, stripped of the archive's toolbar and rewritten links, and placed into clean, readable templates. Images and downloads come back where copies survive. Where a page is truly gone, I mark it plainly instead of inventing it.
 
-Then I put it back where people expect it. The rebuilt site keeps the original addresses wherever possible, with permanent redirects for the rest, so old links from other sites, bookmarks, and search results land on the right page again. It goes live as static HTML on modern hosting, with HTTPS, a sitemap, and Search Console and Bing Webmaster Tools set up for the domain.
+Then I put it back where people expect it. The rebuilt site keeps the original addresses wherever possible, with permanent redirects for the rest, so old links from other sites, bookmarks, and search results land on the right page again. It goes live as static HTML on modern hosting, with HTTPS, a sitemap, and [Search Console](https://gerriscorp.com/services/search-console/) and Bing Webmaster Tools set up for the domain.
 
 ## What you get
 - The restored site, live on a domain you control, in a repository you own.
@@ -44,6 +44,7 @@ Free guides that cover the same ground, if you would rather start on your own:
 - [Ten rules for 301 redirects that keep your rankings](https://christopherabraham.com/guides/redirect-rules/)
 - [Moving a website? Check its images and PDFs before closing the old host](https://christopherabraham.com/guides/media-migration/)
 - [Core Web Vitals in plain English](https://christopherabraham.com/guides/core-web-vitals/)
+- [Don't Spook Google: The Restomod Doctrine for Websites](https://christopherabraham.com/guides/dont-spook-google/)
 
 ## Talk it over
 

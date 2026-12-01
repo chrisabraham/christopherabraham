@@ -1015,7 +1015,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p class="lead">WordPress runs a large share of the web, and a large share of the SEO problems I see. Not because WordPress is bad at SEO, but because years of themes, page builders, and plugins pile up on top of each other. I've worked in WordPress since its early days and know where the problems hide.</p>
 
 <h2>SEO plugins, configured properly</h2>
-<p>Yoast SEO and Rank Math do a lot of work most owners never see: titles and descriptions, canonical tags, robots directives, XML sitemaps, breadcrumbs, and structured data. That's why turning one off, even for an afternoon, can knock pages out of the index. I review the settings that matter:</p>
+<p>Yoast SEO and Rank Math do a lot of work most owners never see: titles and descriptions, canonical tags, robots directives, XML sitemaps, breadcrumbs, and <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">structured data</a>. That's why turning one off, even for an afternoon, can knock pages out of the index. I review the settings that matter:</p>
 <ul>
   <li>Which content types, taxonomies, and archives appear in sitemaps and which are noindexed.</li>
   <li>Title and description templates per post type, with sensible fallbacks.</li>
@@ -1042,7 +1042,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p>A full-page cache at Cloudflare serves most visitors a saved copy, so they never touch WordPress or its database. Logged-in users, comments, searches, form posts, and requests to the login page still reach the server. Cloudflare's own documentation says APO bypasses the cache for logged-in users and when session or WooCommerce cookies are present. So caching handles the speed, and the parts it can't reach still need hardening: core, plugins, and themes kept current, unused plugins deleted, strong passwords with two-step login, the dashboard file editor turned off, the XML-RPC endpoint closed when nothing depends on it, and regular backups that include the database. For brochure sites that never needed WordPress, a <a href="../../services/static-sites/">static website</a> removes all of it.</p>
 
 <h2>WooCommerce</h2>
-<p>Product and category templates, faceted navigation, out-of-stock handling, and product schema are covered under <a href="../../services/ecommerce-seo/">ecommerce SEO</a>.</p>
+<p>Product and category templates, <a href="https://gerriscorp.com/guides/faceted-navigation/">faceted navigation</a>, out-of-stock handling, and product schema are covered under <a href="../../services/ecommerce-seo/">ecommerce SEO</a>.</p>
 
 <h2>How I work safely</h2>
 <p>I work with an editor or administrator role as the job requires, on a staging copy when one exists. Before changing plugin settings I export them, and every change goes in a written log so it can be undone. Theme edits go into a child theme, never the parent. If the site has no backups, setting them up comes first.</p>

@@ -8,13 +8,13 @@ A developer is ready to release a new template. The staging site looks good. Wha
 
 ## When to bring me in
 
-This is useful before a redesign, a CMS upgrade, a new navigation system, a consent banner change, or a move from one rendering approach to another. It also fits a team that has already had an SEO audit and wants an independent check that its developer's implementation meets the brief. There is a specific release to examine, a list of expected changes, and a decision somebody needs to make.
+This is useful before a redesign, a CMS upgrade, a new navigation system, a consent banner change, or a move from one rendering approach to another. It also fits a team that has already had an [SEO audit](https://christopherabraham.com/services/seo-audit/) and wants an independent check that its developer's implementation meets the brief. There is a specific release to examine, a list of expected changes, and a decision somebody needs to make.
 
 ## Agree the test before the release
 
 I start with the pages and behaviors the change could affect. A product template needs product examples, an unavailable product, a category, and a route that should not exist. A navigation change needs the destinations it is supposed to expose. A media move needs the image and document addresses as well as the pages that contain them. The scope says which templates and URL sets will be checked in full and where a sample is appropriate.
 - **Content:** the important text, links, and images in the initial response and in the rendered page.
-- **Search signals:** titles, canonicals, robots directives, structured data, and the production sitemap.
+- **Search signals:** titles, canonicals, robots directives, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and the production sitemap.
 - **Routing:** expected destinations, redirect behavior, missing pages, and any retired URLs.
 - **Dependencies:** content held behind consent, interaction, old hosting, or an account that is about to close.
 
@@ -34,7 +34,7 @@ I repeat the agreed checks against the public site, since staging cannot show ev
 
 ### Can you review a site another developer built?
 
-Yes. I can work from a staging address and the release brief. Repository access helps when a finding needs tracing to a template or component, and any proposed code change can go through your team's normal review.
+Yes. I can work from a staging address and the release brief. [Repository access](https://gerriscorp.com/guides/repository-access/) helps when a finding needs tracing to a template or component, and any proposed code change can go through your team's normal review.
 
 ### Does this replace a complete SEO audit?
 

@@ -16,11 +16,11 @@ Most audit reports are a tool export with a logo on it: four hundred warnings, s
 
 ### Crawling
 
-A full crawl with Screaming Frog in both text-only and JavaScript rendering modes, so I can compare what the server sends with what a browser builds. Robots rules, XML sitemaps, status codes, redirect chains, internal link depth, and orphaned pages.
+A full crawl with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) in both text-only and JavaScript rendering modes, so I can compare what the server sends with what a browser builds. Robots rules, XML sitemaps, status codes, redirect chains, internal link depth, and orphaned pages.
 
 ### Indexing
 
-The Page indexing report in Search Console, broken down by reason and by template; URL Inspection on representative pages; and the equivalent reports in Bing Webmaster Tools, which often confirm or contradict what Google shows.
+The [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) in [Search Console](https://gerriscorp.com/services/search-console/), broken down by reason and by template; URL Inspection on representative pages; and the equivalent reports in Bing Webmaster Tools, which often confirm or contradict what Google shows.
 
 ### Rendering
 
@@ -28,11 +28,11 @@ Raw HTML, rendered DOM, and the text a crawler actually extracts, compared on th
 
 ### Signals on the page
 
-Titles, meta descriptions, headings, canonicals, hreflang, structured data, and internal anchor text, checked for duplication and conflicts at the template level.
+Titles, meta descriptions, headings, canonicals, hreflang, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and internal anchor text, checked for duplication and conflicts at the template level.
 
 ### Performance
 
-Core Web Vitals from field data where it exists, lab tests where it doesn't, and the server and CDN configuration behind them.
+[Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) from field data where it exists, lab tests where it doesn't, and the server and CDN configuration behind them.
 
 ### History
 

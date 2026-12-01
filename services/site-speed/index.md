@@ -11,7 +11,7 @@ Slow pages lose visitors before they lose rankings. I find what's making your pa
 - **Interaction to Next Paint (INP)**: how quickly the page responds when someone taps or types. Good is under 200 milliseconds.
 - **Cumulative Layout Shift (CLS)**: how much the layout jumps while loading. Good is under 0.1.
 
-Google judges each at the 75th percentile of real visits over 28 days, which is why a perfect lab score on your laptop can coexist with a failing report in Search Console. My [plain-English guide to Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) goes deeper.
+Google judges each at the 75th percentile of real visits over 28 days, which is why a perfect lab score on your laptop can coexist with a failing report in [Search Console](https://gerriscorp.com/services/search-console/). My [plain-English guide to Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) goes deeper.
 
 ## Where the time goes
 - Hero images served at desktop size to phones, without modern formats or proper sizing.
@@ -23,7 +23,7 @@ Google judges each at the 75th percentile of real visits over 28 days, which is 
 
 ## Cloudflare, configured carefully
 
-Cloudflare can make a site dramatically faster, and it can also block the crawlers you need. I set up caching rules, compression, image optimization, and HTTP/3, and I review security settings so that Googlebot, Bingbot, and the AI crawlers you want are allowed through. Bot-fight modes and "block AI crawlers" switches are decisions, and I make sure they're made on purpose. I also handle DNS moves to Cloudflare without disturbing email records.
+Cloudflare can make a site dramatically faster, and it can also block the crawlers you need. I set up caching rules, compression, image optimization, and HTTP/3, and I review security settings so that Googlebot, Bingbot, and the [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) you want are allowed through. Bot-fight modes and "block AI crawlers" switches are decisions, and I make sure they're made on purpose. I also handle DNS moves to Cloudflare without disturbing email records.
 
 ## How I work
 1. Pull field data from Search Console and the Chrome UX Report to find which templates fail, on which devices.
@@ -52,6 +52,7 @@ Free guides that cover the same ground, if you would rather start on your own:
 - [Cloudflare for WordPress: setup, plans, and what to budget](https://christopherabraham.com/guides/cloudflare-wordpress/)
 - [Moving a website? Check its images and PDFs before closing the old host](https://christopherabraham.com/guides/media-migration/)
 - [Ten rules for 301 redirects that keep your rankings](https://christopherabraham.com/guides/redirect-rules/)
+- [Don't Spook Google: The Restomod Doctrine for Websites](https://christopherabraham.com/guides/dont-spook-google/)
 
 ## Talk it over
 

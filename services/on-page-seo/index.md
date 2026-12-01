@@ -4,7 +4,7 @@
 
 # On-page SEO
 
-On-page SEO is everything a page says about itself: its title, description, headings, body copy, images, and the links pointing in and out. On a small site it's craft. On a site with thousands of pages it's a template problem, and that's where I start.
+[On-page SEO](https://gerriscorp.com/services/on-page-seo/) is everything a page says about itself: its title, description, headings, body copy, images, and the links pointing in and out. On a small site it's craft. On a site with thousands of pages it's a template problem, and that's where I start.
 
 ## What I review
 
@@ -30,7 +30,7 @@ Descriptive file names and alt text, correct dimensions, modern formats, and cap
 
 ### Keyword coverage
 
-Which questions and phrases each page should answer, where you have gaps, and where two of your own pages compete for the same query. I use Semrush and Search Console query data to find the terms stuck on page two, where small improvements move a page into the top results.
+Which questions and phrases each page should answer, where you have gaps, and where two of your own pages compete for the same query. I use Semrush and [Search Console](https://gerriscorp.com/services/search-console/) query data to find the terms stuck on page two, where small improvements move a page into the top results.
 
 ## How I use AI in this work
 
@@ -42,7 +42,7 @@ For large sites I work through templates and fields instead of page by page: fix
 
 ## Content that ranks and gets quoted
 
-Pages that answer a question directly in the first paragraph, define their terms, use real numbers, and keep each section self-contained tend to win both featured snippets and AI citations. I can brief your writers in that style, edit their drafts, or write service and landing pages myself.
+Pages that answer a question directly in the first paragraph, define their terms, use real numbers, and keep each section self-contained tend to win both featured snippets and [AI citations](https://gerris.ai/guides/how-to-write-content-for-ai-citations/). I can brief your writers in that style, edit their drafts, or write service and landing pages myself.
 
 On WordPress, much of this runs through Yoast or Rank Math; see [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/). For a real example of on-page problems hiding a whole site, see [the consent banner case](https://christopherabraham.com/case-studies/consent-banner/).
 

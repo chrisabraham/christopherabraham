@@ -1012,10 +1012,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../services/">Services</a></li><li aria-current="page">JavaScript SEO</li></ol></nav>
 <main id="main">
 <h1>JavaScript and headless SEO</h1>
-<p class="lead">A modern site can look perfect in a browser and nearly empty to a crawler. If your content depends on JavaScript to appear, some crawlers will see it late, some will see part of it, and most AI crawlers will never see it at all. I find the gap and specify the fix in terms your developers can build.</p>
+<p class="lead">A modern site can look perfect in a browser and nearly empty to a crawler. If your content depends on JavaScript to appear, some crawlers will see it late, some will see part of it, and most <a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/">AI crawlers</a> will never see it at all. I find the gap and specify the fix in terms your developers can build.</p>
 
 <h2>Why it matters more every year</h2>
-<p>Googlebot renders JavaScript, eventually, in a second pass with limits on time and resources. Bingbot renders less reliably. Most of the crawlers that feed AI assistants, including those from OpenAI, Anthropic, and Perplexity, fetch the HTML and move on. Content that exists only after scripts run is content those systems can't quote.</p>
+<p>Googlebot renders JavaScript, eventually, in a second pass with limits on time and resources. Bingbot renders less reliably. Most of the crawlers that feed <a href="https://gerriscorp.com/guides/ai-assistants/">AI assistants</a>, including those from OpenAI, Anthropic, and Perplexity, fetch the HTML and move on. Content that exists only after scripts run is content those systems can't quote.</p>
 
 <h2>Patterns I find again and again</h2>
 <ul>
@@ -1028,7 +1028,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 </ul>
 
 <h2>How I diagnose it</h2>
-<p>For each important template, I compare three versions of the page: the raw HTML from the server, the DOM after rendering, and the text a crawler extracts. Screaming Frog in JavaScript mode, Search Console's URL Inspection live test, and a plain fetch with no scripts at all make the differences obvious. When I have repository access, I read the routes, components, and build configuration to find exactly where the content is gated.</p>
+<p>For each important template, I compare three versions of the page: the raw HTML from the server, the DOM after rendering, and the text a crawler extracts. <a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a> in JavaScript mode, <a href="https://gerriscorp.com/services/search-console/">Search Console</a>'s URL Inspection live test, and a plain fetch with no scripts at all make the differences obvious. When I have <a href="https://gerriscorp.com/guides/repository-access/">repository access</a>, I read the routes, components, and build configuration to find exactly where the content is gated.</p>
 
 <h2>What the fix usually looks like</h2>
 <ul>

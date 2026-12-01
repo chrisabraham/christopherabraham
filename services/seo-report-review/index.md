@@ -4,7 +4,7 @@
 
 # SEO report review
 
-Every month a report arrives with charts that go up and a list of tasks marked done. You pay the invoice and can't tell whether the work is helping. I read the report the way an auditor reads a set of books: every claim checked against your own Search Console, analytics, and the live site, and a written answer about which parts hold up, which don't, and what's missing.
+Every month a report arrives with charts that go up and a list of tasks marked done. You pay the invoice and can't tell whether the work is helping. I read the report the way an auditor reads a set of books: every claim checked against your own [Search Console](https://gerriscorp.com/services/search-console/), analytics, and the live site, and a written answer about which parts hold up, which don't, and what's missing.
 
 ## When owners ask for this
 - Traffic or leads have been flat for months while the reports say things are improving.

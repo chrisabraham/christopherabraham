@@ -16,7 +16,7 @@ Some businesses earn most of their year in a few weeks: fireworks before the Fou
 - **Location pages** that answer what shoppers ask before they drive: what's in stock, the season's dates and hours, directions, parking, and local rules where they apply.
 - **Permanent seasonal pages** that come back at the same address every year, so their history and links carry forward instead of starting over.
 - **AI answers** checked for each location: what ChatGPT, Perplexity, and Google's AI features say about hours, products, and directions, with errors traced to their sources.
-- **The online store**, where there is one: product data, feeds, and structured data consistent with what the stores sell.
+- **The online store**, where there is one: product data, feeds, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) consistent with what the stores sell.
 - **Measurement** set up before the season, with comparable date windows, so the results can be read honestly afterward.
 
 ## How it works
@@ -27,7 +27,7 @@ After the season I set what happened beside the baseline and write down what to 
 
 ## What I'll need from you
 
-The selling calendar for each location, including opening and closing dates; access to your Business Profiles, Search Console, and analytics; the list of products or services that sell in the season; and last season's numbers if you kept them. A list of what went wrong last year is just as useful, because the worst surprises tend to repeat.
+The selling calendar for each location, including opening and closing dates; access to your Business Profiles, [Search Console](https://gerriscorp.com/services/search-console/), and analytics; the list of products or services that sell in the season; and last season's numbers if you kept them. A list of what went wrong last year is just as useful, because the worst surprises tend to repeat.
 
 ## Related reading
 

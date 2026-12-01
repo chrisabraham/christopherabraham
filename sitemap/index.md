@@ -1,6 +1,6 @@
 > Every page on christopherabraham.com in one list: SEO services, guides, and anonymized case studies, grouped by section with a one line summary of each.
 >
-> Source: https://christopherabraham.com/sitemap/ · Updated 2026-11-29 · By Christopher Abraham
+> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-01 · By Christopher Abraham
 
 # Site map
 
@@ -119,6 +119,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Apple Maps and Bing Places: local listings past Google](https://christopherabraham.com/guides/apple-and-bing-listings/): Why a local business should claim its Apple Maps place card and its Bing Places listing, what each one feeds, how to set them up, and keeping them consistent.
 - [The FTC fake review rule for small businesses](https://christopherabraham.com/guides/ftc-review-rule/): The FTC's rule on consumer reviews took effect October 21, 2024. What it bans, what it allows, and how to ask customers for reviews without risk to you.
 - [Why Google will not index your site: a diagnosis guide](https://christopherabraham.com/guides/why-google-wont-index-your-site/): Why Google crawls a page and still leaves it out of the index, how to read the evidence, and the order a working indexing diagnosis follows, step by step.
+- [Don't Spook Google: The Restomod Doctrine for Websites](https://christopherabraham.com/guides/dont-spook-google/): Google trusts the site that stays at its address and improves in place. Why rebuilds spend a decade of earned trust, and what to do instead.
 - [Out-of-stock and discontinued product pages](https://christopherabraham.com/guides/out-of-stock-products/): When a product sells out or retires: keep the URL for a restock, redirect a true replacement, return a 404 when nothing fits, and keep availability accurate.
 - [Search Console comparisons that support better decisions](https://christopherabraham.com/guides/search-console-comparisons/): Compare Search Console periods with consistent filters, matched weekdays, and page groups so seasonal demand and changing query mixes do not distort the result.
 - [SEO and AI search advice your business should refuse now](https://christopherabraham.com/guides/seo-advice-to-refuse/): A field guide for owners: the search tactics to decline, the plausible ones that waste money, and the schemes that end with a site removed from Google.
@@ -165,4 +166,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [llm.txt](https://christopherabraham.com/llm.txt): the same summary as llms.txt, at the other common address.
 - [robots.txt](https://christopherabraham.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
 
-Updated November 29, 2026
+Updated December 1, 2026

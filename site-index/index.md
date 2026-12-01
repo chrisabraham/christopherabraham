@@ -1,17 +1,17 @@
 > A back of the book index to christopherabraham.com: every person, tool, platform, and SEO problem the pages cover, listed A to Z with links to each page.
 >
-> Source: https://christopherabraham.com/site-index/ · Updated 2026-11-29 · By Christopher Abraham
+> Source: https://christopherabraham.com/site-index/ · Updated 2026-12-01 · By Christopher Abraham
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 681 headings across 136 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 681 headings across 137 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
 [0–9](https://christopherabraham.com/site-index/#ix-letter-0) [A](https://christopherabraham.com/site-index/#ix-letter-a) [B](https://christopherabraham.com/site-index/#ix-letter-b) [C](https://christopherabraham.com/site-index/#ix-letter-c) [D](https://christopherabraham.com/site-index/#ix-letter-d) [E](https://christopherabraham.com/site-index/#ix-letter-e) [F](https://christopherabraham.com/site-index/#ix-letter-f) [G](https://christopherabraham.com/site-index/#ix-letter-g) [H](https://christopherabraham.com/site-index/#ix-letter-h) [I](https://christopherabraham.com/site-index/#ix-letter-i) [J](https://christopherabraham.com/site-index/#ix-letter-j) [K](https://christopherabraham.com/site-index/#ix-letter-k) [L](https://christopherabraham.com/site-index/#ix-letter-l) [M](https://christopherabraham.com/site-index/#ix-letter-m) [N](https://christopherabraham.com/site-index/#ix-letter-n) [O](https://christopherabraham.com/site-index/#ix-letter-o) [P](https://christopherabraham.com/site-index/#ix-letter-p) [Q](https://christopherabraham.com/site-index/#ix-letter-q) [R](https://christopherabraham.com/site-index/#ix-letter-r) [S](https://christopherabraham.com/site-index/#ix-letter-s) [T](https://christopherabraham.com/site-index/#ix-letter-t) [U](https://christopherabraham.com/site-index/#ix-letter-u) [V](https://christopherabraham.com/site-index/#ix-letter-v) [W](https://christopherabraham.com/site-index/#ix-letter-w) [X](https://christopherabraham.com/site-index/#ix-letter-x) [Y](https://christopherabraham.com/site-index/#ix-letter-y) [Z](https://christopherabraham.com/site-index/#ix-letter-z)
 
 ## 0–9
-- 301 redirects, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), [Migrations](https://christopherabraham.com/services/migrations/), [Static Websites](https://christopherabraham.com/services/static-sites/), [Guides](https://christopherabraham.com/guides/), **[Redirect Rules](https://christopherabraham.com/guides/redirect-rules/)**, [Website Archive Recovery](https://christopherabraham.com/services/website-archive-recovery/), [Website Builder SEO](https://christopherabraham.com/services/website-builder-seo/). *See also* [site migrations](https://christopherabraham.com/site-index/#ix-site-migrations)
+- 301 redirects, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), [Migrations](https://christopherabraham.com/services/migrations/), [Static Websites](https://christopherabraham.com/services/static-sites/), [Guides](https://christopherabraham.com/guides/), **[Redirect Rules](https://christopherabraham.com/guides/redirect-rules/)**, [Website Archive Recovery](https://christopherabraham.com/services/website-archive-recovery/), [Don't Spook Google](https://christopherabraham.com/guides/dont-spook-google/), [Website Builder SEO](https://christopherabraham.com/services/website-builder-seo/). *See also* [site migrations](https://christopherabraham.com/site-index/#ix-site-migrations)
   - 301 versus 302, 307, and 308, [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/)
   - 410 for retired pages, [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/), [Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/)
   - bulk testing, [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/)
@@ -1126,7 +1126,7 @@ People are listed surname first. Cross-references point to related headings. For
 - signage, permanent, [GBP Video Verification](https://christopherabraham.com/guides/gbp-video-verification/)
 - single page applications, [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), [Glossary](https://christopherabraham.com/guides/glossary/). *See also* [JavaScript SEO](https://christopherabraham.com/site-index/#ix-javascript-seo)
 - Site Kit by Google, [WordPress SEO 101](https://christopherabraham.com/guides/wordpress-seo-101/)
-- site migrations, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), **[Migrations](https://christopherabraham.com/services/migrations/)**, [Static Websites](https://christopherabraham.com/services/static-sites/), [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), [Clinic Migration](https://christopherabraham.com/case-studies/clinic-migration/), [Shopify Cleanup](https://christopherabraham.com/case-studies/shopify-cleanup/). *See also* [301 redirects](https://christopherabraham.com/site-index/#ix-301-redirects)
+- site migrations, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), **[Migrations](https://christopherabraham.com/services/migrations/)**, [Static Websites](https://christopherabraham.com/services/static-sites/), [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), [Clinic Migration](https://christopherabraham.com/case-studies/clinic-migration/), [Shopify Cleanup](https://christopherabraham.com/case-studies/shopify-cleanup/), [Don't Spook Google](https://christopherabraham.com/guides/dont-spook-google/). *See also* [301 redirects](https://christopherabraham.com/site-index/#ix-301-redirects)
   - between hosted builders, [Website Builder SEO](https://christopherabraham.com/services/website-builder-seo/)
   - four outcomes per URL, [Clinic Migration](https://christopherabraham.com/case-studies/clinic-migration/)
   - images and PDFs, [SEO Release QA](https://christopherabraham.com/services/seo-release-qa/), [Image and PDF Migrations](https://christopherabraham.com/guides/media-migration/)
@@ -1266,7 +1266,7 @@ People are listed surname first. Cross-references point to related headings. For
 
 - urban.net, [About](https://christopherabraham.com/about/)
 - URL Inspection, **[Indexing Audit](https://christopherabraham.com/services/indexing-audit/)**. *See also* [Google Search Console](https://christopherabraham.com/site-index/#ix-google-search-console)
-- URL preservation, [Movable Type Novel](https://christopherabraham.com/case-studies/movable-type-novel/)
+- URL preservation, [Movable Type Novel](https://christopherabraham.com/case-studies/movable-type-novel/), [Don't Spook Google](https://christopherabraham.com/guides/dont-spook-google/)
 - Usenet, [About](https://christopherabraham.com/about/)
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
@@ -1383,4 +1383,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
-Updated November 29, 2026
+Updated December 1, 2026

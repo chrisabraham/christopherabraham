@@ -4,7 +4,7 @@
 
 # Internal linking strategy: stitch your website together
 
-You may already have the answer a visitor needs somewhere on your website. The problem is that the page they found never points to it. Internal linking joins those pieces: an explanation to a detailed guide, a guide to a relevant service, a service to the case study that shows the work. I call it stitching together all the pages of your site with text links and targets and anchors.
+You may already have the answer a visitor needs somewhere on your website. The problem is that the page they found never points to it. [Internal linking](https://christopherabraham.com/guides/internal-linking/) joins those pieces: an explanation to a detailed guide, a guide to a relevant service, a service to the case study that shows the work. I call it stitching together all the pages of your site with text links and targets and anchors.
 
 ## Make existing work easier to find
 
@@ -23,7 +23,7 @@ The deliverable is a source and destination map. Each proposed link names the pa
 
 ## Choose a useful path, then a useful phrase
 
-The link should earn its place in the reader's journey. A page about a missing product description might lead to an explanation of rendering, while a migration checklist might point to a redirect worksheet. The destination decides the wording. Repeating a search phrase across unrelated sentences makes the page harder to read and does not substitute for a relevant connection.
+The link should earn its place in the reader's journey. A page about a missing product description might lead to an explanation of rendering, while a [migration checklist](https://gerriscorp.com/guides/migration-checklist/) might point to a redirect worksheet. The destination decides the wording. Repeating a search phrase across unrelated sentences makes the page harder to read and does not substitute for a relevant connection.
 
 ## When the link exists only after interaction
 

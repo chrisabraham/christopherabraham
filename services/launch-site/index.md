@@ -14,11 +14,11 @@ A launch has a date, and the website has to be right on that date: the pre-order
 
 ## What gets built
 - **A home page about the launch**, with the cover or key art, the date, and every place to buy, stream, or book.
-- **An about page for you**, written to answer the questions a journalist or an AI assistant asks first: who you are, what you've made before, and where to find you elsewhere.
+- **An [about page](https://christopherabraham.com/guides/about-page-ai/) for you**, written to answer the questions a journalist or an AI assistant asks first: who you are, what you've made before, and where to find you elsewhere.
 - **A press or media page** with downloadable images, a short and a long description, and contact details.
-- **Structured data** for the work itself, as a Book, MusicAlbum, Movie, or Service, connected to Person or Organization markup for you, so search engines tie the title to its creator.
-- **Share cards** at the right size for every page, so a link posted on Facebook, LinkedIn, or X shows the full cover and the right words.
-- **A sitemap, robots.txt, and an llms.txt file**, with the site registered in Google Search Console and Bing Webmaster Tools before launch day.
+- **[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/)** for the work itself, as a Book, MusicAlbum, Movie, or Service, connected to Person or Organization markup for you, so search engines tie the title to its creator.
+- **[Share cards](https://christopherabraham.com/guides/social-share-cards/)** at the right size for every page, so a link posted on Facebook, LinkedIn, or X shows the full cover and the right words.
+- **A sitemap, robots.txt, and an llms.txt file**, with the site registered in Google [Search Console](https://gerriscorp.com/services/search-console/) and Bing Webmaster Tools before launch day.
 
 ## Live weeks before the date
 

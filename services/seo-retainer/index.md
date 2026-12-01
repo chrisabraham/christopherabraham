@@ -7,7 +7,7 @@
 After the audit and the big fixes, sites drift. Plugins update, developers ship new templates, editors publish pages without descriptions, and Google changes what it rewards. A retainer keeps a senior consultant watching your site every month and fixing problems while they're still small.
 
 ## What a month includes
-- **Monitoring.** Search Console and Bing Webmaster Tools for indexing changes, crawl errors, manual actions, and Core Web Vitals; analytics for unusual drops; uptime and redirect checks on key pages.
+- **Monitoring.** [Search Console](https://gerriscorp.com/services/search-console/) and Bing Webmaster Tools for indexing changes, crawl errors, manual actions, and [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/); analytics for unusual drops; uptime and redirect checks on key pages.
 - **A monthly crawl.** Compared with last month's, so new 404s, redirect chains, duplicate titles, and noindex tags are caught within weeks of appearing.
 - **Hands-on fixes.** Metadata, redirects, schema, internal links, and plugin or Cloudflare settings, within the scope the retainer covers.
 - **Developer QA.** I review releases that touch templates, routing, or head tags, before they ship when possible and right after when not.
@@ -19,7 +19,7 @@ After the audit and the big fixes, sites drift. Plugins update, developers ship 
 - Businesses without an in-house SEO, whose website is a real source of customers.
 - Marketing teams that want a senior specialist on call without a full-time hire.
 - Development teams that want someone to catch SEO regressions before they ship.
-- Agencies that need technical SEO depth behind their own client work.
+- Agencies that need [technical SEO](https://gerriscorp.com/services/technical-seo/) depth behind their own client work.
 
 ## How it's structured
 

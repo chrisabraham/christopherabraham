@@ -4,7 +4,7 @@
 
 # Indexing repair
 
-A page that isn't indexed can't rank, can't appear in AI Overviews, and is far less likely to be cited by an answer engine. When the Page indexing report in Search Console starts filling with excluded URLs, I find out which ones matter, why they're excluded, and what will bring them back.
+A page that isn't indexed can't rank, can't appear in [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/), and is far less likely to be cited by an answer engine. When the [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) in [Search Console](https://gerriscorp.com/services/search-console/) starts filling with excluded URLs, I find out which ones matter, why they're excluded, and what will bring them back.
 
 ## The statuses I untangle
 
@@ -14,7 +14,7 @@ Google fetched the page and chose to leave it out. Common causes: content that i
 **Discovered, currently not indexed**
 Google knows the URL exists but hasn't spent the crawl on it. Usually a sign of too many low-value URLs, slow servers, or pages buried deep in the link structure.
 
-**Alternate page with proper canonical tag**
+**Alternate page with proper [canonical tag](https://gerriscorp.com/guides/canonical-tags/)**
 Fine when it's intended. A problem when a template points every section's canonical at the home page.
 
 **Duplicate, Google chose different canonical than user**
@@ -40,7 +40,7 @@ Search Console reports trail reality by days and sometimes weeks. I check the li
 
 ## Bing counts too
 
-Bing's index feeds Copilot and several other AI assistants, and Bing Webmaster Tools reports problems Google won't mention. I check both, and I set up IndexNow where your platform supports it, so changes reach Bing within minutes.
+Bing's index feeds Copilot and several other [AI assistants](https://gerriscorp.com/guides/ai-assistants/), and Bing Webmaster Tools reports problems Google won't mention. I check both, and I set up IndexNow where your platform supports it, so changes reach Bing within minutes.
 
 ## Related
 

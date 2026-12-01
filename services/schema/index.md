@@ -4,7 +4,7 @@
 
 # Schema markup and entity SEO
 
-Structured data tells machines, in their own language, what a page is about: this is a business, here is its address, this is the product, this is its price, this person wrote the article. Done well, it earns rich results in Google and helps AI systems connect the facts. Done carelessly, it contradicts the page and gets ignored.
+[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) tells machines, in their own language, what a page is about: this is a business, here is its address, this is the product, this is its price, this person wrote the article. Done well, it earns rich results in Google and helps AI systems connect the facts. Done carelessly, it contradicts the page and gets ignored.
 
 ## What I build
 - **Organization and LocalBusiness** with name, logo, address, phone, hours, service area, and sameAs links to the profiles that confirm the business.
@@ -17,7 +17,7 @@ Structured data tells machines, in their own language, what a page is about: thi
 
 ## Entities, connected
 
-The real value is in the connections. A multi-location business is one Organization with several locations as branches, each linking to its own page and its own Google Business Profile. An author is a Person who works for the Organization that publishes the article. I use stable @id identifiers so every page refers to the same entities in the same way, and search engines and AI systems assemble one consistent picture instead of several conflicting ones.
+The real value is in the connections. A multi-location business is one Organization with several locations as branches, each linking to its own page and its own [Google Business Profile](https://gerriscorp.com/services/google-business-profile/). An author is a Person who works for the Organization that publishes the article. I use stable @id identifiers so every page refers to the same entities in the same way, and search engines and AI systems assemble one consistent picture instead of several conflicting ones.
 
 ## Common problems I fix
 - Two Product blocks on one page, one from the theme and one from a plugin, each with different data.
@@ -29,7 +29,7 @@ The real value is in the connections. A multi-location business is one Organizat
 
 ## How it's delivered
 
-Depending on your platform, I install the JSON-LD myself through the theme, a plugin like Rank Math or Yoast, Shopify's theme files and metafields, or a pull request to your repository. Otherwise I hand your developer finished, validated code. Theme work happens on a duplicate theme or staging copy first. Every template is checked in the Rich Results Test and the Schema.org validator, and then watched in Search Console's enhancement reports.
+Depending on your platform, I install the JSON-LD myself through the theme, a plugin like Rank Math or Yoast, Shopify's theme files and metafields, or a pull request to your repository. Otherwise I hand your developer finished, validated code. Theme work happens on a duplicate theme or staging copy first. Every template is checked in the Rich Results Test and the Schema.org validator, and then watched in [Search Console](https://gerriscorp.com/services/search-console/)'s enhancement reports.
 
 ## What schema can and can't do
 

@@ -4,12 +4,12 @@
 
 # Local SEO and Google Business Profile
 
-For a business people visit, or one that visits them, the map pack and the local results matter more than anything else on the page. Local visibility depends on three things agreeing with each other: your Google Business Profile, your website, and the rest of the web.
+For a business people visit, or one that visits them, the map pack and the local results matter more than anything else on the page. Local visibility depends on three things agreeing with each other: your [Google Business Profile](https://gerriscorp.com/services/google-business-profile/), your website, and the rest of the web.
 
 ## Profile, website, and citations, aligned
 - **Google Business Profile.** The right primary and secondary categories, services and products, hours, attributes, photos, and a description written for people. Q&A and review responses managed consistently.
 - **Location pages.** One strong page for each location, with its own address, hours, directions, staff, and services. Each profile links to its own location page, not the home page.
-- **Structured data.** LocalBusiness schema for each location, connected to the parent organization.
+- **[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).** LocalBusiness schema for each location, connected to the parent organization.
 - **Name, address, and phone.** The same everywhere: website, profiles, directories, and social accounts. Mismatches are among the most common causes of local trouble.
 - **Service areas.** City and region pages that are genuinely about each place, not copies with the town name swapped.
 

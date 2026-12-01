@@ -4,11 +4,11 @@
 
 # JavaScript and headless SEO
 
-A modern site can look perfect in a browser and nearly empty to a crawler. If your content depends on JavaScript to appear, some crawlers will see it late, some will see part of it, and most AI crawlers will never see it at all. I find the gap and specify the fix in terms your developers can build.
+A modern site can look perfect in a browser and nearly empty to a crawler. If your content depends on JavaScript to appear, some crawlers will see it late, some will see part of it, and most [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) will never see it at all. I find the gap and specify the fix in terms your developers can build.
 
 ## Why it matters more every year
 
-Googlebot renders JavaScript, eventually, in a second pass with limits on time and resources. Bingbot renders less reliably. Most of the crawlers that feed AI assistants, including those from OpenAI, Anthropic, and Perplexity, fetch the HTML and move on. Content that exists only after scripts run is content those systems can't quote.
+Googlebot renders JavaScript, eventually, in a second pass with limits on time and resources. Bingbot renders less reliably. Most of the crawlers that feed [AI assistants](https://gerriscorp.com/guides/ai-assistants/), including those from OpenAI, Anthropic, and Perplexity, fetch the HTML and move on. Content that exists only after scripts run is content those systems can't quote.
 
 ## Patterns I find again and again
 - **An empty shell.** A single-page app whose server HTML holds one empty root element.
@@ -20,7 +20,7 @@ Googlebot renders JavaScript, eventually, in a second pass with limits on time a
 
 ## How I diagnose it
 
-For each important template, I compare three versions of the page: the raw HTML from the server, the DOM after rendering, and the text a crawler extracts. Screaming Frog in JavaScript mode, Search Console's URL Inspection live test, and a plain fetch with no scripts at all make the differences obvious. When I have repository access, I read the routes, components, and build configuration to find exactly where the content is gated.
+For each important template, I compare three versions of the page: the raw HTML from the server, the DOM after rendering, and the text a crawler extracts. [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) in JavaScript mode, [Search Console](https://gerriscorp.com/services/search-console/)'s URL Inspection live test, and a plain fetch with no scripts at all make the differences obvious. When I have [repository access](https://gerriscorp.com/guides/repository-access/), I read the routes, components, and build configuration to find exactly where the content is gated.
 
 ## What the fix usually looks like
 - Server-side rendering or static prerendering for pages that need to rank.

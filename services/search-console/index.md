@@ -8,14 +8,14 @@ Every SEO decision rests on three sets of reports. If they're misconfigured, unv
 
 ## Google Search Console
 - **Verification and ownership.** A Domain property verified through DNS, covering every protocol and subdomain, with owners you control. I recover access from departed staff and agencies.
-- **Sitemaps.** Clean XML sitemaps, split by page type so the Page indexing report shows coverage per section.
-- **Reports that matter.** Performance filtered by page groups and query patterns, Page indexing by reason, Core Web Vitals by template, and enhancement reports for structured data.
+- **Sitemaps.** Clean XML sitemaps, split by page type so the [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) shows coverage per section.
+- **Reports that matter.** Performance filtered by page groups and query patterns, Page indexing by reason, [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) by template, and enhancement reports for [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
 - **Manual actions and security issues.** Checked, explained, and resolved when they appear.
 - **Change of address** and other migration tools, used at the right moment.
 
 ## Bing Webmaster Tools
 
-Bing's index powers Microsoft Copilot, DuckDuckGo results, and part of what several AI assistants retrieve. I verify Bing Webmaster Tools, import settings from Search Console, submit sitemaps, and turn on IndexNow so new and changed pages are announced instantly. Bing's Site Scan and URL Inspection often expose issues that Google's reports stay quiet about.
+Bing's index powers Microsoft Copilot, DuckDuckGo results, and part of what several [AI assistants](https://gerriscorp.com/guides/ai-assistants/) retrieve. I verify Bing Webmaster Tools, import settings from [Search Console](https://gerriscorp.com/services/search-console/), submit sitemaps, and turn on IndexNow so new and changed pages are announced instantly. Bing's Site Scan and URL Inspection often expose issues that Google's reports stay quiet about.
 
 ## GA4
 - Property and data stream setup with sensible data retention and internal traffic filters.

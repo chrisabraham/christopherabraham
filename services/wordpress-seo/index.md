@@ -8,7 +8,7 @@ WordPress runs a large share of the web, and a large share of the SEO problems I
 
 ## SEO plugins, configured properly
 
-Yoast SEO and Rank Math do a lot of work most owners never see: titles and descriptions, canonical tags, robots directives, XML sitemaps, breadcrumbs, and structured data. That's why turning one off, even for an afternoon, can knock pages out of the index. I review the settings that matter:
+Yoast SEO and Rank Math do a lot of work most owners never see: titles and descriptions, canonical tags, robots directives, XML sitemaps, breadcrumbs, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/). That's why turning one off, even for an afternoon, can knock pages out of the index. I review the settings that matter:
 - Which content types, taxonomies, and archives appear in sitemaps and which are noindexed.
 - Title and description templates per post type, with sensible fallbacks.
 - Schema settings for the organization or person behind the site, and per post type.
@@ -34,7 +34,7 @@ A full-page cache at Cloudflare serves most visitors a saved copy, so they never
 
 ## WooCommerce
 
-Product and category templates, faceted navigation, out-of-stock handling, and product schema are covered under [ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/).
+Product and category templates, [faceted navigation](https://gerriscorp.com/guides/faceted-navigation/), out-of-stock handling, and product schema are covered under [ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/).
 
 ## How I work safely
 

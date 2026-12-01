@@ -14,9 +14,9 @@ A migration is the single riskiest thing most websites ever do. A new platform, 
 - Recovery after a migration that has already lost traffic.
 
 ## Before launch
-1. **Inventory every URL that matters.** From crawls, XML sitemaps, Search Console, analytics, and backlink data, so pages with links or traffic aren't missed just because they're no longer in the menu.
+1. **Inventory every URL that matters.** From crawls, XML sitemaps, [Search Console](https://gerriscorp.com/services/search-console/), analytics, and backlink data, so pages with links or traffic aren't missed just because they're no longer in the menu.
 2. **Map each one.** A one-to-one 301 to the closest equivalent page. Pages that are going away get a deliberate decision: redirect to a true replacement, or return 410.
-3. **Carry the signals across.** Titles, descriptions, headings, structured data, internal links, hreflang, and canonical rules rebuilt on the new templates.
+3. **Carry the signals across.** Titles, descriptions, headings, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), internal links, [hreflang](https://gerriscorp.com/guides/hreflang/), and canonical rules rebuilt on the new templates.
 4. **Check staging.** Crawl the new site before launch, with the redirect map tested against it, while blocking staging from being indexed.
 
 ## Launch day
@@ -47,6 +47,7 @@ Free guides that cover the same ground, if you would rather start on your own:
 - [Ten rules for 301 redirects that keep your rankings](https://christopherabraham.com/guides/redirect-rules/)
 - [Moving a website? Check its images and PDFs before closing the old host](https://christopherabraham.com/guides/media-migration/)
 - [Core Web Vitals in plain English](https://christopherabraham.com/guides/core-web-vitals/)
+- [Don't Spook Google: The Restomod Doctrine for Websites](https://christopherabraham.com/guides/dont-spook-google/)
 
 ## Talk it over
 
