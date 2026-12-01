@@ -29,13 +29,13 @@ So the tag won't help you rank, and stuffing it can hurt. Used sparingly and hon
 
 There are a few modest reasons:
 - **Discipline.** Writing three to six honest keyword phrases for a page forces you to decide what the page is actually about. If you can't, the page probably needs work.
-- **Structured data.** The same phrases can feed the `keywords` and `about` properties in the page's schema, which describe the page's topics in a format machines do read.
+- **[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).** The same phrases can feed the `keywords` and `about` properties in the page's schema, which describe the page's topics in a format machines do read.
 - **Internal tools.** Site search, related-content widgets, and content audits can use the field.
 - **No cost.** One line per page, generated from the same source as the rest of the head.
 
 ## How to write one that does no harm
 1. **Two to six phrases.** Enough to describe the page, not enough to look like stuffing.
-2. **Phrases, not single words.** "Core Web Vitals" says more than "speed."
+2. **Phrases, not single words.** "[Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/)" says more than "speed."
 3. **Only what the page covers.** Every phrase should match something in the visible content.
 4. **No repetition.** Don't list the same term in five variations.
 5. **No competitor or brand names you don't own.** It's misleading and pointless.
@@ -43,7 +43,7 @@ There are a few modest reasons:
 
 ## A worked example
 
-For a guide to reading Search Console's Page indexing report, a reasonable tag reads: "Page indexing report, Search Console indexing, crawled not indexed." Three phrases, each describing a real section of the page. An unreasonable one adds "SEO, Google, best SEO, SEO expert, rank higher, cheap SEO," none of which the page is about.
+For a guide to reading [Search Console](https://gerriscorp.com/services/search-console/)'s [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/), a reasonable tag reads: "Page indexing report, Search Console indexing, crawled [not indexed](https://christopherabraham.com/services/indexing/)." Three phrases, each describing a real section of the page. An unreasonable one adds "SEO, Google, best SEO, SEO expert, rank higher, cheap SEO," none of which the page is about.
 
 ## Where the tag came from
 

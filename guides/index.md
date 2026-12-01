@@ -31,6 +31,7 @@ These guides cover the questions clients ask me most, written so you can act on 
 - [Hit by a 2026 Google update?](https://christopherabraham.com/guides/update-recovery-2026/): line the drop up with the calendar, rule out reporting quirks, find the pages that lost, and fix them in order.
 
 ## Migrations, redirects, and speed
+- [Don't Spook Google: the restomod doctrine for websites](https://christopherabraham.com/guides/dont-spook-google/): why rebuilds and migrations spend a decade of earned trust, what a redirect does not transfer, and how to improve a site in place instead.
 - [Ten rules for 301 redirects that keep your rankings](https://christopherabraham.com/guides/redirect-rules/): inventories, one-to-one maps, chains, 410s, and bulk testing.
 - [Check images and PDFs before closing the old host](https://christopherabraham.com/guides/media-migration/): inventory media, inspect the new files, find old references, and record the handover.
 - [Core Web Vitals in plain English](https://christopherabraham.com/guides/core-web-vitals/): LCP, INP, and CLS, field versus lab data, and the fixes that usually work.

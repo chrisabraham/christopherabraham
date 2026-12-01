@@ -11,7 +11,7 @@ The vocabulary of search and AI visibility, one or two sentences per term. Every
 **301 redirect**
 A permanent forwarding instruction from an old address to a new one, which passes nearly all of the old page's ranking signals along.
 
-**AEO (answer engine optimization)**
+**AEO ([answer engine optimization](https://gerris.ai/guides/what-is-answer-engine-optimization/))**
 Shaping pages so that systems which reply with an answer rather than a list of links, from featured snippets to voice assistants to chatbots, can lift a passage and credit it.
 
 **Agentic browser**
@@ -89,7 +89,7 @@ Coverage a business didn't pay for and doesn't control: a reporter's article, a 
 **Entity**
 A single real-world thing, whether a company, person, place, or product, that search engines and AI models recognize as one concept however a page happens to phrase its name.
 
-**Faceted navigation**
+**[Faceted navigation](https://gerriscorp.com/guides/faceted-navigation/)**
 Category filters for attributes like color, size, or price. Left open to crawlers, the combinations can balloon into millions of addresses.
 
 **Field data**
@@ -98,10 +98,10 @@ Speed and responsiveness figures gathered from actual visits, as opposed to one 
 **Free listings**
 Unpaid product results Google shows across Shopping, Search, Images, Lens, and Maps, fed by a store's Merchant Center data. See [Merchant Center free listings](https://christopherabraham.com/guides/merchant-center-free-listings/).
 
-**GEO (generative engine optimization)**
+**GEO ([generative engine optimization](https://gerris.ai/guides/what-is-generative-engine-optimization/))**
 Work aimed at how generative AI tools portray and cite a company or a page. The name comes from a 2023 research paper of the same title by Pranjal Aggarwal and colleagues, presented at KDD 2024. In practice it overlaps almost entirely with AEO and AI SEO.
 
-**Google Business Profile**
+**[Google Business Profile](https://gerriscorp.com/services/google-business-profile/)**
 The free Google listing that puts a business on Maps and in local results, carrying its hours, categories, photos, and reviews.
 
 **Google-Extended**
@@ -254,7 +254,7 @@ One hub page that defines a subject, plus a set of pages that each answer a sing
 **Vibe coding**
 Building software by describing what you want to an AI tool and accepting what it writes, with little reading of the code itself. Andrej Karpathy coined the phrase in February 2025.
 
-**Video verification**
+**[Video verification](https://christopherabraham.com/guides/gbp-video-verification/)**
 Google's way of confirming a Business Profile from a single unedited phone recording of at least 30 seconds that shows the location, the business, and proof the owner runs it. Explained in [my video verification guide](https://christopherabraham.com/guides/gbp-video-verification/).
 
 **White label**

@@ -6,11 +6,11 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-Plenty of professionals work under more than one name: a formal name on a freelance marketplace, a nickname on bylines, a maiden name on old publications, a pen name on fiction. Search engines and AI assistants treat names as clues, not proof. Unless you connect the names deliberately, they may think you're two people, or worse, merge you with a stranger.
+Plenty of professionals work under more than one name: a formal name on a freelance marketplace, a nickname on bylines, a maiden name on old publications, a pen name on fiction. Search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) treat names as clues, not proof. Unless you connect the names deliberately, they may think you're two people, or worse, merge you with a stranger.
 
 ## How machines decide who you are
 
-Google's Knowledge Graph and the retrieval systems behind AI assistants build an *entity*: a single record for a person, with facts attached. They assemble it from pages that agree with each other. When one page says "Christopher Abraham, SEO consultant in Arlington" and another says "Chris Abraham, SEO and reputation specialist in Arlington," the overlap in field and place suggests one person. Structured data and links turn that suggestion into something close to certainty.
+Google's Knowledge Graph and the retrieval systems behind AI assistants build an *entity*: a single record for a person, with facts attached. They assemble it from pages that agree with each other. When one page says "Christopher Abraham, SEO consultant in Arlington" and another says "Chris Abraham, SEO and reputation specialist in Arlington," the overlap in field and place suggests one person. [Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) and links turn that suggestion into something close to certainty.
 
 ## Pick a primary name for each site
 
@@ -18,7 +18,7 @@ Each website should have one primary name for you, used consistently in its head
 
 ## Say it in plain words
 
-Put a sentence on your About page that names the connection: "Most people know me as Chris, and nearly two decades of my bylines carry that name." Plain text is the strongest signal because every crawler reads it, including the ones that ignore structured data.
+Put a sentence on your [About page](https://christopherabraham.com/guides/about-page-ai/) that names the connection: "Most people know me as Chris, and nearly two decades of my bylines carry that name." Plain text is the strongest signal because every crawler reads it, including the ones that ignore structured data.
 
 If you have a full legal name with a middle name, list it once. It distinguishes you from namesakes and matches public records, diplomas, and CVs.
 

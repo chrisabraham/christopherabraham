@@ -996,7 +996,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 
 <h2 id="section-what-it-s-for" tabindex="-1">What it's for</h2>
 <p>A web page is built for browsers: navigation, footers, scripts, styling. A language model reading it has to dig the content out of all that. llms.txt offers a shortcut: a short, clean summary of the site, with links to the pages that matter, ideally pointing at Markdown versions that contain nothing but content.</p>
-<p>Be realistic about its reach. Google has said the quiet part in writing: Google Search does not use llms.txt, and no major search engine has said it uses the file for ranking. AI crawlers still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.</p>
+<p>Be realistic about its reach. Google has said the quiet part in writing: Google Search does not use llms.txt, and no major search engine has said it uses the file for ranking. <a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/">AI crawlers</a> still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.</p>
 
 <h2 id="section-the-format" tabindex="-1">The format</h2>
 <p>The proposal defines a simple structure:</p>
@@ -1030,7 +1030,7 @@ Phone: +1-703-555-0100. Email: office@example.com.
 
 <h2 id="section-the-companions" tabindex="-1">The companions</h2>
 <h3>Markdown copies of pages</h3>
-<p>The proposal suggests offering a Markdown version of each important page at the same address with <code>.md</code> appended, or as <code>index.md</code> in the page's folder. Static site generators can produce these automatically from the same source as the HTML. Link to them from llms.txt and, optionally, from each HTML page with a <code>rel="alternate" type="text/markdown"</code> link.</p>
+<p>The proposal suggests offering a Markdown version of each important page at the same address with <code>.md</code> appended, or as <code>index.md</code> in the page's folder. <a href="https://christopherabraham.com/services/static-sites/">Static site</a> generators can produce these automatically from the same source as the HTML. Link to them from llms.txt and, optionally, from each HTML page with a <code>rel="alternate" type="text/markdown"</code> link.</p>
 <h3>llms-full.txt</h3>
 <p>A single file containing the full text of the site in Markdown, so a tool can load everything in one request. Useful for small sites; for large ones, keep it to the most important sections.</p>
 <h3>llm.txt</h3>

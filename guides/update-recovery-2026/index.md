@@ -10,7 +10,7 @@ Google confirmed two core updates and four spam updates between March and Octobe
 
 ## 1. Line the drop up with the calendar
 
-Open Google's Search Status Dashboard and note this year's ranking updates: a spam update on March 24, the March core update from March 27, the May core update from May 21, and spam updates starting June 24, August 18, and September 24. Then open Search Console, set the date range to sixteen months, and compare. A drop that begins within a few days of a rollout's start is a strong lead. A drop that began weeks before one, or on the day a redesign launched, points somewhere else.
+Open Google's Search Status Dashboard and note this year's ranking updates: a spam update on March 24, the March core update from March 27, the May core update from May 21, and spam updates starting June 24, August 18, and September 24. Then open [Search Console](https://gerriscorp.com/services/search-console/), set the date range to sixteen months, and compare. A drop that begins within a few days of a rollout's start is a strong lead. A drop that began weeks before one, or on the day a redesign launched, points somewhere else.
 
 ## 2. Rule out the reporting quirks
 - **The num=100 change.** In September 2025 Google stopped serving a hundred results per page to rank trackers, and desktop impressions in Search Console fell for most sites while average position rose. If your comparison spans that month and clicks held steady, nothing happened to real visitors.
@@ -31,15 +31,15 @@ Read Google's spam policies with that list of pages open. The ones that matter m
 - **Scaled content abuse:** lots of pages made mainly to rank, by AI, by people, or both. Programmatic city pages, mass "best of" lists, and unreviewed AI articles are the usual suspects.
 - **Site reputation abuse:** third-party content hosted in your subfolder or subdomain to borrow your site's standing.
 - **Expired domain abuse:** an old domain repurposed for unrelated, low-value content.
-- **Manipulating AI answers:** since May, hidden text or instructions aimed at AI Overviews and AI Mode count as spam too.
+- **Manipulating AI answers:** since May, hidden text or instructions aimed at [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode count as spam too.
 
 If any of these describe the losing pages, remove or rewrite them before anything else. A policy problem outweighs every improvement elsewhere.
 
 ## 6. Fix in order of value
-1. **Delete or consolidate** thin and duplicate pages, redirecting any with links or traffic to the closest strong page.
+1. **Delete or consolidate** thin and [duplicate pages](https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/), redirecting any with links or traffic to the closest strong page.
 2. **Rewrite the pages worth keeping** with what only you can add: real examples, photos, numbers, procedures you follow, and the name of the person who knows the subject.
 3. **Check access** for every crawler you care about, Googlebot, Bingbot, and the AI search crawlers, at the robots.txt, CDN, and firewall levels.
-4. **Make structured data honest:** every claim in the markup should be visible on the page.
+4. **Make [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) honest:** every claim in the markup should be visible on the page.
 
 ## 7. Set the right expectations
 

@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 15, 2026
 
-A visitor arrives on one page. That page can either end the visit or give them a sensible next step into the rest of your work. Internal linking is how individual pages become a website: a connected body of explanations, services, examples, and answers. The opportunities are often already there, waiting for a sentence that joins them.
+A visitor arrives on one page. That page can either end the visit or give them a sensible next step into the rest of your work. [Internal linking](https://christopherabraham.com/services/internal-linking/) is how individual pages become a website: a connected body of explanations, services, examples, and answers. The opportunities are often already there, waiting for a sentence that joins them.
 
 ## Start with the destination, then find its neighbors
 

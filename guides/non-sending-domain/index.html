@@ -929,7 +929,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    "dateModified": "2026-10-06",
    "image": "https://christopherabraham.com/cards/guides-non-sending-domain.png",
    "inLanguage": "en-US",
-   "wordCount": 748,
+   "wordCount": 749,
    "citation": [
     {
      "@type": "CreativeWork",
@@ -994,7 +994,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 </details>
 
 <h2 id="section-why-an-unused-domain-is-a-risk" tabindex="-1">Why an unused domain is a risk</h2>
-<p>Anyone can put any address in the "From" line of an email. Receiving servers decide whether to trust it by checking the sending domain's DNS: SPF lists who may send, DKIM proves a message was signed, and DMARC tells receivers what to do when those checks fail. A domain with none of these records gives receivers nothing to go on, so forged messages have a better chance of reaching inboxes, with your name on them.</p>
+<p>Anyone can put any address in the "From" line of an email. Receiving servers decide whether to trust it by checking the sending domain's DNS: SPF lists who may send, DKIM proves a message was signed, and <a href="https://gerriscorp.com/guides/email-authentication/">DMARC</a> tells receivers what to do when those checks fail. A domain with none of these records gives receivers nothing to go on, so forged messages have a better chance of reaching inboxes, with your name on them.</p>
 
 <h2 id="section-the-four-records" tabindex="-1">The four records</h2>
 <table>
@@ -1039,7 +1039,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <h2 id="section-where-to-send-people-instead" tabindex="-1">Where to send people instead</h2>
 <p>If your website lists an email address, it should be on a domain that really does handle mail. A personal site can happily publish an address hosted elsewhere, while its own domain stays locked down.</p>
 
-<p>For the full setup of parking a domain on Cloudflare and GitHub Pages, see <a href="../../guides/parked-domain-launch/">launching a site on a parked domain</a>. Domains that do send email need SPF, DKIM, and DMARC configured for every service that sends on their behalf, a different job entirely.</p>
+<p>For the full setup of parking a domain on Cloudflare and <a href="https://gerris.ai/services/github-pages-websites/">GitHub Pages</a>, see <a href="../../guides/parked-domain-launch/">launching a site on a parked domain</a>. Domains that do send email need SPF, DKIM, and DMARC configured for every service that sends on their behalf, a different job entirely.</p>
 <aside class="related" aria-label="Related reading">
   <h2>Related reading</h2>
   <p>More guides on platforms, domains, and new sites:</p>

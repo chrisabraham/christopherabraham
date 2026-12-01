@@ -18,7 +18,7 @@ These offers sound modern, and that is the danger. A vendor proposes an llms.txt
 
 ## Tier three: end the relationship
 
-These offers end businesses' presence in search entirely. A proposal to show AI crawlers different text than human visitors is cloaking with a new audience, and Google removes sites for it. An expired domain offered as your new home brings someone else's history, and sometimes someone else's penalties, into your name. Fake locations, fake practitioners, and a network of friendly sites exchanging links all belong to the same family: fabricated evidence of a reputation. The engines audit evidence for a living now. When the audit lands, the penalty lands on the domain, and a new domain starts from zero in an era when zero is a long way down. Any consultant who proposes tier three has told you exactly how the engagement ends.
+These offers end businesses' presence in search entirely. A proposal to show [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) different text than human visitors is cloaking with a new audience, and Google removes sites for it. An expired domain offered as your new home brings someone else's history, and sometimes someone else's penalties, into your name. Fake locations, fake practitioners, and a network of friendly sites exchanging links all belong to the same family: fabricated evidence of a reputation. The engines audit evidence for a living now. When the audit lands, the penalty lands on the domain, and a new domain starts from zero in an era when zero is a long way down. Any consultant who proposes tier three has told you exactly how the engagement ends.
 
 ## The sixty second test
 

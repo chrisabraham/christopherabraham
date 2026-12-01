@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 3, 2026
 
-A complete small-business website can run on GitHub Pages with a domain bought at wholesale from Cloudflare Registrar: hosting $0, domain about $10 to $15 a year, and an AI chat doing the typing. The build takes an afternoon and needs no software installed.
+A complete small-business website can run on [GitHub Pages](https://gerris.ai/services/github-pages-websites/) with a domain bought at wholesale from Cloudflare Registrar: hosting $0, domain about $10 to $15 a year, and an AI chat doing the typing. The build takes an afternoon and needs no software installed.
 
 Most small-business websites are rented. A builder platform charges $200 to $480 a year, holds the site inside its own system, and deletes the site when payments stop. An alternative exists and it is not a compromise: a folder of plain files, hosted free by GitHub Pages, on a domain bought at wholesale, maintained by pasting text into a browser with an AI doing the typing. Five sites under my name run exactly this way, including this one. The steps below are the full build, in order.
 
@@ -67,7 +67,7 @@ Yes. GitHub's free tier includes GitHub Pages hosting for a site in a public rep
 
 ### Does a site built this way rank in Google and appear in AI answers?
 
-Yes, provided each page carries real text in finished HTML at its own URL, which a static site does by construction. Search engines and AI crawlers read the same files a browser receives. Ranking depends on the content itself: specific facts, original answers, and pages that each address one question completely.
+Yes, provided each page carries real text in finished HTML at its own URL, which a [static site](https://christopherabraham.com/services/static-sites/) does by construction. Search engines and [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) read the same files a browser receives. Ranking depends on the content itself: specific facts, original answers, and pages that each address one question completely.
 
 ### What happens if GitHub Pages shuts down or an account is lost?
 

@@ -10,7 +10,7 @@ Most people own a few domains that never send a single email: a personal brand s
 
 ## Why an unused domain is a risk
 
-Anyone can put any address in the "From" line of an email. Receiving servers decide whether to trust it by checking the sending domain's DNS: SPF lists who may send, DKIM proves a message was signed, and DMARC tells receivers what to do when those checks fail. A domain with none of these records gives receivers nothing to go on, so forged messages have a better chance of reaching inboxes, with your name on them.
+Anyone can put any address in the "From" line of an email. Receiving servers decide whether to trust it by checking the sending domain's DNS: SPF lists who may send, DKIM proves a message was signed, and [DMARC](https://gerriscorp.com/guides/email-authentication/) tells receivers what to do when those checks fail. A domain with none of these records gives receivers nothing to go on, so forged messages have a better chance of reaching inboxes, with your name on them.
 
 ## The four records
 | Type | Name | Value | What it says |
@@ -58,7 +58,7 @@ Look up each record with a DNS lookup tool or a DNS-over-HTTPS query, and run th
 
 If your website lists an email address, it should be on a domain that really does handle mail. A personal site can happily publish an address hosted elsewhere, while its own domain stays locked down.
 
-For the full setup of parking a domain on Cloudflare and GitHub Pages, see [launching a site on a parked domain](https://christopherabraham.com/guides/parked-domain-launch/). Domains that do send email need SPF, DKIM, and DMARC configured for every service that sends on their behalf, a different job entirely.
+For the full setup of parking a domain on Cloudflare and [GitHub Pages](https://gerris.ai/services/github-pages-websites/), see [launching a site on a parked domain](https://christopherabraham.com/guides/parked-domain-launch/). Domains that do send email need SPF, DKIM, and DMARC configured for every service that sends on their behalf, a different job entirely.
 
 ## Related reading
 

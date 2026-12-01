@@ -10,7 +10,7 @@ Two findings turn up in almost every full crawl I run: clusters of pages that sa
 
 ## Crawl the rendered page, not only the source
 
-Set Screaming Frog to JavaScript rendering under Configuration > Spider > Rendering before you start. On sites built with React, Next.js, or a page builder, the H1 a browser shows can differ from the one in the raw HTML. A component may replace it after load, or a script may inject a second one. If you crawl only the source, you're auditing a page nobody sees.
+Set [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) to JavaScript rendering under Configuration > Spider > Rendering before you start. On sites built with React, Next.js, or a page builder, the H1 a browser shows can differ from the one in the raw HTML. A component may replace it after load, or a script may inject a second one. If you crawl only the source, you're auditing a page nobody sees.
 
 ## Turn on near-duplicate detection
 
@@ -22,7 +22,7 @@ One step trips people up: the Near Duplicates filter stays empty until you run C
 
 ## Count headings with custom extraction
 
-The crawler's H1 columns show you the heading text page by page. A custom extraction gives you a number you can sort by. Under Configuration > Custom > Custom Extraction, add an XPath rule in Function Value mode with `count(//h1)`. Every URL gets a column with its H1 count. Add `count(//h2)` alongside it if you want to see which templates skip a level. Group the results by URL pattern and the template behind each problem usually becomes obvious.
+The crawler's H1 columns show you the heading text page by page. A [custom extraction](https://christopherabraham.com/guides/custom-extraction/) gives you a number you can sort by. Under Configuration > Custom > Custom Extraction, add an XPath rule in Function Value mode with `count(//h1)`. Every URL gets a column with its H1 count. Add `count(//h2)` alongside it if you want to see which templates skip a level. Group the results by URL pattern and the template behind each problem usually becomes obvious.
 
 ## What multiple H1s actually cost you
 
@@ -49,14 +49,14 @@ When I group near-duplicate clusters by URL pattern, the same handful of causes 
 
 Every cluster gets one of three decisions:
 1. **Differentiate.** If each page has a real reason to exist, such as location pages for offices that actually differ, rewrite them so each carries information the others don't: staff, services, directions, local proof.
-2. **Merge and 301.** If the pages serve the same purpose, keep the strongest, fold in anything useful from the rest, and permanently redirect the others to it. Google's documentation calls a redirect a strong signal, and recommends redirects when you want to get rid of duplicate pages.
+2. **Merge and 301.** If the pages serve the same purpose, keep the strongest, fold in anything useful from the rest, and permanently redirect the others to it. Google's documentation calls a redirect a strong signal, and recommends redirects when you want to get rid of [duplicate pages](https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/).
 3. **Canonicalize.** If the duplicates have to stay reachable, as parameter and printer versions usually do, point them at the main version with rel="canonical." Google treats that as a strong signal too.
 
 Noindex is rarely the right tool here. Google specifically advises against using noindex to steer canonical selection within a site, since it removes the page from Search entirely. I reserve it for pages that should never appear in results at all.
 
 ## Check the fix with a second crawl
 
-After the changes ship, crawl again with the same settings and compare the two crawls. The clusters you merged should now show redirects, the canonicalized URLs should point where you meant, and the H1 count column should read 1 across the templates you fixed. Then give Google a few weeks and check the Page indexing report in Search Console for duplicates it has resolved.
+After the changes ship, crawl again with the same settings and compare the two crawls. The clusters you merged should now show redirects, the canonicalized URLs should point where you meant, and the H1 count column should read 1 across the templates you fixed. Then give Google a few weeks and check the [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) in [Search Console](https://gerriscorp.com/services/search-console/) for duplicates it has resolved.
 
 ## Get help
 

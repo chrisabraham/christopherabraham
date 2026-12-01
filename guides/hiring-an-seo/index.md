@@ -15,7 +15,7 @@ The best postings describe a situation: what changed, when, what you've already 
 ## Five questions worth adding
 1. **"Based on this posting, what would you check first, and why?"** A strong answer names two or three concrete things in a sensible order and explains what each would rule in or out. A weak answer lists every SEO activity in existence.
 2. **"Describe one problem like this one: what was wrong, what you changed, and what happened."** You want a mechanism and a result, described honestly. Real practitioners can explain a past diagnosis without naming the client.
-3. **"What access would you need in the first week?"** Search Console, analytics, and some form of access to the site or its developer are normal. Someone who needs nothing is planning to guess.
+3. **"What access would you need in the first week?"** [Search Console](https://gerriscorp.com/services/search-console/), analytics, and some form of access to the site or its developer are normal. Someone who needs nothing is planning to guess.
 4. **"How would you know this worked?"** Listen for measures you can check yourself: indexed pages, impressions and clicks on the affected pages, calls or form leads. Be wary of measures only the consultant can see.
 5. **"What would you not do?"** This one is revealing. Experienced people have boundaries: no link packages, no guaranteed positions, no changes without a reason they can explain.
 
@@ -44,7 +44,7 @@ Fixed price suits a well-defined deliverable, such as an audit, a migration plan
 
 ## Where I fit
 
-I'm a technical SEO consultant on Upwork, and I like postings that ask hard questions, because they're the ones where I can show my thinking. If your problem sounds like indexing, rendering, migrations, local listings, or AI search visibility, [tell me what happened](https://christopherabraham.com/contact/), or see how I work on [hiring me](https://christopherabraham.com/hire-me/).
+I'm a [technical SEO](https://gerriscorp.com/services/technical-seo/) consultant on Upwork, and I like postings that ask hard questions, because they're the ones where I can show my thinking. If your problem sounds like indexing, rendering, migrations, local listings, or [AI search visibility](https://gerris.ai/guides/how-to-measure-ai-search-visibility/), [tell me what happened](https://christopherabraham.com/contact/), or see how I work on [hiring me](https://christopherabraham.com/hire-me/).
 
 ## Related reading
 

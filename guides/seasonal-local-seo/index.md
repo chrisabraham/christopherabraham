@@ -22,7 +22,7 @@ Include store opening dates, changes in hours, promotions, major website release
 
 ## Keep demand and visibility in separate columns
 
-Search Console shows how the website performed in Google Search. Compare relevant queries and landing pages, then examine clicks, impressions, click through rate, and position together. A larger total can reflect more searches, broader query coverage, or better visibility. The shape of the change matters.
+[Search Console](https://gerriscorp.com/services/search-console/) shows how the website performed in Google Search. Compare relevant queries and landing pages, then examine clicks, impressions, click through rate, and position together. A larger total can reflect more searches, broader query coverage, or better visibility. The shape of the change matters.
 
 Google's traffic diagnosis guidance includes examining seasonality and using Google Trends. Treat that as context for the market rather than a count of your customers. Compare brand searches with broader product or service searches. A successful radio campaign may increase people searching for the store by name without demonstrating stronger discovery for unfamiliar customers.
 

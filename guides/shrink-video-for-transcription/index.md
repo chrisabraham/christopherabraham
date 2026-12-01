@@ -186,7 +186,7 @@ Get-ChildItem *.mp4 | ForEach-Object { ffmpeg -n -i $_.Name -vn -ac 1 -ar 16000 
 
 ## Then transcribe it
 
-The small file goes anywhere: a paid service, an API, or a copy of Whisper running on your own machine with nothing uploaded. If you publish audio or video, a reviewed transcript is also plain text that search engines and AI assistants can read and quote, which is why I treat it as part of the page and not an afterthought. For how episode text spreads across the web once it is published, read [the show notes cascade](https://christopherabraham.com/guides/show-notes-cascade/).
+The small file goes anywhere: a paid service, an API, or a copy of Whisper running on your own machine with nothing uploaded. If you publish audio or video, a reviewed transcript is also plain text that search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) can read and quote, which is why I treat it as part of the page and not an afterthought. For how episode text spreads across the web once it is published, read [the show notes cascade](https://christopherabraham.com/guides/show-notes-cascade/).
 
 ## Related reading
 

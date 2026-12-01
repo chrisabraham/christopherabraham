@@ -9,10 +9,10 @@ By [Christopher Abraham](https://christopherabraham.com/about/) · Published Oct
 Search the phrase "best SEO news sites" and the first things you see are ads for AI visibility audits, then an AI summary, then lists of lists. Most of it is marketing for whoever wrote it. Staying current takes a short reading list, an order to read it in, and the habit of checking the claim before repeating it. Here is mine, built over decades of doing this work and refreshed for the AI search era.
 
 ## Start with the people who make the rules
-- **Google Search Central Blog.** Official announcements: core updates, policy changes, new Search Console reports. Recent posts covered the site reputation policy update on August 28 and new multimodal performance reporting on September 24.
+- **Google Search Central Blog.** Official announcements: core updates, policy changes, new [Search Console](https://gerriscorp.com/services/search-console/) reports. Recent posts covered the site reputation policy update on August 28 and new multimodal performance reporting on September 24.
 - **Google Search Status Dashboard.** The authoritative record of every ranking update, with start dates and durations. When an article and the dashboard disagree, the dashboard wins.
 - **Google's documentation changelog.** Quiet but important. On October 1, Google's guidance on AI-generated content began calling manual fact checking and review of AI output critical before publishing.
-- **Bing Webmaster Tools and its blog.** Bing's AI Performance report is the closest thing to a first-party view of AI citations.
+- **Bing Webmaster Tools and its blog.** Bing's AI Performance report is the closest thing to a first-party view of [AI citations](https://gerris.ai/guides/how-to-write-content-for-ai-citations/).
 - **The AI companies' own policies.** OpenAI's crawler documentation, and usage policies like the one Anthropic updated on October 8, change what is allowed faster than any trade article can summarize.
 
 ## Then the daily trade press
@@ -28,7 +28,7 @@ Aleyda Solis' SEOFOMO newsletter arrives every Sunday with the week's news, guid
 
 ## Research, with a grain of salt
 
-The big tool makers, Ahrefs and Semrush among them, publish large studies on AI Overviews, citations, and click rates. They are valuable and they are also marketing for the tools that produced the data. Independent practitioners who publish their own tracking, such as Lily Ray and Marie Haynes, are worth following for the same reason: you can see their method and their sample.
+The big tool makers, Ahrefs and Semrush among them, publish large studies on [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/), citations, and click rates. They are valuable and they are also marketing for the tools that produced the data. Independent practitioners who publish their own tracking, such as Lily Ray and Marie Haynes, are worth following for the same reason: you can see their method and their sample.
 
 ## Three habits that keep you from repeating mistakes
 

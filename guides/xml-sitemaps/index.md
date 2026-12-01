@@ -10,15 +10,15 @@ An XML sitemap is a list you hand to search engines that says, in effect, "these
 
 ## What a sitemap is for, and what it can't do
 
-A sitemap helps discovery. It's most useful on large sites, new sites with few links pointing in, sites with pages that sit deep in the navigation, and sites that publish or change often. On a twenty page site where every page is linked from the menu, Google will find everything without one, though a sitemap still costs nothing and gives you a tidy report in Search Console.
+A sitemap helps discovery. It's most useful on large sites, new sites with few links pointing in, sites with pages that sit deep in the navigation, and sites that publish or change often. On a twenty page site where every page is linked from the menu, Google will find everything without one, though a sitemap still costs nothing and gives you a tidy report in [Search Console](https://gerriscorp.com/services/search-console/).
 
-What a sitemap can't do is make a page indexable. If a page is thin, duplicated, blocked, or canonicalized somewhere else, listing it in the sitemap doesn't overrule any of that. It just adds a line to the Page indexing report explaining why the URL you submitted wasn't indexed. If your real problem is pages that are discovered and then left out, that's a quality and duplication question, and my guide to [reading the Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) is the better starting point.
+What a sitemap can't do is make a page indexable. If a page is thin, duplicated, blocked, or canonicalized somewhere else, listing it in the sitemap doesn't overrule any of that. It just adds a line to the [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) explaining why the URL you submitted wasn't indexed. If your real problem is pages that are discovered and then left out, that's a quality and duplication question, and my guide to [reading the Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) is the better starting point.
 
 ## The one rule: list only the URLs you want in search
 
 Every URL in the file should pass four tests at once:
 1. **It answers 200.** Not a 301, not a 404, not a soft 404 that says "no results" with a 200 status.
-2. **It's the canonical.** The page's own canonical tag points to itself, exactly as written in the sitemap: same protocol, same host, same trailing slash.
+2. **It's the canonical.** The page's own [canonical tag](https://gerriscorp.com/guides/canonical-tags/) points to itself, exactly as written in the sitemap: same protocol, same host, same trailing slash.
 3. **It's indexable.** No noindex in the robots meta tag or the X-Robots-Tag header.
 4. **It's crawlable.** robots.txt doesn't block it.
 
@@ -28,7 +28,7 @@ That rules out a lot of what plugins and platforms put in by default: tag archiv
 
 Of the optional tags, `lastmod` is the only one that still matters. Google has said it uses lastmod when the dates are consistently and verifiably accurate, and Bing has written publicly that it leans on lastmod to decide what to recrawl. The key word is accurate. A lastmod should change when the main content of the page changes: a rewritten section, a corrected fact, new prices. It shouldn't change because the footer copyright year rolled over, a sidebar widget updated, or the site was rebuilt.
 
-The common failure is a generator that stamps every URL with the build time. Every page claims it changed today, every day, and the search engine learns that this site's dates mean nothing. On this site, each page's source carries an `updated` date that I change by hand when the content changes, and the build writes that date into the sitemap, the visible "Updated" line, and the structured data. One date, set on purpose, appearing in three places that agree.
+The common failure is a generator that stamps every URL with the build time. Every page claims it changed today, every day, and the search engine learns that this site's dates mean nothing. On this site, each page's source carries an `updated` date that I change by hand when the content changes, and the build writes that date into the sitemap, the visible "Updated" line, and the [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/). One date, set on purpose, appearing in three places that agree.
 
 ## The tags to leave out
 
@@ -51,7 +51,7 @@ One ordering detail I care about: if you announce new URLs with IndexNow, do it 
 
 ## How I audit a sitemap
 
-I compare three lists: what the sitemap says, what a crawl finds, and what Search Console reports. In Screaming Frog, I run a normal crawl with the option to crawl linked XML sitemaps switched on, then look at the Sitemaps tab. Three filters do most of the work:
+I compare three lists: what the sitemap says, what a crawl finds, and what Search Console reports. In [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), I run a normal crawl with the option to crawl linked XML sitemaps switched on, then look at the Sitemaps tab. Three filters do most of the work:
 - **Non-indexable URLs in sitemap.** Redirects, errors, noindexed pages, and canonicalized pages that shouldn't be listed. Each one is a broken promise.
 - **URLs not in sitemap.** Indexable pages the crawl found that the sitemap forgot. Often a whole post type or a newer section the generator wasn't told about.
 - **Orphan URLs.** Pages in the sitemap that nothing on the site links to. Search engines can find them, but an orphan with no internal links rarely ranks. Usually the fix is [a few good internal links](https://christopherabraham.com/guides/internal-linking/), sometimes it's deleting a page nobody meant to keep.

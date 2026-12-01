@@ -43,7 +43,7 @@ If you can't generate cards, switch square images to the `summary` card on X, wh
 
 ## Checking your pages
 
-View the source of a page and confirm every tag is present, every image address is absolute and loads, and every declared size matches the real file. On a large site, crawl it with Screaming Frog and extract the `og:image` value from each page, then check the images in bulk; the method is in my guide to [custom extraction](https://christopherabraham.com/guides/custom-extraction/). Group the results by image. A single image behind hundreds of pages is a sign your previews all look the same.
+View the source of a page and confirm every tag is present, every image address is absolute and loads, and every declared size matches the real file. On a large site, crawl it with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) and extract the `og:image` value from each page, then check the images in bulk; the method is in my guide to [custom extraction](https://christopherabraham.com/guides/custom-extraction/). Group the results by image. A single image behind hundreds of pages is a sign your previews all look the same.
 
 ## Refreshing previews that are already out there
 

@@ -16,7 +16,7 @@ Google's Merchant Center help page lists the places: the Shopping tab, product r
 
 You need a Merchant Center account, a verified and claimed website, and a product source. On Shopify, WooCommerce, BigCommerce, and most hosted platforms, the Google sales channel or an official app builds the feed from your catalog and keeps it current. New Merchant Center accounts are opted in to free listings by default; on an older account, look for the free listings card under Marketing methods and confirm it's on.
 
-A store without a platform integration can upload a spreadsheet feed, but a manual spreadsheet goes stale the first time a price changes. I prefer an automated feed, or, for a small static catalog, letting Merchant Center read the structured data already on the product pages.
+A store without a platform integration can upload a spreadsheet feed, but a manual spreadsheet goes stale the first time a price changes. I prefer an automated feed, or, for a small static catalog, letting Merchant Center read the [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) already on the product pages.
 
 ## The attributes that decide eligibility
 
@@ -49,7 +49,7 @@ Google's help page recommends linking your Business Profile and any third-party 
 
 ## How to tell it's working
 
-Merchant Center's performance reports show clicks and impressions from free listings separately from ads. In Search Console, the Performance report's search appearance filter separates merchant listings and product snippets. Give it a few weeks after the errors clear, then compare clicks by product category to see which parts of the catalog Google is showing and which it isn't.
+Merchant Center's performance reports show clicks and impressions from free listings separately from ads. In [Search Console](https://gerriscorp.com/services/search-console/), the Performance report's search appearance filter separates merchant listings and product snippets. Give it a few weeks after the errors clear, then compare clicks by product category to see which parts of the catalog Google is showing and which it isn't.
 
 ## Questions about free listings
 

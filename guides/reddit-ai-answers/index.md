@@ -27,7 +27,7 @@ Removal is the mild outcome. The worse one is a top comment that says "this is a
 
 ## The legal line in the United States
 
-If an employee, contractor, or paid agency posts about your product without saying so, that is an endorsement with an undisclosed connection. The FTC's Endorsement Guides, revised in 2023, say material connections must be disclosed clearly, and the revision says intermediaries, including advertising agencies, public relations firms, and reputation management companies, can share responsibility for endorsements they know or should know are deceptive. Handing the posting to an agency doesn't move the responsibility off your brand. A plain "I work for the company" is all it takes to stay on the right side of that line.
+If an employee, contractor, or paid agency posts about your product without saying so, that is an endorsement with an undisclosed connection. The FTC's Endorsement Guides, revised in 2023, say material connections must be disclosed clearly, and the revision says intermediaries, including advertising agencies, public relations firms, and [reputation management](https://gerriscorp.com/services/reputation/) companies, can share responsibility for endorsements they know or should know are deceptive. Handing the posting to an agency doesn't move the responsibility off your brand. A plain "I work for the company" is all it takes to stay on the right side of that line.
 
 ## What honest participation looks like
 - **Use a named account.** "Jane from the Acme support team" can answer questions in a thread about Acme, and most communities welcome it, because it's useful. Read each community's rules first; some require you to message the moderators before posting as a company.
@@ -38,7 +38,7 @@ If an employee, contractor, or paid agency posts about your product without sayi
 
 ## Use Reddit as research, then answer on your own site
 
-The most underused value of Reddit isn't posting at all. Threads about your category are a free record of the exact questions customers ask, in their own words, and the objections they raise before buying. Collect them, then answer each one properly on your own site: a clear page, a real FAQ, a comparison that admits where you're weaker. Those pages are what AI assistants can quote alongside the thread, and they're the ones you control. My [AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/) covers how to make them readable to the answer engines.
+The most underused value of Reddit isn't posting at all. Threads about your category are a free record of the exact questions customers ask, in their own words, and the objections they raise before buying. Collect them, then answer each one properly on your own site: a clear page, a real FAQ, a comparison that admits where you're weaker. Those pages are what [AI assistants](https://gerriscorp.com/guides/ai-assistants/) can quote alongside the thread, and they're the ones you control. My [AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/) covers how to make them readable to the answer engines.
 
 ## Check what the threads are teaching the machines
 

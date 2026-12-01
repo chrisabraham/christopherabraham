@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-Anyone can write "twenty years of experience" on their own website. Search engines and AI assistants know it, so they look for confirmation elsewhere. The most persuasive evidence of expertise is written by someone else, ideally years ago, on a site with no reason to flatter you.
+Anyone can write "twenty years of experience" on their own website. Search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) know it, so they look for confirmation elsewhere. The most persuasive evidence of expertise is written by someone else, ideally years ago, on a site with no reason to flatter you.
 
 ## Why outside sources matter so much
 
@@ -49,7 +49,7 @@ A testimonial is stronger when the person giving it is identifiable and credible
 - **Link to the source, don't just mention it.** "GW Today once wrote up some of this story" with a link is verifiable; "I've been featured in the press" isn't.
 - **Quote accurately.** Use the source's exact words. If you trim, mark the cut with an ellipsis.
 - **Put it where it supports a claim.** Next to the sentence about running a virtual company, link the vendor's case study about that virtual company.
-- **Add profile pages to sameAs.** Author pages and team bios that are about you belong in your Person structured data.
+- **Add profile pages to sameAs.** Author pages and team bios that are about you belong in your Person [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
 - **Skip what doesn't hold up.** If a source now redirects somewhere unrelated, or describes you inaccurately, leave it out.
 
 ## Respect the details

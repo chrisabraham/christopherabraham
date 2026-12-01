@@ -12,7 +12,7 @@ llms.txt is a plain Markdown file at the root of a website that tells language m
 
 A web page is built for browsers: navigation, footers, scripts, styling. A language model reading it has to dig the content out of all that. llms.txt offers a shortcut: a short, clean summary of the site, with links to the pages that matter, ideally pointing at Markdown versions that contain nothing but content.
 
-Be realistic about its reach. Google has said the quiet part in writing: Google Search does not use llms.txt, and no major search engine has said it uses the file for ranking. AI crawlers still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.
+Be realistic about its reach. Google has said the quiet part in writing: Google Search does not use llms.txt, and no major search engine has said it uses the file for ranking. [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) still read your HTML. Think of it as a convenience for AI tools and agents that look for it, especially coding assistants and research tools, rather than a ranking factor.
 
 ## The format
 
@@ -50,7 +50,7 @@ Phone: +1-703-555-0100. Email: office@example.com.
 
 ### Markdown copies of pages
 
-The proposal suggests offering a Markdown version of each important page at the same address with `.md` appended, or as `index.md` in the page's folder. Static site generators can produce these automatically from the same source as the HTML. Link to them from llms.txt and, optionally, from each HTML page with a `rel="alternate" type="text/markdown"` link.
+The proposal suggests offering a Markdown version of each important page at the same address with `.md` appended, or as `index.md` in the page's folder. [Static site](https://christopherabraham.com/services/static-sites/) generators can produce these automatically from the same source as the HTML. Link to them from llms.txt and, optionally, from each HTML page with a `rel="alternate" type="text/markdown"` link.
 
 ### llms-full.txt
 

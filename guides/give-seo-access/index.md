@@ -16,9 +16,9 @@ Ask your SEO for the Google account or email address they want invited, then use
 
 ## Google Search Console: a full user is usually enough
 
-Search Console has owners and users. In Settings, then Users and permissions, an owner can add a **full user**, who sees all the data and can take some actions, or a **restricted user**, who sees most data and can change nothing. A full user covers nearly all audit and indexing work.
+[Search Console](https://gerriscorp.com/services/search-console/) has owners and users. In Settings, then Users and permissions, an owner can add a **full user**, who sees all the data and can take some actions, or a **restricted user**, who sees most data and can change nothing. A full user covers nearly all audit and indexing work.
 
-Grant **owner** only when the SEO has to manage other users or settings. Google treats a delegated owner the same as a verified owner except for one thing: a verified owner proved ownership with a token on your site, such as an HTML file or a DNS record. That token outlives the person. Google's help page warns that removing an owner from the property leaves their tokens in place, and while a token remains, that person can verify again and walk back in. When an SEO who verified the property leaves, remove the file or DNS record they added, and only theirs, since one token can also verify Merchant Center or Google Workspace.
+Grant **owner** only when the SEO has to manage other users or settings. Google treats a delegated owner the same as a verified owner except for one thing: a verified owner proved ownership with a token on your site, such as an HTML file or a DNS record. That token outlives the person. Google's help page warns that removing an owner from the property leaves their tokens in place, and while a token remains, that person can verify again and walk back in. When an SEO who verified the property leaves, remove the file or DNS record they added, and only theirs, since one token can also verify [Merchant Center](https://christopherabraham.com/guides/merchant-center-free-listings/) or Google Workspace.
 
 A property must always keep at least one verified owner. Make sure that owner is you or someone on your staff.
 
@@ -37,7 +37,7 @@ GA4 also offers two data restrictions you can add to any role: **No Cost Metrics
 
 ## Google Business Profile: Manager, never primary owner
 
-From Business Profile settings, then People and access, an owner can invite someone as an **Owner** or a **Manager**. Google says managers have mostly the same access as owners: they edit business information, reply to reviews, post updates, add photos and products, and download performance data. They cannot add or remove people or delete the profile. That is the right fit for nearly all local SEO work.
+From Business Profile settings, then People and access, an owner can invite someone as an **Owner** or a **Manager**. Google says managers have mostly the same access as owners: they edit business information, reply to reviews, post updates, add photos and products, and download performance data. They cannot add or remove people or delete the profile. That is the right fit for nearly all [local SEO](https://christopherabraham.com/services/local-seo/) work.
 
 The **primary owner** is the one account that can hand the profile to someone else. Keep it in the business. A primary owner cannot remove themselves until they transfer the role, so a profile whose primary owner is a departed agency is a profile you will spend weeks recovering. Google also applies a seven-day waiting period to every new owner or manager, during which they cannot delete the profile, remove other people, or transfer primary ownership. Plan around that week rather than discovering it on deadline.
 
@@ -47,7 +47,7 @@ The person you invite needs their own Google Account, and Google Groups cannot b
 
 WordPress ships with five roles. An **Editor** manages every post and page, including other people's, but cannot touch plugins, themes, or site settings. An **Administrator** can do everything, including installing code.
 
-Content work fits Editor. Most SEO plugin settings, redirects, and sitemap options sit behind Administrator, so technical SEO usually needs it. Create a separate administrator account in the SEO's own name and email, never your own login. That keeps their changes traceable in any activity log and lets you delete the account, and reassign its content to you, on the last day.
+Content work fits Editor. Most SEO plugin settings, redirects, and sitemap options sit behind Administrator, so [technical SEO](https://gerriscorp.com/services/technical-seo/) usually needs it. Create a separate administrator account in the SEO's own name and email, never your own login. That keeps their changes traceable in any activity log and lets you delete the account, and reassign its content to you, on the last day.
 
 ## Shopify: a collaborator account with a request code
 

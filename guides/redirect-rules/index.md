@@ -6,11 +6,11 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-A 301 redirect tells browsers and search engines that a page has moved permanently and where to find it. Handled well, redirects carry rankings, links, and bookmarks to a new address. Handled carelessly, they quietly erase years of search equity. These are the rules I follow on every migration.
+A [301 redirect](https://gerriscorp.com/guides/301-redirects/) tells browsers and search engines that a page has moved permanently and where to find it. Handled well, redirects carry rankings, links, and bookmarks to a new address. Handled carelessly, they quietly erase years of search equity. These are the rules I follow on every migration.
 
 ## 1. Inventory before you redirect
 
-You can't redirect URLs you don't know about. Build the old URL list from several sources: a full crawl, every XML sitemap, Search Console's performance and indexing exports, analytics landing pages over at least a year, and backlink tools. Old campaign pages and PDFs that nobody links from the menu often carry the most external links.
+You can't redirect URLs you don't know about. Build the old URL list from several sources: a full crawl, every XML sitemap, [Search Console](https://gerriscorp.com/services/search-console/)'s performance and indexing exports, analytics landing pages over at least a year, and backlink tools. Old campaign pages and PDFs that nobody links from the menu often carry the most external links.
 
 ## 2. Map one to one, to the closest equivalent
 
@@ -38,7 +38,7 @@ Search engines need time to process a move, and links, bookmarks, and old emails
 
 ## 8. Update everything that points at old URLs
 
-Redirects are a safety net, not the plan. Update internal links, canonical tags, hreflang annotations, XML sitemaps, structured data, and your Google Business Profile website link to point directly at new URLs. Ask the sites that link to you most to update their links too.
+Redirects are a safety net, not the plan. Update internal links, canonical tags, hreflang annotations, XML sitemaps, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and your [Google Business Profile](https://gerriscorp.com/services/google-business-profile/) website link to point directly at new URLs. Ask the sites that link to you most to update their links too.
 
 ## 9. Preserve parameters and casing on purpose
 
@@ -55,7 +55,7 @@ Before launch, run the full old URL list against staging and confirm each return
 - **Shopify:** URL Redirects under Navigation, with CSV import.
 - **Netlify and Vercel:** _redirects files or the platform's configuration file.
 - **Cloudflare:** Bulk Redirects or Redirect Rules at the edge, useful when the origin can't do it.
-- **GitHub Pages and other static hosts:** no server redirects, so a page with a meta refresh and a canonical tag is the fallback.
+- **GitHub Pages and other static hosts:** no server redirects, so a page with a meta refresh and a [canonical tag](https://gerriscorp.com/guides/canonical-tags/) is the fallback.
 
 ## A note on disavow files
 
@@ -68,6 +68,7 @@ For a full move, see [site migrations and 301 redirects](https://christopherabra
 More guides on migrations, redirects, and speed:
 - [Moving a website? Check its images and PDFs before closing the old host](https://christopherabraham.com/guides/media-migration/)
 - [Core Web Vitals in plain English](https://christopherabraham.com/guides/core-web-vitals/)
+- [Don't Spook Google: The Restomod Doctrine for Websites](https://christopherabraham.com/guides/dont-spook-google/)
 
 When you want it done for you:
 - [Site migrations and 301 redirects](https://christopherabraham.com/services/migrations/)

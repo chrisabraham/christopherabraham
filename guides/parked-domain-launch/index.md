@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-Many people own a domain that has sat for years on a registrar's parking page, showing ads or a "this domain may be for sale" banner. Putting a real site there is quick once you know the order of operations. This is the sequence I use for static sites on GitHub Pages with DNS at Cloudflare.
+Many people own a domain that has sat for years on a registrar's parking page, showing ads or a "this domain may be for sale" banner. Putting a real site there is quick once you know the order of operations. This is the sequence I use for static sites on [GitHub Pages](https://gerris.ai/services/github-pages-websites/) with DNS at Cloudflare.
 
 ## Before you start: inventory the domain
 
@@ -50,7 +50,7 @@ At the registrar, replace the parking nameservers with the two Cloudflare assign
 3. In the repository's Pages settings, set the custom domain.
 4. Wait for GitHub to issue the certificate, then turn on **Enforce HTTPS**.
 
-Check that http, https, and www all end up at the https bare domain with a single 301 redirect.
+Check that http, https, and www all end up at the https bare domain with a single [301 redirect](https://gerriscorp.com/guides/301-redirects/).
 
 ## The caching trap
 
@@ -61,10 +61,10 @@ Your own computer, your router, and your internet provider cache DNS answers. Fo
 Load the home page, one deep page, and a missing page to see the custom 404. Confirm the sitemap and robots.txt load at the new address and that canonical tags point at the bare domain.
 
 ## After launch
-- Verify the domain in Google Search Console as a Domain property, using a TXT record in Cloudflare, and submit your sitemap.
-- Import the site into Bing Webmaster Tools and set up IndexNow.
+- Verify the domain in Google [Search Console](https://gerriscorp.com/services/search-console/) as a Domain property, using a TXT record in Cloudflare, and submit your sitemap.
+- Import the site into Bing Webmaster Tools and set up [IndexNow](https://gerris.ai/guides/what-is-indexnow/).
 - Verify the domain in your GitHub account settings, so no one else can claim it for their Pages site.
-- Leave Cloudflare's AI bot blocking off if you want AI assistants to read and cite the site.
+- Leave Cloudflare's AI bot blocking off if you want [AI assistants](https://gerriscorp.com/guides/ai-assistants/) to read and cite the site.
 
 For a full migration from an existing site rather than a parked domain, see [site migrations and 301 redirects](https://christopherabraham.com/services/migrations/).
 

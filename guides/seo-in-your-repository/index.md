@@ -16,7 +16,7 @@ The history is the point. Every change is recorded with who made it, when, and w
 
 ## Plugins and crawlers report. The code is where it's fixed.
 
-Yoast is a fine plugin and Screaming Frog is the best crawler I own. Both tell you what's wrong on the pages they can see. Neither can tell you why a template produces the problem, and neither can change the template. On a site built with Next.js, Nuxt, Astro, Shopify themes, or a headless CMS, there may be no SEO plugin at all. The titles, canonicals, structured data, redirects, robots rules, and sitemaps are all code.
+Yoast is a fine plugin and [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) is the best crawler I own. Both tell you what's wrong on the pages they can see. Neither can tell you why a template produces the problem, and neither can change the template. On a site built with Next.js, Nuxt, Astro, Shopify themes, or a headless CMS, there may be no SEO plugin at all. The titles, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), redirects, robots rules, and sitemaps are all code.
 
 When the SEO can read that code, the work changes:
 - **One fix instead of a thousand.** A duplicate title on 3,000 product pages is one line in one template.
@@ -27,7 +27,7 @@ When the SEO can read that code, the work changes:
 
 ## What AI coding assistants add
 
-A medium sized site can have thousands of files. Reading them used to be the developer's job alone. Now AI coding assistants such as OpenAI Codex, Claude Code, and GitHub Copilot can read an entire codebase, explain how it's organized, trace a problem to the files that cause it, and draft the change. GitHub describes Copilot planning changes, editing code, running tests, and reviewing pull requests. Claude Code works the same way from a terminal.
+A medium sized site can have thousands of files. Reading them used to be the developer's job alone. Now [AI coding assistants](https://gerriscorp.com/guides/ai-coding-assistants/) such as OpenAI Codex, Claude Code, and GitHub Copilot can read an entire codebase, explain how it's organized, trace a problem to the files that cause it, and draft the change. GitHub describes Copilot planning changes, editing code, running tests, and reviewing pull requests. Claude Code works the same way from a terminal.
 
 That puts an SEO who knows what to look for within reach of answers that used to take a developer a week. Two examples from my own client work:
 - During [a clinic's move from WordPress to Next.js](https://christopherabraham.com/case-studies/clinic-migration/), a read-only analysis of the repository with an AI coding assistant found thousands of image references still pointing at the old media library and traced them to a handful of central files. The developer got a short, concrete plan.
@@ -42,7 +42,7 @@ I work primarily with Codex and Claude Code, and also use Copilot. The repositor
 2. **Findings tied to files.** Every issue comes with the file and line that cause it, so your developer can act without guessing.
 3. **Small pull requests.** When you want me to make changes, each one is a separate branch with a clear description, reviewed by your developer before it merges.
 4. **Nothing reaches production without your approval,** and no passwords or API keys go into the code or into an AI tool.
-5. **Verified on the live site** after deploy, with a crawl and Search Console.
+5. **Verified on the live site** after deploy, with a crawl and [Search Console](https://gerriscorp.com/services/search-console/).
 
 ## Questions to ask any SEO you're about to hire
 - Can you read the site's templates, or only the pages they produce?

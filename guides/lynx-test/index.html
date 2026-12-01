@@ -929,7 +929,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    "dateModified": "2026-10-06",
    "image": "https://christopherabraham.com/cards/guides-lynx-test.png",
    "inLanguage": "en-US",
-   "wordCount": 774,
+   "wordCount": 776,
    "citation": [
     {
      "@type": "CreativeWork",
@@ -983,7 +983,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <main id="main">
 <h1>The Lynx test: see your website the way crawlers and AI read it</h1>
 <p class="byline">By <a href="../../about/">Christopher Abraham</a> · Published <time datetime="2026-10-06">October 6, 2026</time></p>
-<p class="lead">Lynx is a web browser with no pictures, no styling, and no JavaScript: just text, headings, and links, in the order they appear in your HTML. That makes it the fastest honest preview of what many AI crawlers, and Googlebot before rendering, actually receive from your site. If your page reads well in Lynx, machines can read it too.</p>
+<p class="lead">Lynx is a web browser with no pictures, no styling, and no JavaScript: just text, headings, and links, in the order they appear in your HTML. That makes it the fastest honest preview of what many <a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/">AI crawlers</a>, and Googlebot before rendering, actually receive from your site. If your page reads well in Lynx, machines can read it too.</p>
 
 <details class="guide-contents">
   <summary>On this page</summary>
@@ -998,7 +998,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 </details>
 
 <h2 id="section-why-a-text-browser-from-the-nineties-still-matters" tabindex="-1">Why a text browser from the nineties still matters</h2>
-<p>Most of the crawlers that feed AI assistants fetch your HTML and move on without running scripts. Googlebot renders JavaScript, but in a second pass, with limits. Whatever exists only after scripts run is invisible or delayed for those systems. Lynx shows you the pre-script version in seconds. Every site I build gets looked at this way before launch, and it's how I first spot content that a framework hides from crawlers.</p>
+<p>Most of the crawlers that feed <a href="https://gerriscorp.com/guides/ai-assistants/">AI assistants</a> fetch your HTML and move on without running scripts. Googlebot renders JavaScript, but in a second pass, with limits. Whatever exists only after scripts run is invisible or delayed for those systems. Lynx shows you the pre-script version in seconds. Every site I build gets looked at this way before launch, and it's how I first spot content that a framework hides from crawlers.</p>
 
 <h2 id="section-installing-lynx" tabindex="-1">Installing Lynx</h2>
 <p>On Debian, Ubuntu, or a Linux server you reach over SSH:</p>
@@ -1030,7 +1030,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <ul>
   <li><strong><a href="https://www.delorie.com/web/lynxview.html">Lynx Viewer</a></strong>, a long-running free service that shows a page roughly as Lynx would. Fine for a quick look at a public page.</li>
   <li><strong><a href="https://www.seo-browser.com/">SEO Browser</a></strong> compares what a browser receives with what a crawler receives, and what JavaScript changes in between.</li>
-  <li><strong>Search Console's URL Inspection</strong> shows the HTML Google actually fetched and rendered for your own pages. It's the authoritative view for Google specifically.</li>
+  <li><strong><a href="https://gerriscorp.com/services/search-console/">Search Console</a>'s URL Inspection</strong> shows the HTML Google actually fetched and rendered for your own pages. It's the authoritative view for Google specifically.</li>
   <li><strong>Your own browser with JavaScript off.</strong> Chrome's developer tools can disable JavaScript for the current tab; reload and see what's left.</li>
   <li><strong>Accessibility tools.</strong> The <a href="https://wave.webaim.org/">WAVE</a> checker can show a page without styles, and a free screen reader such as <a href="https://www.nvaccess.org/">NVDA</a> on Windows, or VoiceOver built into Macs and iPhones, reads your page in the same linear order Lynx shows.</li>
 </ul>

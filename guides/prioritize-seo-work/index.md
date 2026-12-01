@@ -16,7 +16,7 @@ Begin with a short inventory of useful destinations: the services people inquire
 
 Traffic alone can mislead. An old article may bring many visits without producing relevant inquiries, while a specialist service page attracts a small audience with a strong reason to call. Avoid inventing a monetary value for either. If conversion evidence is absent, record the owner's explanation and label it as a business judgment.
 
-Use Search Console to examine search visibility alongside that inventory. Google's [introduction to Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start) describes its crawl, indexing, and performance reports. Those reports supply observations about search; they do not establish the value of a lead or identify every cause of a change.
+Use [Search Console](https://gerriscorp.com/services/search-console/) to examine search visibility alongside that inventory. Google's [introduction to Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start) describes its crawl, indexing, and performance reports. Those reports supply observations about search; they do not establish the value of a lead or identify every cause of a change.
 
 ## Separate active failures from improvement opportunities
 

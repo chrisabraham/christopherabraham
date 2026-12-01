@@ -6,7 +6,7 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 9, 2026
 
-WordPress runs a huge share of the web, and it is a genuinely good platform for search right out of the box. Most WordPress SEO problems I'm hired to fix come from a handful of settings nobody changed, a few plugins that fight each other, and habits like linking the words "read more" a thousand times. Here is what a beginner should do, in order, on a new site or an old one.
+WordPress runs a huge share of the web, and it is a genuinely good platform for search right out of the box. Most [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/) problems I'm hired to fix come from a handful of settings nobody changed, a few plugins that fight each other, and habits like linking the words "read more" a thousand times. Here is what a beginner should do, in order, on a new site or an old one.
 
 ## Day one: five settings to check
 1. **Settings, then Reading:** find "Discourage search engines from indexing this site" and make sure it is unchecked. Developers tick it while building and forget it at launch more often than you'd believe. One checkbox can keep an entire business out of Google.
@@ -18,9 +18,9 @@ WordPress runs a huge share of the web, and it is a genuinely good platform for 
 ## The plugins I recommend
 
 These are my personal picks after years of building and fixing WordPress sites. Install one SEO plugin only; two will fight over your titles and sitemaps.
-- **[Yoast SEO Premium](https://yoast.com/wordpress/plugins/seo/).** The free version handles titles, meta descriptions, XML sitemaps, schema, and archive settings well. Premium adds a redirect manager, so changed or deleted pages never strand a visitor, and internal linking suggestions that help you connect related posts as you write. It pays for itself the first time you rename a page.
-- **[WPCode](https://wpcode.com/), and WPCode Pro for schema.** The safe way to add snippets: a verification tag, a tracking code, a small PHP tweak. It keeps them in one place, survives theme changes, and spares you from editing `functions.php`, where one typo can take the site down. I use the paid Pro version for structured data: it lets me add bespoke schema to any individual page or post, so a service page, an event, or a case study can each carry markup written for exactly what that page says. Keep it consistent with what Yoast already outputs, and test every page in Google's [Rich Results Test](https://search.google.com/test/rich-results).
-- **[Site Kit by Google](https://sitekit.withgoogle.com/).** Google's own plugin connects Search Console, Analytics, and PageSpeed Insights to your dashboard and verifies site ownership for you. It hardwires your site into Google's tools in a few clicks, and puts the numbers where you'll actually see them.
+- **[Yoast SEO Premium](https://yoast.com/wordpress/plugins/seo/).** The free version handles titles, meta descriptions, XML sitemaps, schema, and archive settings well. Premium adds a redirect manager, so changed or deleted pages never strand a visitor, and [internal linking](https://christopherabraham.com/guides/internal-linking/) suggestions that help you connect related posts as you write. It pays for itself the first time you rename a page.
+- **[WPCode](https://wpcode.com/), and WPCode Pro for schema.** The safe way to add snippets: a verification tag, a tracking code, a small PHP tweak. It keeps them in one place, survives theme changes, and spares you from editing `functions.php`, where one typo can take the site down. I use the paid Pro version for [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/): it lets me add bespoke schema to any individual page or post, so a service page, an event, or a case study can each carry markup written for exactly what that page says. Keep it consistent with what Yoast already outputs, and test every page in Google's [Rich Results Test](https://search.google.com/test/rich-results).
+- **[Site Kit by Google](https://sitekit.withgoogle.com/).** Google's own plugin connects [Search Console](https://gerriscorp.com/services/search-console/), Analytics, and PageSpeed Insights to your dashboard and verifies site ownership for you. It hardwires your site into Google's tools in a few clicks, and puts the numbers where you'll actually see them.
 
 ## Archive pages: keep the duplicates out of search
 
@@ -62,7 +62,7 @@ Choose a theme tagged "accessibility ready" in the WordPress theme directory; th
 
 ## Updates and spam
 
-Keep WordPress, your theme, and your plugins updated; hacked sites get spam pages injected and drop out of search fast. Turn off comments if you don't moderate them. And treat any offer of cheap backlinks, guaranteed rankings, or "AI content at scale" as the spam it is.
+Keep WordPress, your theme, and your plugins updated; hacked sites get spam pages injected and drop out of search fast. Turn off comments if you don't moderate them. And treat any offer of cheap backlinks, guaranteed rankings, or "[AI content](https://christopherabraham.com/guides/ai-content-seo/) at scale" as the spam it is.
 
 ## Further reading
 - [WordPress: the Reading settings screen](https://wordpress.org/documentation/article/settings-reading-screen/) and [the Permalinks screen](https://wordpress.org/documentation/article/settings-permalinks-screen/)

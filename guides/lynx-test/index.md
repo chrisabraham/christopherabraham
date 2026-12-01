@@ -6,11 +6,11 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-Lynx is a web browser with no pictures, no styling, and no JavaScript: just text, headings, and links, in the order they appear in your HTML. That makes it the fastest honest preview of what many AI crawlers, and Googlebot before rendering, actually receive from your site. If your page reads well in Lynx, machines can read it too.
+Lynx is a web browser with no pictures, no styling, and no JavaScript: just text, headings, and links, in the order they appear in your HTML. That makes it the fastest honest preview of what many [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/), and Googlebot before rendering, actually receive from your site. If your page reads well in Lynx, machines can read it too.
 
 ## Why a text browser from the nineties still matters
 
-Most of the crawlers that feed AI assistants fetch your HTML and move on without running scripts. Googlebot renders JavaScript, but in a second pass, with limits. Whatever exists only after scripts run is invisible or delayed for those systems. Lynx shows you the pre-script version in seconds. Every site I build gets looked at this way before launch, and it's how I first spot content that a framework hides from crawlers.
+Most of the crawlers that feed [AI assistants](https://gerriscorp.com/guides/ai-assistants/) fetch your HTML and move on without running scripts. Googlebot renders JavaScript, but in a second pass, with limits. Whatever exists only after scripts run is invisible or delayed for those systems. Lynx shows you the pre-script version in seconds. Every site I build gets looked at this way before launch, and it's how I first spot content that a framework hides from crawlers.
 
 ## Installing Lynx
 
@@ -56,7 +56,7 @@ Hidden text, leftover placeholder copy, and duplicated blocks from a page builde
 ## No terminal? Use one of these instead
 - **[Lynx Viewer](https://www.delorie.com/web/lynxview.html)**, a long-running free service that shows a page roughly as Lynx would. Fine for a quick look at a public page.
 - **[SEO Browser](https://www.seo-browser.com/)** compares what a browser receives with what a crawler receives, and what JavaScript changes in between.
-- **Search Console's URL Inspection** shows the HTML Google actually fetched and rendered for your own pages. It's the authoritative view for Google specifically.
+- **[Search Console](https://gerriscorp.com/services/search-console/)'s URL Inspection** shows the HTML Google actually fetched and rendered for your own pages. It's the authoritative view for Google specifically.
 - **Your own browser with JavaScript off.** Chrome's developer tools can disable JavaScript for the current tab; reload and see what's left.
 - **Accessibility tools.** The [WAVE](https://wave.webaim.org/) checker can show a page without styles, and a free screen reader such as [NVDA](https://www.nvaccess.org/) on Windows, or VoiceOver built into Macs and iPhones, reads your page in the same linear order Lynx shows.
 

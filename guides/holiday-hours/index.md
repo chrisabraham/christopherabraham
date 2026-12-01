@@ -32,7 +32,7 @@ If part of your business keeps different hours, like a pharmacy counter, takeout
 
 ## Keep the website in step
 
-Your website should say the same thing as the profile. A short holiday hours note on the contact page, removed after New Year, avoids the mixed message of one schedule on Google and another on your own site. If your hours appear in structured data, update or remove the special dates there as well.
+Your website should say the same thing as the profile. A short holiday hours note on the contact page, removed after New Year, avoids the mixed message of one schedule on Google and another on your own site. If your hours appear in [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), update or remove the special dates there as well.
 
 ## Snow days and other surprises
 
@@ -48,7 +48,7 @@ Special hours expire on their own after the date passes, which is the main reaso
 
 ## What customers see
 
-On the day, Google shows your special hours in place of the regular ones. Searchers who check ahead see the right times, and the ones who call get a business that's actually open. It's the smallest piece of local SEO there is, and one of the few with an immediate, visible payoff.
+On the day, Google shows your special hours in place of the regular ones. Searchers who check ahead see the right times, and the ones who call get a business that's actually open. It's the smallest piece of [local SEO](https://christopherabraham.com/services/local-seo/) there is, and one of the few with an immediate, visible payoff.
 
 Running several locations, or not sure your listing shows what you think it does? See [local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/), or [send me the listing](https://christopherabraham.com/contact/) and I'll take a look.
 

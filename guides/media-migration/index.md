@@ -30,7 +30,7 @@ A successful request does not prove the file is right. An image URL can return a
 
 There are two jobs. First, put the intended files somewhere the new site controls. Second, change the references that still ask for them at the previous location. Finishing the first does not finish the second. Search the repository or exported content for the retiring hostname, upload directory, and media delivery domain. Include any encoded versions your content system stores.
 
-Look at image elements, responsive source sets, CSS backgrounds, document links, structured data, Open Graph images, and social card metadata. Check generated pages as well as source files: an import script may keep rebuilding the old addresses after a manual correction. Google's image guidance describes how standard image markup helps discovery; this inventory also checks whether that markup reaches a surviving file.
+Look at image elements, responsive source sets, CSS backgrounds, document links, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), Open Graph images, and social card metadata. Check generated pages as well as source files: an import script may keep rebuilding the old addresses after a manual correction. Google's image guidance describes how standard image markup helps discovery; this inventory also checks whether that markup reaches a surviving file.
 
 ## Decide what happens at the old address
 
@@ -60,6 +60,7 @@ My [clinic migration case study](https://christopherabraham.com/case-studies/cli
 
 More guides on migrations, redirects, and speed:
 - [Core Web Vitals in plain English](https://christopherabraham.com/guides/core-web-vitals/)
+- [Don't Spook Google: The Restomod Doctrine for Websites](https://christopherabraham.com/guides/dont-spook-google/)
 - [Ten rules for 301 redirects that keep your rankings](https://christopherabraham.com/guides/redirect-rules/)
 
 When you want it done for you:

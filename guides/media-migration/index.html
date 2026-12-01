@@ -933,7 +933,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    "dateModified": "2026-10-15",
    "image": "https://christopherabraham.com/cards/guides-media-migration.png",
    "inLanguage": "en-US",
-   "wordCount": 953,
+   "wordCount": 954,
    "citation": [
     {
      "@type": "CreativeWork",
@@ -1016,7 +1016,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 
 <h2 id="section-separate-copying-from-updating-references" tabindex="-1">Separate copying from updating references</h2>
 <p>There are two jobs. First, put the intended files somewhere the new site controls. Second, change the references that still ask for them at the previous location. Finishing the first does not finish the second. Search the repository or exported content for the retiring hostname, upload directory, and media delivery domain. Include any encoded versions your content system stores.</p>
-<p>Look at image elements, responsive source sets, CSS backgrounds, document links, structured data, Open Graph images, and social card metadata. Check generated pages as well as source files: an import script may keep rebuilding the old addresses after a manual correction. Google's image guidance describes how standard image markup helps discovery; this inventory also checks whether that markup reaches a surviving file.</p>
+<p>Look at image elements, responsive source sets, CSS backgrounds, document links, <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">structured data</a>, Open Graph images, and social card metadata. Check generated pages as well as source files: an import script may keep rebuilding the old addresses after a manual correction. Google's image guidance describes how standard image markup helps discovery; this inventory also checks whether that markup reaches a surviving file.</p>
 
 <h2 id="section-decide-what-happens-at-the-old-address" tabindex="-1">Decide what happens at the old address</h2>
 <p>If the media URL changes, decide how visitors and existing links should reach the replacement. For a permanent move, Google's redirect guidance favors a permanent server redirect where possible. Map a file to its actual replacement rather than sending every missing image or download to the home page. A replacement page is a different thing from the image or document a browser requested.</p>
@@ -1038,6 +1038,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
   <p>More guides on migrations, redirects, and speed:</p>
   <ul>
     <li><a href="../../guides/core-web-vitals/">Core Web Vitals in plain English</a></li>
+    <li><a href="../../guides/dont-spook-google/">Don&#x27;t Spook Google: The Restomod Doctrine for Websites</a></li>
     <li><a href="../../guides/redirect-rules/">Ten rules for 301 redirects that keep your rankings</a></li>
   </ul>
   <p>When you want it done for you:</p>

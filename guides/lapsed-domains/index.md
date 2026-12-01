@@ -25,16 +25,16 @@ An old domain carries history that a new one can't buy: years of backlinks from 
 
 ## How it can hurt you
 - **Your name on someone else's content.** A rebuilt copy of your old team page can sit beside material you'd never endorse.
-- **Broken credibility.** Journalists, clients, and AI assistants following an old link find something unrelated or unsavory.
+- **Broken credibility.** Journalists, clients, and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) following an old link find something unrelated or unsavory.
 - **Account takeover.** Any online account still tied to an email address at the lapsed domain is at risk through password resets.
-- **Confused entities.** If your current site's structured data lists the old domain as one of your profiles, you're now vouching for whatever is there.
+- **Confused entities.** If your current site's [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) lists the old domain as one of your profiles, you're now vouching for whatever is there.
 
 ## Protect the domains you still own
 1. **Inventory every domain** you or your businesses have registered, at every registrar. Old registrar accounts tied to old emails are the usual blind spot.
 2. **Consolidate them** into one registrar account with current contact details and two-factor authentication.
 3. **Turn on auto-renew** and use a payment method that won't expire unnoticed.
 4. **Decide what each domain should do.** Redirect it with a 301 to the most relevant page on your current site, or park it deliberately.
-5. **Lock down email** on domains that don't send mail, with a null MX, a strict SPF record, and a DMARC reject policy. See [locking down a domain that never sends email](https://christopherabraham.com/guides/non-sending-domain/).
+5. **Lock down email** on domains that don't send mail, with a null MX, a strict SPF record, and a [DMARC](https://gerriscorp.com/guides/email-authentication/) reject policy. See [locking down a domain that never sends email](https://christopherabraham.com/guides/non-sending-domain/).
 6. **Renew for several years** at a time for domains with valuable history. The cost is trivial compared with the risk.
 
 ## If a domain has already lapsed

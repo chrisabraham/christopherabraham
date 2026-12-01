@@ -6,11 +6,11 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated November 19, 2026
 
-Schema.org has more than 800 types. A typical small business needs about five. This guide covers which ones, shows example code, and lists the rules that keep structured data accurate enough for Google and AI systems to trust.
+Schema.org has more than 800 types. A typical small business needs about five. This guide covers which ones, shows example code, and lists the rules that keep [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) accurate enough for Google and AI systems to trust.
 
 ## Why bother
 
-Structured data states your facts in a format machines don't have to guess at. It can earn rich results in Google, such as review stars and product details, and it helps search engines and AI assistants connect your business, its location, and its services into one clear entity. It won't rescue a weak page, but it makes a good page unambiguous.
+Structured data states your facts in a format machines don't have to guess at. It can earn rich results in Google, such as review stars and product details, and it helps search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) connect your business, its location, and its services into one clear entity. It won't rescue a weak page, but it makes a good page unambiguous.
 
 ## The five you need
 
@@ -73,7 +73,7 @@ Mark up FAQs only when the questions and answers are visible on the page. Google
 
 ### 5. Person, for the owner or practitioner
 
-If customers choose you partly because of who you are, such as a lawyer, therapist, consultant, or chef, add Person markup on the About page with name, job title, image, and sameAs links to professional profiles, connected to the business with `worksFor`.
+If customers choose you partly because of who you are, such as a lawyer, therapist, consultant, or chef, add Person markup on the [About page](https://christopherabraham.com/guides/about-page-ai/) with name, job title, image, and sameAs links to professional profiles, connected to the business with `worksFor`.
 
 ## Add if they apply
 - **Product and Offer** if you sell products online.
@@ -83,10 +83,10 @@ If customers choose you partly because of who you are, such as a lawyer, therapi
 
 ## The rules
 1. **Match the page.** Everything in the markup should be visible to visitors. Hidden facts in schema get ignored or penalized.
-2. **Match the world.** Name, address, and phone should match your Google Business Profile exactly.
+2. **Match the world.** Name, address, and phone should match your [Google Business Profile](https://gerriscorp.com/services/google-business-profile/) exactly.
 3. **One source of truth.** Don't let a theme, an SEO plugin, and a reviews app each output their own business markup. Pick one.
 4. **Keep it current.** Hours, prices, and addresses change. Hardcoded markup goes stale; markup generated from your CMS fields stays accurate.
-5. **Validate.** Test every template in Google's Rich Results Test and the Schema.org validator, then watch Search Console's enhancement reports.
+5. **Validate.** Test every template in Google's Rich Results Test and the Schema.org validator, then watch [Search Console](https://gerriscorp.com/services/search-console/)'s enhancement reports.
 
 ## How to add it
 

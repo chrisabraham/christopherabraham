@@ -10,7 +10,7 @@ The Page indexing report is the closest thing Google gives you to a list of its 
 
 ## Where to find it
 
-In Google Search Console, open **Indexing**, then **Pages**. The chart shows indexed and not-indexed URLs over time. Below it, the table "Why pages aren't indexed" lists each reason with a count. Click any reason to see example URLs and a trend for that reason alone.
+In Google [Search Console](https://gerriscorp.com/services/search-console/), open **Indexing**, then **Pages**. The chart shows indexed and not-indexed URLs over time. Below it, the table "Why pages aren't indexed" lists each reason with a count. Click any reason to see example URLs and a trend for that reason alone.
 
 ## Rule one: not indexed isn't always bad
 
@@ -20,7 +20,7 @@ A healthy site always has excluded URLs. Redirects, deliberate noindex tags, par
 
 ### Usually fine
 - **Page with redirect.** The URL redirects elsewhere. Expected after any migration. Check only that the targets are indexed.
-- **Alternate page with proper canonical tag.** Google accepted your canonical. Fine when the canonical is the page you intended.
+- **Alternate page with proper [canonical tag](https://gerriscorp.com/guides/canonical-tags/).** Google accepted your canonical. Fine when the canonical is the page you intended.
 - **Not found (404).** Pages that no longer exist. Fine unless they have links or traffic, in which case they deserve a 301.
 - **Excluded by "noindex" tag.** Fine if you put the noindex there on purpose. Scan the examples for pages you didn't mean to hide.
 
@@ -32,8 +32,8 @@ A healthy site always has excluded URLs. Redirects, deliberate noindex tags, par
 - **Server error (5xx).** Google got an error when it tried. Even occasional errors slow crawling. Check hosting, firewalls, and rate limits.
 
 ### Usually where the real problem is
-- **Crawled, currently not indexed.** Google fetched the page and decided it wasn't worth indexing. On a site with good content, this is often a rendering problem: the text you see isn't in what Google receives.
-- **Discovered, currently not indexed.** Google knows the URL exists but hasn't fetched it. Common on large sites with weak internal linking, slow servers, or floods of low-value URLs competing for crawl attention.
+- **Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/).** Google fetched the page and decided it wasn't worth indexing. On a site with good content, this is often a rendering problem: the text you see isn't in what Google receives.
+- **Discovered, currently not indexed.** Google knows the URL exists but hasn't fetched it. Common on large sites with weak [internal linking](https://christopherabraham.com/guides/internal-linking/), slow servers, or floods of low-value URLs competing for crawl attention.
 
 ## From a count to a cause
 1. **Export the examples.** Each reason lists up to 1,000 example URLs. Export them.

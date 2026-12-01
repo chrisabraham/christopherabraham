@@ -6,17 +6,17 @@
 
 By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
 
-You can buy an SEO audit for fifty dollars or fifteen thousand. The cheap ones and some of the expensive ones are the same thing: a crawler's warnings pasted into a document. This guide describes what a useful audit contains, so you can judge one before you pay for it and after you receive it.
+You can buy an [SEO audit](https://christopherabraham.com/services/seo-audit/) for fifty dollars or fifteen thousand. The cheap ones and some of the expensive ones are the same thing: a crawler's warnings pasted into a document. This guide describes what a useful audit contains, so you can judge one before you pay for it and after you receive it.
 
 ## It starts with a question
 
-A useful audit answers something specific. "Why did organic revenue from product pages fall 30% since May?" "What is at risk in a move to Shopify?" "Why are half the location pages not indexed?" The question decides what gets examined and how deeply. An audit with no question examines everything at the same shallow depth and concludes nothing.
+A useful audit answers something specific. "Why did organic revenue from product pages fall 30% since May?" "What is at risk in a move to Shopify?" "Why are half the location pages [not indexed](https://christopherabraham.com/services/indexing/)?" The question decides what gets examined and how deeply. An audit with no question examines everything at the same shallow depth and concludes nothing.
 
 **How to judge it:** the first page should restate your question. If it opens with a score out of 100, be wary.
 
 ## Findings come with evidence
 
-Every finding should show how the auditor knows it: a screenshot of the rendered HTML missing the product description, a Search Console export showing which pages dropped, a crawl comparison, server response headers, a log excerpt. Evidence lets your developers verify the finding themselves, and it protects you from fixing things that were never broken.
+Every finding should show how the auditor knows it: a screenshot of the rendered HTML missing the product description, a [Search Console](https://gerriscorp.com/services/search-console/) export showing which pages dropped, a crawl comparison, server response headers, a log excerpt. Evidence lets your developers verify the finding themselves, and it protects you from fixing things that were never broken.
 
 **How to judge it:** pick any finding and ask, "How is this known?" The answer should already be on the page.
 

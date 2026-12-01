@@ -27,7 +27,7 @@ The free version is genuinely useful, which is exactly how it kept me from payin
 - Check page titles and meta descriptions.
 - Show meta robots and other directives.
 - Audit hreflang attributes.
-- Find exact duplicate pages.
+- Find exact [duplicate pages](https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/).
 - Generate XML sitemaps.
 - Draw site visualisations.
 
@@ -71,8 +71,8 @@ Here is the part I spent years ignoring. According to Screaming Frog's own compa
 The licence turns on rendering with built-in headless Chromium, so the crawler runs the JavaScript on React, Angular, and Vue sites and reads the finished page. Crawl the same pages with rendering off and then on, compare word counts by template, and content that only exists after scripts run stands out immediately. Rendered screenshots and stored rendered HTML let you see exactly what the crawler saw.
 
 ### Catch the problems that cost rankings
-- **Near-duplicate content.** Beyond exact copies, it finds near duplicates and semantically similar pages using algorithmic checks and vector embeddings.
-- **Structured data validation.** Extracts schema markup and checks it against Schema.org and Google's rich result features.
+- **Near-duplicate content.** Beyond exact copies, it finds [near duplicates](https://christopherabraham.com/guides/near-duplicates-and-h1s/) and semantically similar pages using algorithmic checks and vector embeddings.
+- **[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) validation.** Extracts schema markup and checks it against Schema.org and Google's rich result features.
 - **Accessibility auditing.** Runs the open-source axe rules against WCAG on every page.
 - **Spelling and grammar** checks in more than 25 languages.
 - **Mobile usability** checks using Lighthouse.
@@ -81,11 +81,11 @@ The licence turns on rendering with built-in headless Chromium, so the crawler r
 
 ### Pull any data off any page
 - **Custom search** looks for anything in the source code: a missing analytics tag, an old phone number, a retired product name.
-- **Custom extraction** scrapes any element with XPath, CSS selectors, or regex: prices, SKUs, authors, publish dates, stock notices.
+- **[Custom extraction](https://christopherabraham.com/guides/custom-extraction/)** scrapes any element with XPath, CSS selectors, or regex: prices, SKUs, authors, publish dates, stock notices.
 - **Custom JavaScript** runs your own snippets during the crawl, so you can scroll pages, trigger events, or extract nearly anything you could in the Chrome console.
 
 ### Layer real data on top of the crawl
-- **Google Search Console:** clicks, impressions, and index status in bulk through the URL Inspection API.
+- **Google [Search Console](https://gerriscorp.com/services/search-console/):** clicks, impressions, and index status in bulk through the URL Inspection API.
 - **Google Analytics:** users and conversions for every crawled URL.
 - **PageSpeed Insights:** Lighthouse scores, diagnostics, and Chrome UX Report field data for every page at once.
 - **Link metrics:** Ahrefs, Majestic, and Moz data next to each URL, useful for content audits and deciding which pages deserve redirects.
