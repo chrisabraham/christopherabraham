@@ -56,7 +56,8 @@
    "guides": [
     "redirect-rules",
     "media-migration",
-    "core-web-vitals"
+    "core-web-vitals",
+    "dont-spook-google"
    ],
    "services": [
     "migrations",

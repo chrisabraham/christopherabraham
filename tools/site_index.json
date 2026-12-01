@@ -28,7 +28,8 @@
     "guides",
     "guides/redirect-rules",
     "services/website-archive-recovery",
-    "services/website-builder-seo"
+    "services/website-builder-seo",
+    "guides/dont-spook-google"
    ],
    "subs": {
     "inventory first": [
@@ -7539,7 +7540,8 @@
     "services/static-sites",
     "services/ecommerce-seo",
     "case-studies/clinic-migration",
-    "case-studies/shopify-cleanup"
+    "case-studies/shopify-cleanup",
+    "guides/dont-spook-google"
    ],
    "subs": {
     "redirect maps": [
@@ -8479,7 +8481,8 @@
   "URL preservation": {
    "kind": "topic",
    "pages": [
-    "case-studies/movable-type-novel"
+    "case-studies/movable-type-novel",
+    "guides/dont-spook-google"
    ],
    "subs": {},
    "see": [],
@@ -9294,6 +9297,7 @@
   "guides/seasonal-local-seo",
   "guides/gbp-video-verification",
   "guides/disavow-links",
+  "guides/dont-spook-google",
   "guides/xml-sitemaps",
   "guides/prioritize-seo-work",
   "guides/search-console-comparisons",
