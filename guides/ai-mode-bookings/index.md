@@ -54,9 +54,9 @@ If you want me to run the customer test for your business and compare you with t
 
 More guides on aI search and structured data:
 - [Why your website is missing from Google AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)
+- [The Search Generative AI setting, checked property by property](https://christopherabraham.com/guides/search-generative-ai-setting-check/)
 - [The AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - [AI catnip for fall 2026: become the source worth citing](https://christopherabraham.com/guides/ai-catnip/)
-- [How to write an llms.txt file](https://christopherabraham.com/guides/llms-txt/)
 
 When you want it done for you:
 - [AEO and GEO consulting for companies and agencies](https://christopherabraham.com/services/ai-search/)

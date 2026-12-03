@@ -71,10 +71,10 @@ For honest ways to earn mentions that AI tools and search engines trust, see my 
 ## Related reading
 
 More guides on local listings and Business Profile:
+- [Review management without review gating](https://christopherabraham.com/guides/review-management-without-gating/)
 - [Measure seasonal local SEO before the busy weeks arrive](https://christopherabraham.com/guides/seasonal-local-seo/)
 - [Reading the new Google Business Profile performance reports](https://christopherabraham.com/guides/gbp-performance-reports/)
 - [Google Business Profile video verification: plan the take before you press record](https://christopherabraham.com/guides/gbp-video-verification/)
-- [How to change a business name without losing your Google reviews](https://christopherabraham.com/guides/business-name-change/)
 
 When you want it done for you:
 - [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/)

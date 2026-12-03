@@ -1,5 +1,40 @@
 {
  "entries": {
+  "knowledge panel": {
+   "kind": "topic",
+   "pages": [
+    "guides/claim-and-correct-your-knowledge-panel",
+    "guides/correct-ai-answers",
+    "guides/two-names-one-entity",
+    "guides/glossary"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
+  },
+  "review management": {
+   "kind": "topic",
+   "pages": [
+    "guides/review-management-without-gating",
+    "guides/ftc-review-rule",
+    "services/reputation-management"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
+  },
+  "Search Generative AI": {
+   "kind": "topic",
+   "pages": [
+    "guides/search-generative-ai-setting-check",
+    "guides/missing-from-ai-overviews",
+    "guides/ai-search-checklist",
+    "services/ai-visibility"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
+  },
   "\"Be All That You Can Be\"": {
    "kind": "topic",
    "pages": [
@@ -678,7 +713,9 @@
    "pages": [
     "services/ai-visibility",
     "the-machine-answers-first",
-    "guides/missing-from-ai-overviews"
+    "guides/missing-from-ai-overviews",
+    "guides/search-generative-ai-setting-check",
+    "guides/claim-and-correct-your-knowledge-panel"
    ],
    "subs": {
     "share of commercial searches": [
@@ -6675,6 +6712,7 @@
     "case-studies/shopify-cleanup",
     "the-machine-answers-first",
     "guides/ftc-review-rule",
+    "guides/review-management-without-gating",
     "guides/service-area-business"
    ],
    "subs": {
@@ -9197,6 +9235,9 @@
   }
  },
  "reviewed": [
+  "guides/claim-and-correct-your-knowledge-panel",
+  "guides/review-management-without-gating",
+  "guides/search-generative-ai-setting-check",
   "home",
   "products",
   "services",

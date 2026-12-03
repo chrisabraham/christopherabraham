@@ -8,6 +8,234 @@
   <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
   <atom:link href="https://christopherabraham.com/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>The Search Generative AI setting, checked property by property</title>
+    <link>https://christopherabraham.com/guides/search-generative-ai-setting-check/</link>
+    <guid isPermaLink="true">https://christopherabraham.com/guides/search-generative-ai-setting-check/</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <description>How I check the Search Console generative AI setting on every property a business owns, record each state, and report the result to the client.</description>
+    <content:encoded>&lt;h1&gt;The Search Generative AI setting, checked property by property&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-12-03"&gt;December 3, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;Google Search Console carries a setting that governs how a site's content may be used in generative AI features, and the setting is made property by property. I check it on every property a client owns, because a business rarely owns one property. It owns a main domain, an old domain kept for redirects, a subdomain or two, and sometimes a property verified years ago by someone who has left. Each of those properties carries its own state. A business that has never looked has a setting chosen by default or by accident, and my job is to replace accident with a deliberate, recorded decision.&lt;/p&gt;
+
+&lt;h2&gt;What the setting is, stated carefully&lt;/h2&gt;
+&lt;p&gt;Google's documentation describes controls that let site owners manage how their content appears in and is used by Google's generative AI features in Search. The Search Console setting presents the choice in plain terms: Include or Exclude. Include keeps the property's content eligible under Google's generative AI features. Exclude tells Google to keep the property's content out of those uses. I state the scope exactly that way to clients, in Google's terms, because the setting is narrower than the arguments around it.&lt;/p&gt;
+&lt;p&gt;Precision matters here because adjacent controls get confused with this one. The setting is not a ranking control, and Google does not present it as one. It is separate from robots.txt directives aimed at AI crawlers, separate from the controls that govern training uses outside Search, and separate from the ordinary indexing decisions a site makes every day. My &lt;a href="https://christopherabraham.com/guides/glossary/"&gt;glossary&lt;/a&gt; keeps those terms apart. I check each control in its own place and record each in its own line, so a client reading my report knows which lever was actually touched.&lt;/p&gt;
+&lt;p&gt;Google can change the name, placement, and scope of its controls as its AI features evolve. I therefore date every observation in my records. A state recorded in one quarter describes that quarter. The check is a recurring audit item, not a permanent certificate, and I write it into client work that way.&lt;/p&gt;
+
+&lt;h2&gt;Why I check every property&lt;/h2&gt;
+&lt;p&gt;Search Console organizes access by property, and properties multiply quietly over a business's life. A domain property covers the main site. Separate properties exist for subdomains, for an older domain retained after a rebrand, for a staging address that was verified once and forgotten, and for regional or campaign sites built by vendors. I inventory the properties first, from the client's own account, before I record a single setting. A check that covers the main domain and misses the store subdomain has not covered the business.&lt;/p&gt;
+&lt;p&gt;Ownership gaps surface during the same inventory. Properties verified under a former employee's account, or under an agency the business no longer uses, are properties the business cannot fully govern. I record those as access findings alongside the setting findings. A business should hold ownership of its own Search Console properties in an account it controls, for the same reason it holds its domain registration in its own name. The setting check is often the first audit that forces that conversation, and I regard that as part of its value.&lt;/p&gt;
+&lt;p&gt;Consistency across properties is the decision the check exists to support. A business may deliberately include its main marketing site and exclude a property carrying sensitive support documentation, and that split can be the right answer. A split that exists because nobody ever looked is not a decision. I present the full inventory with each state recorded, and the client makes one deliberate call across the whole estate.&lt;/p&gt;
+
+&lt;h2&gt;How I run the check&lt;/h2&gt;
+&lt;p&gt;I work from the client's Search Console account with access the client grants, and I open each property in turn. Inside each property I navigate to the generative AI setting and read the current state before touching anything. Reading before changing is the discipline of the whole exercise: the record of what I found is the evidence that the check happened, and it protects the client and me if a prior state is ever questioned.&lt;/p&gt;
+&lt;p&gt;Each property gets a line in a dated log. The line carries the property address exactly as Search Console names it, the state I found, the state I set where a change was directed, and the date. I keep the log with the client's other search records. A screenshot joins the log for the main property, because the main property is the one a client is most likely to ask about later.&lt;/p&gt;
+&lt;p&gt;Changes follow the client's instruction, recorded before I make them. Where a client has given me standing direction on AI inclusion as part of the engagement, I apply it and log the application. Where no direction exists, I report the found states and ask. The setting governs the client's content in Google's AI features; that is the client's call to make, with my recommendation stated plainly beside the facts.&lt;/p&gt;
+&lt;p&gt;My recommendation, stated as my own position, is inclusion for ordinary business sites. I advise clients whose livelihood is being found to let Google's generative features use their content, because exclusion removes the business from answers its buyers are reading while competitors remain present. A client with a specific reason to exclude a specific property gets that exclusion set precisely and recorded. The recommendation is mine; the decision is theirs; the log shows both.&lt;/p&gt;
+
+&lt;h2&gt;Telling the client&lt;/h2&gt;
+&lt;p&gt;The report to the client is short and it is the happy version: their properties were checked, and their properties are set right. I send that note after the check is complete, as a thing included in the engagement, with the property count and the date. The client learns that a control they likely never knew existed has been reviewed across everything they own and set deliberately. That is the whole message, and it is true in full.&lt;/p&gt;
+&lt;p&gt;The note does not rehearse alarm. If a property sat in a state the client would not have chosen, the correction is already made by the time the note arrives, under the direction recorded in the log. Reporting a fixed problem as a past danger adds worry without adding information the client can act on. The detailed log stays available to any client who wants it, and the standing offer applies: ask, and I walk through every line. The summary is the deliverable; the log is the evidence behind it.&lt;/p&gt;
+&lt;p&gt;Prospects sit outside this work entirely. I check properties only where a current engagement gives me granted access and a mandate to act. A business that has not hired me has not given me either, and no setting of theirs is mine to inspect or change. The line is bright and I keep it bright, because the trust that makes clients grant access rests on it.&lt;/p&gt;
+
+&lt;h2&gt;Where the setting fits in the wider work&lt;/h2&gt;
+&lt;p&gt;The setting check belongs to a family of deliberate defaults I audit for clients: indexing controls, snippet controls, structured data, and the other places where a platform offers a choice and a default quietly makes it. My posture across all of them is the same. A business should be findable everywhere its buyers look, with every control set on purpose rather than inherited by accident. That posture connects directly to my &lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility&lt;/a&gt; services and to the method in my guide on &lt;a href="https://christopherabraham.com/guides/correct-ai-answers/"&gt;correcting AI answers&lt;/a&gt;, where the same principle governs: know what the record says, decide what it should say, and close the gap with evidence.&lt;/p&gt;
+&lt;p&gt;I repeat the check when the estate changes. A new domain, a new subdomain, a migration, or a change of agency each creates properties or moves ownership, and each event puts the check back on my list. Settings drift because businesses change. The audit habit, kept on a schedule and after every change, is what keeps a deliberate decision deliberate.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Frequently asked questions&lt;/h2&gt;
+&lt;h3&gt;Where is the generative AI setting in Search Console?&lt;/h3&gt;
+&lt;p&gt;Google places the control inside Search Console at the property level, presented as an Include or Exclude choice for generative AI features. I open each property in the client's account and read the setting there. Google's own documentation describes the control and its scope, and I follow that documentation as it stands on the day of the check.&lt;/p&gt;
+&lt;h3&gt;Does excluding a property hurt regular search rankings?&lt;/h3&gt;
+&lt;p&gt;Google presents the setting as a control over generative AI uses of content, not as a ranking control. My concern runs the other way: exclusion removes a business from AI generated answers where buyers increasingly read first, while leaving ordinary listings as they were. I recommend inclusion for ordinary business sites for that reason.&lt;/p&gt;
+&lt;h3&gt;Why check old domains and subdomains?&lt;/h3&gt;
+&lt;p&gt;Each Search Console property carries its own state, and businesses accumulate properties across rebrands, campaigns, and vendors. A setting decided for the main domain says nothing about the rest of the estate. I inventory every property, record every state, and let the client decide across the whole estate at once.&lt;/p&gt;
+&lt;h3&gt;What do I receive after the check?&lt;/h3&gt;
+&lt;p&gt;A short note confirming the properties were checked and are set right, with the count and the date. Behind that note sits a dated log recording each property, the state found, and any change made under the client's direction. The log is available whenever a client wants to see the work line by line.&lt;/p&gt;
+&lt;/section&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/small-business-schema/"&gt;The schema markup a small business actually needs&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/schema/"&gt;Schema markup and entity SEO&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content:encoded>
+  </item>
+  <item>
+    <title>Review management without review gating</title>
+    <link>https://christopherabraham.com/guides/review-management-without-gating/</link>
+    <guid isPermaLink="true">https://christopherabraham.com/guides/review-management-without-gating/</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <description>How I manage reviews under the federal rule that bans gating, fake reviews, hidden incentives, and suppression, by asking everyone and answering all.</description>
+    <content:encoded>&lt;h1&gt;Review management without review gating&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-12-03"&gt;December 3, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;Review gating is the practice of asking for reviews only from customers a business expects to be happy, while steering unhappy customers away from public review sites. I do not run review programs that way, and since 2024 the practice sits inside a federal rule with penalties attached. The Federal Trade Commission's rule on consumer reviews and testimonials bans gating, fake reviews, undisclosed incentives, and the suppression of negative reviews. The compliant program is also the simpler one: ask everyone, answer everything, and keep records that prove both.&lt;/p&gt;
+
+&lt;h2&gt;The rule and what it covers&lt;/h2&gt;
+&lt;p&gt;The FTC finalized its Rule on the Use of Consumer Reviews and Testimonials in 2024, and the rule took effect that year. The FTC states that the rule addresses fake and false consumer reviews and testimonials, reviews bought with incentives that are kept hidden, and practices that suppress honest negative reviews. Violations expose a business to civil penalties, because the rule gives the FTC a direct enforcement tool it lacked when it relied on general deception authority alone.&lt;/p&gt;
+&lt;p&gt;I read the rule as an operating specification rather than a legal warning. Each banned practice maps to a habit I have seen in ordinary review programs: the satisfaction survey that routes happy customers to Google and unhappy customers to a private form, the discount offered for a five star review, the employee reviews praising the owner's own business, the contract clause that fines a customer for posting a negative review. The rule names those habits. A program audited against the rule either contains them or it does not, and the audit is quick.&lt;/p&gt;
+
+&lt;h2&gt;What the rule bans&lt;/h2&gt;
+&lt;p&gt;The FTC's rule states that a business must not write, buy, or sell fake or false consumer reviews, including reviews attributed to people who do not exist and reviews from people who never used the product or service. Reviews generated to misrepresent a customer's experience fall under the same ban. I treat any review the business itself authored as prohibited inventory, however harmless the intent behind it seemed.&lt;/p&gt;
+&lt;p&gt;Compensation changes a review's status under the rule. The FTC states that offering an incentive for a review is permitted only when the incentive is not conditioned on the review expressing a particular sentiment, and any resulting review must disclose the incentive clearly. A reward for a positive review is banned outright. I advise clients to keep incentives out of review requests entirely, because a clean ask needs no disclosure analysis and carries no appearance problem.&lt;/p&gt;
+&lt;p&gt;Insider reviews carry their own section. The FTC states that officers and managers must not write reviews of their own company's products, and a business must disclose when a review comes from an employee or a family relationship. I extend the practice one step: employees of my clients do not post reviews of the client's business at all, disclosed or otherwise, because the disclosure rarely survives the platforms' own filters and the practice reads badly when discovered.&lt;/p&gt;
+&lt;p&gt;Suppression is the fourth ban, and it covers more than deleting reviews. The FTC states that a business must not use unfounded legal threats, physical threats, or intimidation to prevent or remove a negative review, and must not misrepresent that the reviews displayed represent most or all reviews when negative reviews have been suppressed. Review gating falls under this logic. Selectively soliciting reviews only from customers expected to be positive misrepresents the body of reviews the public sees, and the FTC has treated gating as a deceptive practice in enforcement actions that preceded the rule.&lt;/p&gt;
+
+&lt;h2&gt;Asking everyone&lt;/h2&gt;
+&lt;p&gt;The compliant solicitation is a universal one. Every customer gets the same invitation, through the same channel, at the same point after service, with the same wording. I build the ask into the ordinary close of a transaction: the receipt message, the follow up email, the final invoice note. Universality is the whole defense. A program that asks everyone cannot be gating, and the records of the asks prove the universality if a platform or a regulator ever questions it.&lt;/p&gt;
+&lt;p&gt;Wording matters at the level of a single sentence. I write review requests that ask for an honest review and name the platform plainly. The request never mentions stars, never suggests the rating the business hopes for, and never offers anything in return. A customer who had a poor experience receives the identical invitation. Some of those invitations produce one star reviews, and I count that outcome as the system working: the public record reflects the customer base as it is, which is what the rule exists to protect.&lt;/p&gt;
+&lt;p&gt;Pre screening surveys are where gating hides in respectable clothing. A business that surveys satisfaction first and sends the review link only to high scorers has built a gate with a questionnaire in front of it. I replace that design with a direct ask. A business that wants private feedback can ask for it separately, after the review invitation, in a channel that does not filter who received the invitation. Sequence is the difference between listening and gating.&lt;/p&gt;
+
+&lt;h2&gt;Answering everything, including negatives&lt;/h2&gt;
+&lt;p&gt;Google and the other platforms give businesses a reply function on reviews, and I use it on every review a client receives. A reply thanks the reviewer, addresses the specific point raised, and states what the business did or will do about it. Replies are public writing. A prospective customer reading a review page judges the business by its replies as much as by its ratings, and a calm, specific reply to a harsh review is the strongest text on the page.&lt;/p&gt;
+&lt;p&gt;Negative reviews get answered first in my workflow, not last. The reply acknowledges the experience as the customer reported it, avoids arguing about facts in public, and moves the detailed conversation to a direct channel by naming a person and a way to reach them. I never write a reply that disputes a customer's honesty. A business that calls a reviewer a liar in public has lost the exchange regardless of the underlying facts, and under the rule, pressure aimed at getting a review removed can itself become a violation.&lt;/p&gt;
+&lt;p&gt;Some reviews do break platform rules: spam, hate speech, reviews of the wrong business, reviews from a competitor posing as a customer. Platforms provide flagging mechanisms for those cases, and I use them with evidence attached. Flagging a review that violates a platform policy is a legitimate process. Flagging a review merely because it is negative is suppression wearing a procedure, and platforms deny those flags routinely in any case.&lt;/p&gt;
+
+&lt;h2&gt;Records and routine&lt;/h2&gt;
+&lt;p&gt;I keep the review program's records the way I keep any compliance record. The invitation wording, the channel, the point in the transaction where it fires, and the full list of who received it are documented and dated. Changes to wording get a new dated version. If a question about gating ever arrives, the answer is a file, not a recollection.&lt;/p&gt;
+&lt;p&gt;The routine runs on a fixed cadence. New reviews are read daily for active clients, replies are drafted and posted promptly, and a monthly count compares reviews received against customers served. A wide gap between customers and reviewers is normal. A reviewer pool that skews far happier than the business's own complaint records is a signal worth investigating, because it can reveal a gate someone built informally—a front desk habit of handing the review card only to customers who smiled. Informal gates violate the rule as surely as designed ones, and finding them is part of the job.&lt;/p&gt;
+&lt;p&gt;My &lt;a href="https://christopherabraham.com/guides/glossary/"&gt;glossary&lt;/a&gt; covers the reputation terms used here, and clients who pair review work with &lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility&lt;/a&gt; work should understand the connection. AI assistants summarize review sentiment when buyers ask about a business. A review body built honestly, with negatives present and answered, gives those summaries a record the business can stand behind. A gated record gives them a rating the business cannot defend when the method behind it surfaces.&lt;/p&gt;
+
+&lt;h2&gt;My position on the work&lt;/h2&gt;
+&lt;p&gt;I sell review management as an operating procedure, not as a rating. A client who wants a higher average should hear the honest route from me: fix the service failures the negatives describe, ask every customer, answer every review, and let the average move at the speed the record earns. That route is slower than gating. It is also the only route that survives a regulator, a platform audit, and a competitor with a screenshot. Reputation built inside the rule does not need to be rebuilt when the rule is enforced.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Frequently asked questions&lt;/h2&gt;
+&lt;h3&gt;What exactly is review gating?&lt;/h3&gt;
+&lt;p&gt;Review gating is soliciting reviews selectively, typically by screening customers for satisfaction first and inviting only the satisfied ones to post publicly. The FTC treats selectively soliciting only positive reviews as deceptive, and its 2024 rule bans practices that suppress or misrepresent negative reviews. I run programs that invite every customer identically.&lt;/p&gt;
+&lt;h3&gt;Can I offer customers something in return for a review?&lt;/h3&gt;
+&lt;p&gt;The FTC's rule bans incentives conditioned on a positive review, and an incentivized review must clearly disclose the incentive. My practice is stricter and simpler: no incentives attached to review requests at all, so no disclosure question arises and the ask stays clean.&lt;/p&gt;
+&lt;h3&gt;A negative review is unfair. What can I do?&lt;/h3&gt;
+&lt;p&gt;Answer it in public with a calm, specific reply that addresses the point raised and names a direct way to continue the conversation. If the review violates the platform's own policies, flag it through the platform's process with evidence. Threats, pressure, and legal bluster aimed at removal are banned by the rule and backfire in public besides.&lt;/p&gt;
+&lt;h3&gt;Can my employees leave reviews of my business?&lt;/h3&gt;
+&lt;p&gt;The FTC's rule states that officers and managers must not review their own company's products, and employee reviews require clear disclosure of the relationship. My standing advice is that employees do not review the business at all. The rating is worth less than the credibility risk.&lt;/p&gt;
+&lt;/section&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on local listings and Business Profile:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Google Business Profile video verification: plan the take before you press record&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/business-name-change/"&gt;How to change a business name without losing your Google reviews&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/local-seo/"&gt;Local SEO and Google Business Profile&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/gbp-verification/"&gt;Google Business Profile verification help&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/gbp-reinstatement/"&gt;Google Business Profile reinstatement and repair&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content:encoded>
+  </item>
+  <item>
+    <title>Claim and correct your Google knowledge panel</title>
+    <link>https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/</link>
+    <guid isPermaLink="true">https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <description>How a person or company claims a Google knowledge panel, proves identity, suggests corrections, and builds the record that supports the facts.</description>
+    <content:encoded>&lt;h1&gt;Claim and correct your Google knowledge panel&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-12-03"&gt;December 3, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;A knowledge panel is the box Google shows beside the results when a search names a person, a company, or another entity Google believes it can identify. I treat that panel as part of the brand results page, because a buyer searching a name reads the panel before reading any result below it. The panel carries a short description, a founding date or a birth date, a headquarters or a place, social profiles, and related entities. Google assembles those facts from sources across the web. A wrong fact in the panel therefore has a source somewhere, and correction work starts with finding that source.&lt;/p&gt;
+
+&lt;h2&gt;What the panel is and where its facts come from&lt;/h2&gt;
+&lt;p&gt;Google says knowledge panels are generated automatically from information in its Knowledge Graph, a database of entities and the facts attached to them. The facts come from sources Google trusts at scale, and Wikipedia and Wikidata sit near the top of that list for people and organizations. A panel is a summary of the public record as Google has assembled it. It is a mirror held up to everything published about an entity, including the stale directory listing, the outdated profile, and the press release from a decade ago.&lt;/p&gt;
+&lt;p&gt;I start every panel engagement by reading the panel against the entity itself. The name spelling, the category Google assigns, the image, the description, and each listed fact gets checked against what the entity says about itself on its own site. Disagreement between the panel and the entity's own site is the working list. Agreement is also information, because it tells me which sources Google is already reading correctly.&lt;/p&gt;
+
+&lt;h2&gt;Claiming the panel&lt;/h2&gt;
+&lt;p&gt;Google provides a claiming process for people and organizations that have a panel. Google says a person who represents an entity can search for that entity, find the option to claim its knowledge panel, and begin verification from the panel itself. Claiming gives the verified representative a direct channel to suggest changes and to manage how the entity appears. I regard an unclaimed panel as unfinished business for any business that depends on its name in search.&lt;/p&gt;
+&lt;p&gt;Verification is the gate, and Google runs it on its own terms. Google says verification can require proof of identity and proof of a relationship to the entity, such as documentation for the person claiming, evidence of an official role at the organization, and control of official accounts or the official website. I prepare that evidence before starting the process. A claim filed with documents assembled in advance moves; a claim filed first and documented later stalls, and the stall sits in a queue I cannot see into.&lt;/p&gt;
+&lt;p&gt;Companies with several people who touch search should settle ownership before claiming. One accountable owner holds the verified claim, and that owner is recorded in the same place the business keeps its other account ownership. A panel claimed under a departing employee's personal account becomes an access problem at the worst moment, usually during a crisis when the panel matters most.&lt;/p&gt;
+
+&lt;h2&gt;Suggesting corrections&lt;/h2&gt;
+&lt;p&gt;Google allows anyone to suggest a change to a knowledge panel through the feedback link on the panel, and Google says suggested changes are reviewed against its sources. A verified claimant's suggestions carry the weight of the verified relationship. I file corrections one fact at a time, each with the correct value stated plainly. A suggestion that bundles five corrections into one note gives the reviewer five chances to reject the whole submission.&lt;/p&gt;
+&lt;p&gt;Evidence decides corrections. I attach or point to the source that proves the correct fact: the entity's own site, a government filing, a reputable publication, or the structured record described below. Google says it weighs information from authoritative sources when it updates the Knowledge Graph. A correction asserted without a source asks Google to take my word against its database, and its database wins that contest by default.&lt;/p&gt;
+&lt;p&gt;Timing belongs to Google. A submitted suggestion enters a review process with no published schedule, and I tell clients that plainly at the start. I log the date of each suggestion, the fact at issue, and the source supplied, then I check the panel on a regular cadence and record what changed. The log turns a waiting period into a managed process, and it prevents the same correction from being filed twice by two people on the same team.&lt;/p&gt;
+
+&lt;h2&gt;Why wrong facts sit longest in panels&lt;/h2&gt;
+&lt;p&gt;Wrong facts persist in panels because the Knowledge Graph refreshes from its sources, and a wrong source keeps feeding the wrong fact. A panel corrected at Google while the underlying directory listing still carries the old address will revert or stall. I have watched a founding date sit wrong for months because one widely copied profile carried the wrong year and every other profile had copied it from there. Correcting the panel without correcting the record underneath it is mopping with the tap running.&lt;/p&gt;
+&lt;p&gt;Thin records create the same problem from the other direction. An entity with a sparse public record gives Google few sources to triangulate, so a single wrong source faces no contradiction. Established entities get corrected faster because their record is dense: the right fact appears in enough trusted places that the wrong one reads as the outlier. Building that density is slow work, and it is the real substance behind panel correction.&lt;/p&gt;
+
+&lt;h2&gt;The supporting record on the entity's own site&lt;/h2&gt;
+&lt;p&gt;The entity's own website is the one source the entity fully controls, and I build it to state the facts the panel should carry. Structured data in the schema.org vocabulary lets a site declare itself as an Organization or a Person and state its name, its logo, its address, its founding date, and its official profiles in a form machines read directly. My &lt;a href="https://christopherabraham.com/guides/glossary/"&gt;glossary&lt;/a&gt; defines the entity and structured data terms used in this work. Schema on the home page and the about page gives Google a first party statement of identity to weigh against third party sources.&lt;/p&gt;
+&lt;p&gt;The sameAs property does specific work in that declaration. It lists the entity's official profiles elsewhere: the verified social accounts, the Wikidata item, the Wikipedia article where one exists, and other authoritative listings. I audit sameAs links with care, because a sameAs link pointing at an unofficial or fan account tells Google to trust the wrong profile. Every link in that list should be a property the entity controls or an entry that genuinely documents the entity.&lt;/p&gt;
+&lt;p&gt;Consistency across the site supports the declaration. The name appears in one form everywhere, the about page states the same founding date the schema states, and contact pages carry the same address. Contradictions inside a single site give Google a reason to prefer an outside source. I fix the site's own contradictions before filing any correction at Google, so the evidence I cite is clean when a reviewer opens it.&lt;/p&gt;
+
+&lt;h2&gt;Wikidata and Wikipedia&lt;/h2&gt;
+&lt;p&gt;Wikidata is the structured database behind much of the Knowledge Graph's factual spine, and it is editable by the public under its own rules. A Wikidata item for an entity states identifiers, dates, locations, and relationships in structured form, and Google draws on it. I check the Wikidata item for every client entity, correct errors there with sources attached, and create an item only when the entity meets Wikidata's notability requirements. An item created for an entity Wikidata considers non notable gets deleted, and the deletion helps nothing.&lt;/p&gt;
+&lt;p&gt;Wikipedia carries a stricter gate. Wikipedia's own policies require significant coverage in independent, reliable sources before a subject qualifies for an article, and editors delete articles that fail that test. I never promise a client a Wikipedia article. I assess the coverage honestly, and where coverage is thin, the work is earning coverage in real publications first. Where an article exists, factual errors in it matter because Google reads it closely; corrections there follow Wikipedia's conflict of interest rules, which direct involved parties to propose edits on the talk page rather than editing the article directly.&lt;/p&gt;
+&lt;p&gt;Third party profiles complete the record. Industry directories, professional associations, conference speaker pages, and publisher author pages all feed the graph. I inventory the profiles a business has accumulated, claim the unclaimed ones, and correct the stale facts. The inventory is unglamorous and it is where panel corrections are actually won, one consistent source at a time.&lt;/p&gt;
+
+&lt;h2&gt;How this connects to AI answers&lt;/h2&gt;
+&lt;p&gt;AI assistants answer questions about people and companies from the same public record that feeds the Knowledge Graph. A wrong founding date in the panel tends to travel with a wrong founding date in generated answers, because both draw on overlapping sources. My guide to &lt;a href="https://christopherabraham.com/guides/correct-ai-answers/"&gt;correcting AI answers&lt;/a&gt; covers the answer side of this work, and panel correction is its entity counterpart. I run both from the same evidence file: one inventory of the facts, the sources that state them, and the places that state them wrong.&lt;/p&gt;
+&lt;p&gt;My &lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility&lt;/a&gt; work starts from that shared record. An entity whose facts are consistent across its site, its Wikidata item, its profiles, and its coverage gives every system that reads the web the same story. Consistency is the deliverable. The panel is simply the most visible place where inconsistency shows.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Frequently asked questions&lt;/h2&gt;
+&lt;h3&gt;Who can claim a knowledge panel?&lt;/h3&gt;
+&lt;p&gt;Google says a person who represents the entity, such as the person themselves or an authorized representative of the organization, can start the claim from the panel and complete verification. I file claims under an account the business controls so the claim survives staff changes.&lt;/p&gt;
+&lt;h3&gt;How long does a correction take?&lt;/h3&gt;
+&lt;p&gt;Google publishes no schedule for reviewing suggested changes. I log each suggestion with its date and evidence, check the panel on a regular cadence, and correct the underlying sources in the meantime, because source corrections are the part of the timeline I control.&lt;/p&gt;
+&lt;h3&gt;Does claiming a panel let me control everything it shows?&lt;/h3&gt;
+&lt;p&gt;Claiming gives a verified representative a channel to suggest changes and manage aspects of the entity's presence. Google still generates the panel from its Knowledge Graph and decides which facts to show. I treat claiming as standing to be heard, backed by the supporting record that makes corrections stick.&lt;/p&gt;
+&lt;h3&gt;Should every business create a Wikipedia article?&lt;/h3&gt;
+&lt;p&gt;Wikipedia requires significant coverage in independent, reliable sources, and articles without that coverage get deleted. I assess a client's coverage first. Where the coverage exists, an accurate article and a correct Wikidata item support the panel. Where it does not, earning real coverage is the prior job.&lt;/p&gt;
+&lt;/section&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on your name, your entity, and AI answers:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;One person, two names: entity SEO for pen names and nicknames&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/third-party-proof/"&gt;Proving expertise with third-party sources&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;How to write an About page that search engines and AI trust&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/nobody-mentions-you/"&gt;Nobody Mentions You: The AI Search Problem Owners Miss&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content:encoded>
+  </item>
+  <item>
     <title>Glossary of SEO and AI search terms</title>
     <link>https://christopherabraham.com/guides/glossary/</link>
     <guid isPermaLink="true">https://christopherabraham.com/guides/glossary/</guid>
@@ -342,10 +570,10 @@
   &lt;h2&gt;Related reading&lt;/h2&gt;
   &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
   &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/search-generative-ai-setting-check/"&gt;The Search Generative AI setting, checked property by property&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/small-business-schema/"&gt;The schema markup a small business actually needs&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -624,7 +852,7 @@
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/reddit-ai-answers/"&gt;Reddit and AI answers: what a moderator wants brands to know&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-mode-bookings/"&gt;When Google&amp;#x27;s AI does the booking, be bookable&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;Why your website is missing from Google AI Overviews&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/search-generative-ai-setting-check/"&gt;The Search Generative AI setting, checked property by property&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1150,9 +1378,9 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;Why your website is missing from Google AI Overviews&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/search-generative-ai-setting-check/"&gt;The Search Generative AI setting, checked property by property&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1288,8 +1516,8 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-share-of-voice/"&gt;How to measure your share of voice in AI answers&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/correct-ai-answers/"&gt;How to correct what AI search says about you&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/"&gt;Claim and correct your Google knowledge panel&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;One person, two names: entity SEO for pen names and nicknames&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/third-party-proof/"&gt;Proving expertise with third-party sources&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1389,7 +1617,7 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/who-wrote-your-reputation/"&gt;Who Wrote Your Reputation and What AI Search Believes&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-share-of-voice/"&gt;How to measure your share of voice in AI answers&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/correct-ai-answers/"&gt;How to correct what AI search says about you&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;One person, two names: entity SEO for pen names and nicknames&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/"&gt;Claim and correct your Google knowledge panel&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1470,8 +1698,8 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/apple-and-bing-listings/"&gt;Apple Maps and Bing Places: local listings past Google&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ftc-review-rule/"&gt;The FTC fake review rule for small businesses&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/review-management-without-gating/"&gt;Review management without review gating&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1646,10 +1874,10 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;h2&gt;Related reading&lt;/h2&gt;
   &lt;p&gt;More guides on local listings and Business Profile:&lt;/p&gt;
   &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/review-management-without-gating/"&gt;Review management without review gating&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Google Business Profile video verification: plan the take before you press record&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/business-name-change/"&gt;How to change a business name without losing your Google reviews&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1811,9 +2039,9 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;p&gt;More guides on local listings and Business Profile:&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ftc-review-rule/"&gt;The FTC fake review rule for small businesses&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/review-management-without-gating/"&gt;Review management without review gating&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Google Business Profile video verification: plan the take before you press record&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -3073,9 +3301,9 @@ https://news.example/sponsored/old-placement.html&lt;/code&gt;&lt;/pre&gt;
   &lt;p&gt;More guides on your name, your entity, and AI answers:&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/correct-ai-answers/"&gt;How to correct what AI search says about you&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/"&gt;Claim and correct your Google knowledge panel&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;One person, two names: entity SEO for pen names and nicknames&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/third-party-proof/"&gt;Proving expertise with third-party sources&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;How to write an About page that search engines and AI trust&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -3152,8 +3380,8 @@ https://news.example/sponsored/old-placement.html&lt;/code&gt;&lt;/pre&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-mode-bookings/"&gt;When Google&amp;#x27;s AI does the booking, be bookable&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;Why your website is missing from Google AI Overviews&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/search-generative-ai-setting-check/"&gt;The Search Generative AI setting, checked property by property&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -4573,7 +4801,7 @@ https://news.example/sponsored/old-placement.html&lt;/code&gt;&lt;/pre&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/service-area-business/"&gt;Service-area businesses on Google Business Profile&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/apple-and-bing-listings/"&gt;Apple Maps and Bing Places: local listings past Google&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ftc-review-rule/"&gt;The FTC fake review rule for small businesses&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/review-management-without-gating/"&gt;Review management without review gating&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -5862,10 +6090,10 @@ Phone: +1-703-555-0100. Email: office@example.com.
   &lt;h2&gt;Related reading&lt;/h2&gt;
   &lt;p&gt;More guides on your name, your entity, and AI answers:&lt;/p&gt;
   &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/"&gt;Claim and correct your Google knowledge panel&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;One person, two names: entity SEO for pen names and nicknames&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/third-party-proof/"&gt;Proving expertise with third-party sources&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;How to write an About page that search engines and AI trust&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/nobody-mentions-you/"&gt;Nobody Mentions You: The AI Search Problem Owners Miss&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;

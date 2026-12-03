@@ -55,10 +55,10 @@ No. Google has stated in writing that Google Search does not use llms.txt. The f
 ## Related reading
 
 More guides on aI search and structured data:
+- [The Search Generative AI setting, checked property by property](https://christopherabraham.com/guides/search-generative-ai-setting-check/)
 - [The AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - [AI catnip for fall 2026: become the source worth citing](https://christopherabraham.com/guides/ai-catnip/)
 - [How to write an llms.txt file](https://christopherabraham.com/guides/llms-txt/)
-- [The schema markup a small business actually needs](https://christopherabraham.com/guides/small-business-schema/)
 
 When you want it done for you:
 - [AEO and GEO consulting for companies and agencies](https://christopherabraham.com/services/ai-search/)

@@ -1,0 +1,1096 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review management without gating: staying inside the rule</title>
+<meta name="description" content="How I manage reviews under the federal rule that bans gating, fake reviews, hidden incentives, and suppression, by asking everyone and answering all.">
+<meta name="keywords" content="review management, review gating, FTC consumer review rule, online reviews, reputation management">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://christopherabraham.com/guides/review-management-without-gating/">
+<meta name="author" content="Christopher Abraham">
+<link rel="icon" href="../../logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../logo.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="alternate" type="text/markdown" title="This page as Markdown" href="index.md">
+<link rel="alternate" type="application/rss+xml" title="SEO guides (RSS)" href="../../rss.xml">
+<link rel="alternate" type="application/atom+xml" title="SEO guides by Christopher Abraham" href="../../feed.xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="../../llms.txt">
+<link rel="sitemap" type="application/xml" href="../../sitemap.xml">
+<meta name="theme-color" content="#ffffff">
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'});
+  gtag('consent', 'default', {analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"]});
+  // Global Privacy Control or Do Not Track turns analytics cookies off anywhere.
+  if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') gtag('consent', 'default', {analytics_storage: 'denied'});
+  gtag('js', new Date());
+  gtag('config', 'G-F0GTJ4N9X6', {allow_google_signals: false, allow_ad_personalization_signals: false});
+  (function () {
+    // gtag.js loads on the first scroll, tap, or key, or 4 seconds after the page loads,
+    // so it never competes with the page itself. The commands above wait in dataLayer.
+    var done = false;
+    function load() {
+      if (done) return;
+      done = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-F0GTJ4N9X6';
+      document.head.appendChild(s);
+    }
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { addEventListener(e, load, {once: true, passive: true}); });
+    addEventListener('load', function () { setTimeout(load, 4000); });
+  })();
+</script>
+<script type="speculationrules">{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": ["/*.md", "/*.txt", "/*.xml"]}}]}, "eagerness": "moderate"}]}</script>
+<link rel="me" href="https://mastodon.social/@chrisa">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:site_name" content="Christopher Abraham">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Review management without gating: staying inside the rule">
+<meta property="og:description" content="How I manage reviews under the federal rule that bans gating, fake reviews, hidden incentives, and suppression, by asking everyone and answering all.">
+<meta property="og:url" content="https://christopherabraham.com/guides/review-management-without-gating/">
+<meta property="og:image" content="https://christopherabraham.com/cards/guides-review-management-without-gating.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Review management without review gating">
+<meta property="article:published_time" content="2026-12-03">
+<meta property="article:modified_time" content="2026-12-03">
+<meta property="article:author" content="https://christopherabraham.com/about/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Review management without gating: staying inside the rule">
+<meta name="twitter:description" content="How I manage reviews under the federal rule that bans gating, fake reviews, hidden incentives, and suppression, by asking everyone and answering all.">
+<meta name="twitter:image" content="https://christopherabraham.com/cards/guides-review-management-without-gating.png">
+<meta name="twitter:image:alt" content="Review management without review gating">
+<style>
+:root { --orange: #c75000; --blue: #16729e; --teal: #237482; --text: #000; --muted: #333; --link: #284a57; --tab: #8cacbb; --bar: #dee7ec; --rule: #c8d3d8; --bg: #fff; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; color: var(--text); background: var(--bg); font: 18px/1.65 Verdana, "Lucida Grande", Lucida, "DejaVu Sans", Helvetica, Arial, sans-serif; }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+img { max-width: 100%; height: auto; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: .5rem; background: #fff; padding: .5rem; z-index: 1; }
+.top { display: flex; align-items: center; gap: .9rem; padding: 1.25rem 0 .9rem; }
+.top > a { flex: none; line-height: 0; }
+.top img { width: 64px; height: 64px; max-width: none; }
+.brand { font-size: 1.6rem; font-weight: bold; color: var(--orange); text-decoration: none; }
+.brand:hover { text-decoration: underline; }
+.tag { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.4; }
+nav.tabs { border-bottom: 4px solid var(--bar); }
+nav.tabs ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+nav.tabs li { margin: 0; }
+nav.tabs a { display: block; padding: .4rem .7rem; border: 1px solid var(--tab); border-bottom: none; text-decoration: none; font-size: .9rem; white-space: nowrap; }
+nav.tabs a:hover { background: var(--bar); text-decoration: underline; }
+nav.tabs a[aria-current] { background: var(--bar); color: #000; font-weight: bold; }
+.crumbs { font-size: .9rem; margin: 1rem 0 0; color: var(--muted); }
+.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+.crumbs li { margin: 0; }
+.crumbs li + li::before { content: "›"; padding: 0 .4em; }
+blockquote { margin: 0 0 1rem; padding: .25rem 0 .25rem 1rem; border-left: 4px solid var(--tab); }
+blockquote p:last-child { color: var(--muted); font-size: .9rem; }
+main { padding: 1.25rem 0 2rem; }
+h1 { color: var(--blue); font-size: 1.4rem; line-height: 1.25; margin: .25rem 0 1rem; }
+h2 { color: var(--teal); font-size: 1.3rem; line-height: 1.3; margin: 2rem 0 .5rem; }
+h3 { font-size: 1.08rem; line-height: 1.35; margin: 1.5rem 0 .4rem; }
+p, ul, ol, dl, table { margin: 0 0 1rem; }
+li { margin-bottom: .4rem; }
+.lead { font-size: 1.1rem; }
+.byline { color: var(--muted); font-size: .9rem; margin-top: -.5rem; }
+.updated { color: var(--muted); font-size: .9rem; margin-top: 2rem; }
+code { font-family: Consolas, Menlo, monospace; font-size: .92em; background: #f2f5f7; padding: 0 .2em; }
+pre { background: #f2f5f7; padding: .75rem; overflow-x: auto; font-size: .9rem; line-height: 1.45; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { border: 1px solid var(--rule); padding: .4rem .55rem; text-align: left; vertical-align: top; }
+th { background: var(--bar); }
+dt { font-weight: bold; margin-top: 1rem; }
+dd { margin: .2rem 0 0 0; }
+.portrait { float: right; width: 160px; height: 160px; margin: .25rem 0 1rem 1.25rem; border: 1px solid var(--rule); }
+.button { display: inline-block; margin: 0 .5rem .6rem 0; padding: .6rem 1.1rem; border: 2px solid var(--link); background: var(--bar); color: #000; font-weight: bold; text-decoration: none; }
+.button:hover { text-decoration: underline; }
+.author-box { display: flex; gap: 1rem; align-items: flex-start; border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1rem; font-size: .95rem; }
+.author-box img { width: 72px; height: 72px; flex: none; border: 1px solid var(--rule); }
+.author-box p { margin: 0; }
+.help-box { border: 2px solid var(--rule); margin-top: 2rem; padding: .25rem 1rem 1rem; }
+.help-box h2 { margin-top: .75rem; }
+.related { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: .5rem; }
+.guide-contents { border: 1px solid var(--rule); margin: 1.5rem 0; padding: .65rem .85rem; font-size: .95rem; }
+.guide-contents summary { color: var(--link); cursor: pointer; font-weight: bold; }
+.guide-contents ol { margin: .75rem 0 .25rem; padding-left: 1.5rem; }
+.guide-contents li { margin-bottom: .35rem; }
+h2[id] { scroll-margin-top: 1rem; }
+.contact li { margin-bottom: .6rem; }
+.index-letters { position: sticky; top: 0; z-index: 1; background: var(--bg); border-bottom: 1px solid var(--rule); margin: 0 0 1rem; }
+.index-letters p { margin: 0; padding: .35rem 0; font-size: 1.05rem; display: flex; flex-wrap: wrap; gap: .1rem .2rem; }
+.index-letters a, .index-letters span { display: inline-block; min-width: 1.9rem; min-height: 1.9rem; line-height: 1.9rem; text-align: center; }
+.index-letters .index-empty { color: #767676; }
+.index-top { font-size: .9rem; margin: -.4rem 0 1.25rem; }
+[id^="ix-"] { scroll-margin-top: 4.5rem; }
+ul.site-index { list-style: none; padding: 0; }
+ul.site-index > li { margin-bottom: .35rem; padding-left: 1.5rem; text-indent: -1.5rem; }
+ul.site-index ul { list-style: none; padding-left: 1.5rem; margin: .15rem 0 .3rem; }
+ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1rem; }
+.site-footer { border-top: 1px solid var(--rule); padding: 1rem 0 2.5rem; color: var(--muted); font-size: .9rem; }
+.site-footer p { margin: 0 0 .4rem; text-wrap: balance; }
+.site-footer a { white-space: nowrap; }
+@media (max-width: 34rem) {
+  body { font-size: 17px; }
+  .top img { width: 52px; height: 52px; }
+  nav.tabs a { padding: .45rem .55rem; }
+  h1 { font-size: 1.25rem; }
+  .portrait { width: 112px; height: 112px; margin-left: 1rem; }
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://christopherabraham.com/#website",
+   "url": "https://christopherabraham.com/",
+   "name": "Christopher Abraham",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://christopherabraham.com/#person"
+   },
+   "publishingPrinciples": "https://christopherabraham.com/about/editorial-policy/"
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://christopherabraham.com/#service-business",
+   "name": "Christopher Abraham, SEO consultant",
+   "url": "https://christopherabraham.com/",
+   "logo": "https://christopherabraham.com/logo.png",
+   "image": "https://christopherabraham.com/social-card.png",
+   "description": "Independent SEO consulting by Christopher Abraham: technical SEO audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search visibility, and local SEO.",
+   "founder": {
+    "@id": "https://christopherabraham.com/#person"
+   },
+   "employee": {
+    "@id": "https://christopherabraham.com/#person"
+   },
+   "slogan": "Senior SEO help, from the person who does the work",
+   "email": "cja@well.com",
+   "telephone": "+1-202-352-5051",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Arlington",
+    "addressRegion": "VA",
+    "postalCode": "22204",
+    "addressCountry": "US"
+   },
+   "location": {
+    "@id": "https://christopherabraham.com/#place"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 38.86,
+    "longitude": -77.1
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Arlington, Virginia"
+    },
+    {
+     "@type": "City",
+     "name": "Alexandria, Virginia"
+    },
+    {
+     "@type": "City",
+     "name": "Washington, District of Columbia"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Washington, DC metropolitan area"
+    },
+    {
+     "@type": "State",
+     "name": "Virginia",
+     "containedInPlace": {
+      "@type": "Country",
+      "name": "United States"
+     }
+    },
+    {
+     "@type": "Country",
+     "name": "United States",
+     "identifier": "US"
+    },
+    {
+     "@type": "Country",
+     "name": "Canada",
+     "identifier": "CA"
+    },
+    {
+     "@type": "Country",
+     "name": "United Kingdom",
+     "identifier": "GB"
+    },
+    {
+     "@type": "Country",
+     "name": "Ireland",
+     "identifier": "IE"
+    },
+    {
+     "@type": "Country",
+     "name": "Australia",
+     "identifier": "AU"
+    },
+    {
+     "@type": "Country",
+     "name": "New Zealand",
+     "identifier": "NZ"
+    },
+    "Worldwide"
+   ],
+   "knowsLanguage": "en",
+   "knowsAbout": [
+    "Search engine optimization",
+    "Technical SEO",
+    "SEO audits",
+    "Indexing",
+    "Google Search Console",
+    "Bing Webmaster Tools",
+    "JavaScript SEO",
+    "Core Web Vitals",
+    "Cloudflare",
+    "Schema markup",
+    "Structured data",
+    "Answer engine optimization",
+    "Generative engine optimization",
+    "AI search",
+    "llms.txt",
+    "OpenAI Codex",
+    "Claude Code",
+    "GitHub Copilot",
+    "Gemini",
+    "Grok",
+    "Perplexity",
+    "301 redirects",
+    "Website migrations",
+    "WordPress",
+    "Yoast SEO",
+    "Rank Math",
+    "Shopify",
+    "WooCommerce",
+    "Magento",
+    "Local SEO",
+    "Google Business Profile",
+    "Internal linking",
+    "Metadata"
+   ],
+   "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "value": 1
+   },
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "email": "cja@well.com",
+     "telephone": "+1-202-352-5051",
+     "areaServed": [
+      "US",
+      "CA",
+      "GB",
+      "IE",
+      "AU",
+      "NZ"
+     ],
+     "availableLanguage": "English"
+    }
+   ],
+   "sameAs": [
+    "https://www.upwork.com/freelancers/chrisjabraham",
+    "https://www.linkedin.com/in/chrisabraham",
+    "https://share.google/xZ98ksFq3nhO2OvuF"
+   ],
+   "publishingPrinciples": "https://christopherabraham.com/about/editorial-policy/",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "SEO services by Christopher Abraham",
+    "itemListElement": [
+     {
+      "@type": "OfferCatalog",
+      "name": "Technical SEO",
+      "itemListElement": [
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/sitewide-technical-seo/#service",
+         "name": "Sitewide technical SEO: crawl, trace, fix, recrawl",
+         "url": "https://christopherabraham.com/services/sitewide-technical-seo/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/seo-audit/#service",
+         "name": "Technical SEO audit",
+         "url": "https://christopherabraham.com/services/seo-audit/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/indexing/#service",
+         "name": "Indexing repair",
+         "url": "https://christopherabraham.com/services/indexing/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/javascript-seo/#service",
+         "name": "JavaScript and headless SEO",
+         "url": "https://christopherabraham.com/services/javascript-seo/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/site-speed/#service",
+         "name": "Core Web Vitals and Cloudflare",
+         "url": "https://christopherabraham.com/services/site-speed/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/search-console/#service",
+         "name": "Search Console, Bing Webmaster Tools, and GA4",
+         "url": "https://christopherabraham.com/services/search-console/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/migrations/#service",
+         "name": "Site migrations and 301 redirects",
+         "url": "https://christopherabraham.com/services/migrations/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/website-archive-recovery/#service",
+         "name": "Website archive recovery",
+         "url": "https://christopherabraham.com/services/website-archive-recovery/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/internal-linking/#service",
+         "name": "Internal linking strategy: stitch your website together",
+         "url": "https://christopherabraham.com/services/internal-linking/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/seo-release-qa/#service",
+         "name": "SEO release QA: check the change before it reaches every page",
+         "url": "https://christopherabraham.com/services/seo-release-qa/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/inquiry-path-audit/#service",
+         "name": "Website inquiry audits: find where contacts go missing",
+         "url": "https://christopherabraham.com/services/inquiry-path-audit/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/seo-report-review/#service",
+         "name": "SEO report review",
+         "url": "https://christopherabraham.com/services/seo-report-review/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/indexing-audit/#service",
+         "name": "Indexing audit",
+         "url": "https://christopherabraham.com/services/indexing-audit/"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "OfferCatalog",
+      "name": "AI search, schema, and content",
+      "itemListElement": [
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/ai-search/#service",
+         "name": "AEO and GEO consulting for companies and agencies",
+         "url": "https://christopherabraham.com/services/ai-search/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/schema/#service",
+         "name": "Schema markup and entity SEO",
+         "url": "https://christopherabraham.com/services/schema/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/on-page-seo/#service",
+         "name": "On-page SEO",
+         "url": "https://christopherabraham.com/services/on-page-seo/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/fact-checked-articles/#service",
+         "name": "Fact-checked articles written with AI",
+         "url": "https://christopherabraham.com/services/fact-checked-articles/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/ai-visibility/#service",
+         "name": "AI visibility: what the answer engines say about your business, and how to change it",
+         "url": "https://christopherabraham.com/services/ai-visibility/"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "OfferCatalog",
+      "name": "Platforms, local, and ongoing work",
+      "itemListElement": [
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/wordpress-seo/#service",
+         "name": "WordPress SEO",
+         "url": "https://christopherabraham.com/services/wordpress-seo/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/website-builder-seo/#service",
+         "name": "SEO for sites on Squarespace, Wix, Webflow, and HubSpot",
+         "url": "https://christopherabraham.com/services/website-builder-seo/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/static-sites/#service",
+         "name": "Static websites built for search",
+         "url": "https://christopherabraham.com/services/static-sites/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/github-pages-website/#service",
+         "name": "A website on GitHub Pages, built with the SEO already done",
+         "url": "https://christopherabraham.com/services/github-pages-website/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/podcast-website/#service",
+         "name": "Podcast website SEO",
+         "url": "https://christopherabraham.com/services/podcast-website/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/launch-site/#service",
+         "name": "Launch websites for a book, an album, or a new service",
+         "url": "https://christopherabraham.com/services/launch-site/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/ecommerce-seo/#service",
+         "name": "Ecommerce SEO",
+         "url": "https://christopherabraham.com/services/ecommerce-seo/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/ai-shopping-readiness/#service",
+         "name": "AI shopping readiness for small online shops",
+         "url": "https://christopherabraham.com/services/ai-shopping-readiness/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/local-seo/#service",
+         "name": "Local SEO and Google Business Profile",
+         "url": "https://christopherabraham.com/services/local-seo/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/gbp-verification/#service",
+         "name": "Google Business Profile verification help",
+         "url": "https://christopherabraham.com/services/gbp-verification/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/gbp-reinstatement/#service",
+         "name": "Google Business Profile reinstatement and repair",
+         "url": "https://christopherabraham.com/services/gbp-reinstatement/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/local-competitor-recon/#service",
+         "name": "Local competitor recon",
+         "url": "https://christopherabraham.com/services/local-competitor-recon/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/peak-season-readiness/#service",
+         "name": "Peak season readiness",
+         "url": "https://christopherabraham.com/services/peak-season-readiness/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/seo-coaching/#service",
+         "name": "SEO coaching and consultations",
+         "url": "https://christopherabraham.com/services/seo-coaching/"
+        }
+       },
+       {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "@id": "https://christopherabraham.com/services/seo-retainer/#service",
+         "name": "Monthly SEO retainer",
+         "url": "https://christopherabraham.com/services/seo-retainer/"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://christopherabraham.com/#person",
+   "name": "Christopher Abraham",
+   "givenName": "Christopher",
+   "additionalName": "James",
+   "familyName": "Abraham",
+   "alternateName": [
+    "Christopher James Abraham",
+    "Chris Abraham"
+   ],
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://christopherabraham.com/christopher-abraham.jpg",
+    "width": 225,
+    "height": 225,
+    "caption": "Christopher Abraham, SEO consultant"
+   },
+   "url": "https://christopherabraham.com/",
+   "jobTitle": "SEO consultant",
+   "worksFor": {
+    "@id": "https://christopherabraham.com/#service-business"
+   },
+   "description": "Christopher Abraham is an independent SEO consultant in Arlington, Virginia, building websites since 1994 and doing SEO since 1998.",
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "The George Washington University",
+     "sameAs": "https://en.wikipedia.org/wiki/George_Washington_University"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "University of East Anglia",
+     "sameAs": "https://en.wikipedia.org/wiki/University_of_East_Anglia"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "University of Hawaiʻi at Mānoa"
+    },
+    {
+     "@type": "EducationalOrganization",
+     "name": "Goethe-Institut"
+    },
+    {
+     "@type": "HighSchool",
+     "name": "Saint Louis School, Honolulu"
+    },
+    {
+     "@type": "ElementarySchool",
+     "name": "Aliamanu Elementary School, Honolulu"
+    }
+   ],
+   "affiliation": [
+    {
+     "@type": "Organization",
+     "@id": "https://gerriscorp.com/#org",
+     "name": "Gerris Corp",
+     "url": "https://gerriscorp.com/",
+     "description": "Chris Abraham's consultancy for online reputation management, influencer marketing, and SEO, Arlington, Virginia, founded 2012"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://gerris.ai/#organization",
+     "name": "Gerris AI",
+     "url": "https://gerris.ai/",
+     "description": "The AI search visibility practice of Gerris Corp"
+    },
+    {
+     "@type": "Organization",
+     "name": "Meritus Media",
+     "url": "https://meritusmedia.com/",
+     "description": "Digital PR and marketing agency"
+    },
+    {
+     "@type": "Organization",
+     "name": "Stainless Communications",
+     "url": "https://stainlesscommunications.com/",
+     "description": "Senior-led brand, PR, web, and growth firm"
+    }
+   ],
+   "memberOf": [
+    {
+     "@type": "Organization",
+     "name": "Naval Lodge No. 4, F.A.A.M.",
+     "description": "Masonic lodge on Capitol Hill, Washington, DC, chartered 1805"
+    },
+    {
+     "@type": "Organization",
+     "name": "Scottish Rite of Freemasonry, Southern Jurisdiction",
+     "description": "32nd degree"
+    },
+    {
+     "@type": "Organization",
+     "name": "Phi Kappa Psi, DC Alpha chapter",
+     "description": "Founding father"
+    },
+    {
+     "@type": "Organization",
+     "name": "The WELL",
+     "url": "https://www.well.com/"
+    }
+   ],
+   "award": [
+    "Top Rated on Upwork"
+   ],
+   "homeLocation": {
+    "@id": "https://christopherabraham.com/#place"
+   },
+   "workLocation": {
+    "@id": "https://christopherabraham.com/#place"
+   },
+   "nationality": {
+    "@type": "Country",
+    "name": "United States"
+   },
+   "knowsLanguage": "en",
+   "hasOccupation": {
+    "@type": "Occupation",
+    "name": "SEO consultant",
+    "occupationLocation": {
+     "@type": "Country",
+     "name": "United States"
+    },
+    "skills": "Technical SEO, indexing, Google Search Console, schema, Core Web Vitals, migrations, AI search, OpenAI Codex, Claude Code, GitHub Copilot"
+   },
+   "knowsAbout": [
+    "Search engine optimization",
+    "Technical SEO",
+    "SEO audits",
+    "Indexing",
+    "Google Search Console",
+    "Bing Webmaster Tools",
+    "JavaScript SEO",
+    "Core Web Vitals",
+    "Cloudflare",
+    "Schema markup",
+    "Structured data",
+    "Answer engine optimization",
+    "Generative engine optimization",
+    "AI search",
+    "llms.txt",
+    "OpenAI Codex",
+    "Claude Code",
+    "GitHub Copilot",
+    "Gemini",
+    "Grok",
+    "Perplexity",
+    "301 redirects",
+    "Website migrations",
+    "WordPress",
+    "Yoast SEO",
+    "Rank Math",
+    "Shopify",
+    "WooCommerce",
+    "Magento",
+    "Local SEO",
+    "Google Business Profile",
+    "Internal linking",
+    "Metadata"
+   ],
+   "email": "cja@well.com",
+   "telephone": "+1-202-352-5051",
+   "sameAs": [
+    "https://www.upwork.com/freelancers/chrisjabraham",
+    "https://www.linkedin.com/in/chrisabraham",
+    "https://www.youtube.com/@ChrisAbrahamShow",
+    "https://chrisabraham.com/",
+    "https://biznology.com/author/chrisabraham/",
+    "https://www.huffpost.com/author/chris-abraham",
+    "https://muckrack.com/chrisabraham",
+    "https://rheingold.com/Associates/team_abraham.html",
+    "https://www.reddit.com/user/chrisabraham/",
+    "https://mastodon.social/@chrisa",
+    "https://adage.com/author/chris-abraham/1797",
+    "https://chrisabraham.net/"
+   ]
+  },
+  {
+   "@type": "Place",
+   "@id": "https://christopherabraham.com/#place",
+   "name": "Arlington, Virginia",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Arlington",
+    "addressRegion": "VA",
+    "postalCode": "22204",
+    "addressCountry": "US"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 38.86,
+    "longitude": -77.1
+   },
+   "containedInPlace": {
+    "@type": "AdministrativeArea",
+    "name": "Arlington County, Virginia",
+    "containedInPlace": {
+     "@type": "State",
+     "name": "Virginia"
+    }
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://christopherabraham.com/guides/review-management-without-gating/#webpage",
+   "url": "https://christopherabraham.com/guides/review-management-without-gating/",
+   "name": "Review management without gating: staying inside the rule",
+   "description": "How I manage reviews under the federal rule that bans gating, fake reviews, hidden incentives, and suppression, by asking everyone and answering all.",
+   "isPartOf": {
+    "@id": "https://christopherabraham.com/#website"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "review management"
+    },
+    {
+     "@type": "Thing",
+     "name": "review gating"
+    },
+    {
+     "@type": "Thing",
+     "name": "FTC consumer review rule"
+    },
+    {
+     "@type": "Thing",
+     "name": "online reviews"
+    },
+    {
+     "@type": "Thing",
+     "name": "reputation management"
+    }
+   ],
+   "primaryImageOfPage": "https://christopherabraham.com/cards/guides-review-management-without-gating.png",
+   "inLanguage": "en-US",
+   "dateModified": "2026-12-03",
+   "author": {
+    "@id": "https://christopherabraham.com/#person"
+   },
+   "keywords": "review management, review gating, FTC consumer review rule, online reviews, reputation management",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".lead"
+    ]
+   },
+   "potentialAction": {
+    "@type": "ReadAction",
+    "target": "https://christopherabraham.com/guides/review-management-without-gating/"
+   },
+   "breadcrumb": {
+    "@id": "https://christopherabraham.com/guides/review-management-without-gating/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://christopherabraham.com/guides/review-management-without-gating/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://christopherabraham.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://christopherabraham.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Review Management Without Gating",
+     "item": "https://christopherabraham.com/guides/review-management-without-gating/"
+    }
+   ]
+  },
+  {
+   "@type": "TechArticle",
+   "@id": "https://christopherabraham.com/guides/review-management-without-gating/#article",
+   "headline": "Review management without review gating",
+   "description": "How I manage reviews under the federal rule that bans gating, fake reviews, hidden incentives, and suppression, by asking everyone and answering all.",
+   "url": "https://christopherabraham.com/guides/review-management-without-gating/",
+   "mainEntityOfPage": {
+    "@id": "https://christopherabraham.com/guides/review-management-without-gating/#webpage"
+   },
+   "author": {
+    "@id": "https://christopherabraham.com/#person"
+   },
+   "publisher": {
+    "@id": "https://christopherabraham.com/#service-business"
+   },
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-03",
+   "image": "https://christopherabraham.com/cards/guides-review-management-without-gating.png",
+   "inLanguage": "en-US",
+   "wordCount": 1647,
+   "citation": [],
+   "keywords": "review management, review gating, FTC consumer review rule, online reviews, reputation management"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://christopherabraham.com/guides/review-management-without-gating/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What exactly is review gating?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Review gating is soliciting reviews selectively, typically by screening customers for satisfaction first and inviting only the satisfied ones to post publicly. The FTC treats selectively soliciting only positive reviews as deceptive, and its 2024 rule bans practices that suppress or misrepresent negative reviews. I run programs that invite every customer identically."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I offer customers something in return for a review?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The FTC's rule bans incentives conditioned on a positive review, and an incentivized review must clearly disclose the incentive. My practice is stricter and simpler: no incentives attached to review requests at all, so no disclosure question arises and the ask stays clean."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A negative review is unfair. What can I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Answer it in public with a calm, specific reply that addresses the point raised and names a direct way to continue the conversation. If the review violates the platform's own policies, flag it through the platform's process with evidence. Threats, pressure, and legal bluster aimed at removal are banned by the rule and backfire in public besides."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can my employees leave reviews of my business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The FTC's rule states that officers and managers must not review their own company's products, and employee reviews require clear disclosure of the relationship. My standing advice is that employees do not review the business at all. The rating is worth less than the credibility risk."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a href="../../"><img src="../../logo-128.png" width="64" height="64" alt="Christopher Abraham home" fetchpriority="high"></a>
+  <div>
+    <a class="brand" href="../../">Christopher Abraham</a>
+    <p class="tag">SEO consultant: technical SEO, indexing, schema, and AI search</p>
+  </div>
+</header>
+<nav class="tabs" aria-label="Main">
+  <ul>
+    <li><a href="../../">Home</a></li>
+    <li><a href="../../services/">Services</a></li>
+    <li><a href="../../guides/" aria-current="true">Guides</a></li>
+    <li><a href="../../case-studies/">Case Studies</a></li>
+    <li><a href="../../about/">About</a></li>
+    <li><a href="../../hire-me/">Hire Me</a></li>
+    <li><a href="../../contact/">Contact</a></li>
+  </ul>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">Review Management Without Gating</li></ol></nav>
+<main id="main">
+<h1>Review management without review gating</h1>
+<p class="byline">By <a href="../../about/">Christopher Abraham</a> · Published <time datetime="2026-12-03">December 3, 2026</time></p>
+<p class="lead">Review gating is the practice of asking for reviews only from customers a business expects to be happy, while steering unhappy customers away from public review sites. I do not run review programs that way, and since 2024 the practice sits inside a federal rule with penalties attached. The Federal Trade Commission's rule on consumer reviews and testimonials bans gating, fake reviews, undisclosed incentives, and the suppression of negative reviews. The compliant program is also the simpler one: ask everyone, answer everything, and keep records that prove both.</p>
+
+<details class="guide-contents">
+  <summary>On this page</summary>
+  <ol>
+    <li><a href="#section-the-rule-and-what-it-covers">The rule and what it covers</a></li>
+    <li><a href="#section-what-the-rule-bans">What the rule bans</a></li>
+    <li><a href="#section-asking-everyone">Asking everyone</a></li>
+    <li><a href="#section-answering-everything-including-negatives">Answering everything, including negatives</a></li>
+    <li><a href="#section-records-and-routine">Records and routine</a></li>
+    <li><a href="#section-my-position-on-the-work">My position on the work</a></li>
+    <li><a href="#section-frequently-asked-questions">Frequently asked questions</a></li>
+  </ol>
+</details>
+
+<h2 id="section-the-rule-and-what-it-covers" tabindex="-1">The rule and what it covers</h2>
+<p>The FTC finalized its Rule on the Use of Consumer Reviews and Testimonials in 2024, and the rule took effect that year. The FTC states that the rule addresses fake and false consumer reviews and testimonials, reviews bought with incentives that are kept hidden, and practices that suppress honest negative reviews. Violations expose a business to civil penalties, because the rule gives the FTC a direct enforcement tool it lacked when it relied on general deception authority alone.</p>
+<p>I read the rule as an operating specification rather than a legal warning. Each banned practice maps to a habit I have seen in ordinary review programs: the satisfaction survey that routes happy customers to Google and unhappy customers to a private form, the discount offered for a five star review, the employee reviews praising the owner's own business, the contract clause that fines a customer for posting a negative review. The rule names those habits. A program audited against the rule either contains them or it does not, and the audit is quick.</p>
+
+<h2 id="section-what-the-rule-bans" tabindex="-1">What the rule bans</h2>
+<p>The FTC's rule states that a business must not write, buy, or sell fake or false consumer reviews, including reviews attributed to people who do not exist and reviews from people who never used the product or service. Reviews generated to misrepresent a customer's experience fall under the same ban. I treat any review the business itself authored as prohibited inventory, however harmless the intent behind it seemed.</p>
+<p>Compensation changes a review's status under the rule. The FTC states that offering an incentive for a review is permitted only when the incentive is not conditioned on the review expressing a particular sentiment, and any resulting review must disclose the incentive clearly. A reward for a positive review is banned outright. I advise clients to keep incentives out of review requests entirely, because a clean ask needs no disclosure analysis and carries no appearance problem.</p>
+<p>Insider reviews carry their own section. The FTC states that officers and managers must not write reviews of their own company's products, and a business must disclose when a review comes from an employee or a family relationship. I extend the practice one step: employees of my clients do not post reviews of the client's business at all, disclosed or otherwise, because the disclosure rarely survives the platforms' own filters and the practice reads badly when discovered.</p>
+<p>Suppression is the fourth ban, and it covers more than deleting reviews. The FTC states that a business must not use unfounded legal threats, physical threats, or intimidation to prevent or remove a negative review, and must not misrepresent that the reviews displayed represent most or all reviews when negative reviews have been suppressed. Review gating falls under this logic. Selectively soliciting reviews only from customers expected to be positive misrepresents the body of reviews the public sees, and the FTC has treated gating as a deceptive practice in enforcement actions that preceded the rule.</p>
+
+<h2 id="section-asking-everyone" tabindex="-1">Asking everyone</h2>
+<p>The compliant solicitation is a universal one. Every customer gets the same invitation, through the same channel, at the same point after service, with the same wording. I build the ask into the ordinary close of a transaction: the receipt message, the follow up email, the final invoice note. Universality is the whole defense. A program that asks everyone cannot be gating, and the records of the asks prove the universality if a platform or a regulator ever questions it.</p>
+<p>Wording matters at the level of a single sentence. I write review requests that ask for an honest review and name the platform plainly. The request never mentions stars, never suggests the rating the business hopes for, and never offers anything in return. A customer who had a poor experience receives the identical invitation. Some of those invitations produce one star reviews, and I count that outcome as the system working: the public record reflects the customer base as it is, which is what the rule exists to protect.</p>
+<p>Pre screening surveys are where gating hides in respectable clothing. A business that surveys satisfaction first and sends the review link only to high scorers has built a gate with a questionnaire in front of it. I replace that design with a direct ask. A business that wants private feedback can ask for it separately, after the review invitation, in a channel that does not filter who received the invitation. Sequence is the difference between listening and gating.</p>
+
+<h2 id="section-answering-everything-including-negatives" tabindex="-1">Answering everything, including negatives</h2>
+<p>Google and the other platforms give businesses a reply function on reviews, and I use it on every review a client receives. A reply thanks the reviewer, addresses the specific point raised, and states what the business did or will do about it. Replies are public writing. A prospective customer reading a review page judges the business by its replies as much as by its ratings, and a calm, specific reply to a harsh review is the strongest text on the page.</p>
+<p>Negative reviews get answered first in my workflow, not last. The reply acknowledges the experience as the customer reported it, avoids arguing about facts in public, and moves the detailed conversation to a direct channel by naming a person and a way to reach them. I never write a reply that disputes a customer's honesty. A business that calls a reviewer a liar in public has lost the exchange regardless of the underlying facts, and under the rule, pressure aimed at getting a review removed can itself become a violation.</p>
+<p>Some reviews do break platform rules: spam, hate speech, reviews of the wrong business, reviews from a competitor posing as a customer. Platforms provide flagging mechanisms for those cases, and I use them with evidence attached. Flagging a review that violates a platform policy is a legitimate process. Flagging a review merely because it is negative is suppression wearing a procedure, and platforms deny those flags routinely in any case.</p>
+
+<h2 id="section-records-and-routine" tabindex="-1">Records and routine</h2>
+<p>I keep the review program's records the way I keep any compliance record. The invitation wording, the channel, the point in the transaction where it fires, and the full list of who received it are documented and dated. Changes to wording get a new dated version. If a question about gating ever arrives, the answer is a file, not a recollection.</p>
+<p>The routine runs on a fixed cadence. New reviews are read daily for active clients, replies are drafted and posted promptly, and a monthly count compares reviews received against customers served. A wide gap between customers and reviewers is normal. A reviewer pool that skews far happier than the business's own complaint records is a signal worth investigating, because it can reveal a gate someone built informally—a front desk habit of handing the review card only to customers who smiled. Informal gates violate the rule as surely as designed ones, and finding them is part of the job.</p>
+<p>My <a href="../../guides/glossary/">glossary</a> covers the reputation terms used here, and clients who pair review work with <a href="../../services/ai-visibility/">AI visibility</a> work should understand the connection. AI assistants summarize review sentiment when buyers ask about a business. A review body built honestly, with negatives present and answered, gives those summaries a record the business can stand behind. A gated record gives them a rating the business cannot defend when the method behind it surfaces.</p>
+
+<h2 id="section-my-position-on-the-work" tabindex="-1">My position on the work</h2>
+<p>I sell review management as an operating procedure, not as a rating. A client who wants a higher average should hear the honest route from me: fix the service failures the negatives describe, ask every customer, answer every review, and let the average move at the speed the record earns. That route is slower than gating. It is also the only route that survives a regulator, a platform audit, and a competitor with a screenshot. Reputation built inside the rule does not need to be rebuilt when the rule is enforced.</p>
+
+<section class="faq">
+<h2 id="section-frequently-asked-questions" tabindex="-1">Frequently asked questions</h2>
+<h3>What exactly is review gating?</h3>
+<p>Review gating is soliciting reviews selectively, typically by screening customers for satisfaction first and inviting only the satisfied ones to post publicly. The FTC treats selectively soliciting only positive reviews as deceptive, and its 2024 rule bans practices that suppress or misrepresent negative reviews. I run programs that invite every customer identically.</p>
+<h3>Can I offer customers something in return for a review?</h3>
+<p>The FTC's rule bans incentives conditioned on a positive review, and an incentivized review must clearly disclose the incentive. My practice is stricter and simpler: no incentives attached to review requests at all, so no disclosure question arises and the ask stays clean.</p>
+<h3>A negative review is unfair. What can I do?</h3>
+<p>Answer it in public with a calm, specific reply that addresses the point raised and names a direct way to continue the conversation. If the review violates the platform's own policies, flag it through the platform's process with evidence. Threats, pressure, and legal bluster aimed at removal are banned by the rule and backfire in public besides.</p>
+<h3>Can my employees leave reviews of my business?</h3>
+<p>The FTC's rule states that officers and managers must not review their own company's products, and employee reviews require clear disclosure of the relationship. My standing advice is that employees do not review the business at all. The rating is worth less than the credibility risk.</p>
+</section>
+<aside class="related" aria-label="Related reading">
+  <h2>Related reading</h2>
+  <p>More guides on local listings and Business Profile:</p>
+  <ul>
+    <li><a href="../../guides/seasonal-local-seo/">Measure seasonal local SEO before the busy weeks arrive</a></li>
+    <li><a href="../../guides/gbp-performance-reports/">Reading the new Google Business Profile performance reports</a></li>
+    <li><a href="../../guides/gbp-video-verification/">Google Business Profile video verification: plan the take before you press record</a></li>
+    <li><a href="../../guides/business-name-change/">How to change a business name without losing your Google reviews</a></li>
+  </ul>
+  <p>When you want it done for you:</p>
+  <ul>
+    <li><a href="../../services/local-seo/">Local SEO and Google Business Profile</a></li>
+    <li><a href="../../services/gbp-verification/">Google Business Profile verification help</a></li>
+    <li><a href="../../services/gbp-reinstatement/">Google Business Profile reinstatement and repair</a></li>
+  </ul>
+</aside>
+<aside class="help-box" aria-label="Get help">
+  <h2>Let me help you with this</h2>
+  <p>If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.</p>
+  <p><a class="button" href="https://calendly.com/chrisabraham/30">Book a 30 minute call</a> <a class="button" href="tel:+12023525051">Call +1 202-352-5051</a> <a class="button" href="mailto:cja@well.com">Email cja@well.com</a></p>
+  <p>Prefer to hire through Upwork? I'm <a href="https://www.upwork.com/freelancers/chrisjabraham">Top Rated there too</a>.</p>
+</aside>
+<aside class="author-box" aria-label="About the author">
+  <img src="../../christopher-abraham.jpg" width="72" height="72" alt="">
+  <p><strong><a href="../../about/">Christopher Abraham</a></strong> is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. <a href="../../about/editorial-policy/">How these pages are written</a> · <a href="https://www.linkedin.com/in/chrisabraham">LinkedIn</a> · <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork</a></p>
+</aside>
+</main>
+<footer class="site-footer">
+  <p><a href="mailto:cja@well.com">cja@well.com</a>&nbsp;· <a href="tel:+12023525051">+1 202-352-5051</a>&nbsp;· <a href="https://calendly.com/chrisabraham/30">Book a call</a>&nbsp;· <a href="https://www.upwork.com/freelancers/chrisjabraham">Hire me on Upwork</a>&nbsp;· <a href="https://www.linkedin.com/in/chrisabraham">LinkedIn</a>&nbsp;· <a href="https://www.youtube.com/@ChrisAbrahamShow">YouTube</a></p>
+  <p>© 2026 Christopher Abraham, Arlington,&nbsp;Virginia&nbsp;· <a href="../../faq/">FAQ</a>&nbsp;· <a href="../../about/editorial-policy/">How I write</a>&nbsp;· <a href="../../privacy/">Privacy</a>&nbsp;· <a href="../../sitemap/">Site map</a>&nbsp;· <a href="../../site-index/">Index</a>&nbsp;· <a href="../../guides/glossary/">Glossary</a>&nbsp;· <a href="../../about/colophon/">Colophon</a>&nbsp;· <a href="../../llms.txt">llms.txt</a>&nbsp;· <a href="../../rss.xml">RSS</a></p>
+  <p>My other sites: <a href="https://gerriscorp.com/">Gerris Corp</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a></p>
+  <p>Unless a page says otherwise, everything I wrote or made here is free to reuse under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit me and link&nbsp;back.</p>
+</footer>
+</div>
+</body>
+</html>

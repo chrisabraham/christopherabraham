@@ -124,6 +124,7 @@ SERVICE_GROUPS[0][1].insert(SERVICE_GROUPS[0][1].index("services/migrations/") +
 # Additional service and guide, November 2, 2026.
 FILES += ["services/indexing-audit", "guides/why-google-wont-index-your-site"]
 FILES += ["guides/dont-spook-google"]
+FILES += ["guides/claim-and-correct-your-knowledge-panel", "guides/review-management-without-gating", "guides/search-generative-ai-setting-check"]
 SERVICE_GROUPS[0][1].append("services/indexing-audit/")
 
 # Restored 2026-11-19: Eunice's Nov 5 services and Nov 14 article, re-added after a stale build.py dropped them from FILES.

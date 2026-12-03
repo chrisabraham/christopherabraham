@@ -113,7 +113,7 @@ More guides on aI search and structured data:
 - [Reddit and AI answers: what a moderator wants brands to know](https://christopherabraham.com/guides/reddit-ai-answers/)
 - [When Google's AI does the booking, be bookable](https://christopherabraham.com/guides/ai-mode-bookings/)
 - [Why your website is missing from Google AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/)
-- [The AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/)
+- [The Search Generative AI setting, checked property by property](https://christopherabraham.com/guides/search-generative-ai-setting-check/)
 
 When you want it done for you:
 - [AEO and GEO consulting for companies and agencies](https://christopherabraham.com/services/ai-search/)

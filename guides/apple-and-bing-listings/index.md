@@ -68,9 +68,9 @@ Listing cleanup across Google, Apple, and Bing is part of my [local SEO work](ht
 
 More guides on local listings and Business Profile:
 - [The FTC fake review rule for small businesses](https://christopherabraham.com/guides/ftc-review-rule/)
+- [Review management without review gating](https://christopherabraham.com/guides/review-management-without-gating/)
 - [Measure seasonal local SEO before the busy weeks arrive](https://christopherabraham.com/guides/seasonal-local-seo/)
 - [Reading the new Google Business Profile performance reports](https://christopherabraham.com/guides/gbp-performance-reports/)
-- [Google Business Profile video verification: plan the take before you press record](https://christopherabraham.com/guides/gbp-video-verification/)
 
 When you want it done for you:
 - [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/)

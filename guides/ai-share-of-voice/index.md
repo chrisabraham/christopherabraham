@@ -55,9 +55,9 @@ I build and run these question sets for companies and agencies, and I use the re
 
 More guides on your name, your entity, and AI answers:
 - [How to correct what AI search says about you](https://christopherabraham.com/guides/correct-ai-answers/)
+- [Claim and correct your Google knowledge panel](https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/)
 - [One person, two names: entity SEO for pen names and nicknames](https://christopherabraham.com/guides/two-names-one-entity/)
 - [Proving expertise with third-party sources](https://christopherabraham.com/guides/third-party-proof/)
-- [How to write an About page that search engines and AI trust](https://christopherabraham.com/guides/about-page-ai/)
 
 When you want it done for you:
 - [AI visibility: what the answer engines say about your business, and how to change it](https://christopherabraham.com/services/ai-visibility/)

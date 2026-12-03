@@ -58,7 +58,7 @@ More guides on local listings and Business Profile:
 - [Service-area businesses on Google Business Profile](https://christopherabraham.com/guides/service-area-business/)
 - [Apple Maps and Bing Places: local listings past Google](https://christopherabraham.com/guides/apple-and-bing-listings/)
 - [The FTC fake review rule for small businesses](https://christopherabraham.com/guides/ftc-review-rule/)
-- [Measure seasonal local SEO before the busy weeks arrive](https://christopherabraham.com/guides/seasonal-local-seo/)
+- [Review management without review gating](https://christopherabraham.com/guides/review-management-without-gating/)
 
 When you want it done for you:
 - [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/)

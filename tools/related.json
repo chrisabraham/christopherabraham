@@ -112,7 +112,8 @@
     "small-business-schema",
     "reddit-ai-answers",
     "ai-mode-bookings",
-    "missing-from-ai-overviews"
+    "missing-from-ai-overviews",
+    "search-generative-ai-setting-check"
    ],
    "services": [
     "ai-search",
@@ -138,6 +139,7 @@
     "who-wrote-your-reputation",
     "ai-share-of-voice",
     "correct-ai-answers",
+    "claim-and-correct-your-knowledge-panel",
     "two-names-one-entity",
     "third-party-proof",
     "about-page-ai"
@@ -157,6 +159,7 @@
     "service-area-business",
     "apple-and-bing-listings",
     "ftc-review-rule",
+    "review-management-without-gating",
     "seasonal-local-seo"
    ],
    "services": [

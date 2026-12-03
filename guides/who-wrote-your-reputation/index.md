@@ -35,8 +35,8 @@ Keep writing the record. The vacuum law grants no retirement, and a silent year 
 More guides on your name, your entity, and AI answers:
 - [How to measure your share of voice in AI answers](https://christopherabraham.com/guides/ai-share-of-voice/)
 - [How to correct what AI search says about you](https://christopherabraham.com/guides/correct-ai-answers/)
+- [Claim and correct your Google knowledge panel](https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/)
 - [One person, two names: entity SEO for pen names and nicknames](https://christopherabraham.com/guides/two-names-one-entity/)
-- [Proving expertise with third-party sources](https://christopherabraham.com/guides/third-party-proof/)
 
 When you want it done for you:
 - [AI visibility: what the answer engines say about your business, and how to change it](https://christopherabraham.com/services/ai-visibility/)

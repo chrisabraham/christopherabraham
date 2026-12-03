@@ -61,6 +61,7 @@ These guides cover the questions clients ask me most, written so you can act on 
 - [AI catnip for fall 2026](https://christopherabraham.com/guides/ai-catnip/): original evidence, useful answers, crawler access, and realistic expectations for citations.
 - [How to write an llms.txt file](https://christopherabraham.com/guides/llms-txt/): the format, Markdown copies, llms-full.txt, and robots rules.
 - [Why your website is missing from Google AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/): the Search Console setting most owners have never opened, the index gate, the snippet gate, and the order I check them in.
+- [Search Console generative AI setting: a property check](https://christopherabraham.com/guides/search-generative-ai-setting-check/): where the Include and Exclude control lives, what it actually governs, and how I check every property I manage.
 - [The schema markup a small business actually needs](https://christopherabraham.com/guides/small-business-schema/): five types, example JSON-LD, and the rules that keep it accurate.
 - [Reddit and AI answers](https://christopherabraham.com/guides/reddit-ai-answers/): why threads shape what Google and ChatGPT say about you, what moderators remove, and honest participation.
 - [Bookings from Google AI Mode](https://christopherabraham.com/guides/ai-mode-bookings/): which reservations and appointments AI Mode can make today, and how a local business becomes bookable.
@@ -74,6 +75,7 @@ These guides cover the questions clients ask me most, written so you can act on 
 - [Who wrote your reputation](https://christopherabraham.com/guides/who-wrote-your-reputation/): an owner's audit of praise and provenance, from someone who wrote much of his own.
 - [How to measure your share of voice in AI answers](https://christopherabraham.com/guides/ai-share-of-voice/): a fixed question set, who gets named, the tone, and the sources cited, run monthly.
 - [How to correct what AI search says about you](https://christopherabraham.com/guides/correct-ai-answers/): trace each wrong fact to its source and publish corrections that stick.
+- [Claim and correct your Google knowledge panel: a guide](https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/): how to get verified, suggest an edit, and fix the facts Google shows about you or your business.
 - [One person, two names](https://christopherabraham.com/guides/two-names-one-entity/): connecting a nickname, pen name, or formal name into a single entity with schema and sameAs.
 - [Proving expertise with third-party sources](https://christopherabraham.com/guides/third-party-proof/): alumni news, vendor case studies, old team pages, and bylines as evidence.
 - [How to write an About page that search engines and AI trust](https://christopherabraham.com/guides/about-page-ai/): current work first, verifiable facts, and no guesswork.
@@ -86,6 +88,7 @@ These guides cover the questions clients ask me most, written so you can act on 
 - [Service-area businesses on Google Business Profile](https://christopherabraham.com/guides/service-area-business/): removing the address, choosing service areas, and the phone number that matches everywhere.
 - [Apple Maps and Bing Places: local listings past Google](https://christopherabraham.com/guides/apple-and-bing-listings/): claiming the place card and the Bing listing, and keeping one master record.
 - [The FTC fake review rule for small businesses](https://christopherabraham.com/guides/ftc-review-rule/): what the 2024 rule bans, what it allows, review gating, and staff reviews.
+- [Review management without gating: staying inside the rule](https://christopherabraham.com/guides/review-management-without-gating/): asking everyone, answering everything, and building a review flow that never filters by sentiment.
 - [Measure seasonal local SEO before the busy weeks arrive](https://christopherabraham.com/guides/seasonal-local-seo/): a practical workflow with explicit decisions and verifiable evidence.
 
 ## Online stores and the selling season
