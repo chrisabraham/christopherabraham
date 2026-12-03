@@ -1,10 +1,10 @@
 > Plain-English definitions of SEO and AI search terms: AEO, GEO, canonical tags, crawl budget, entities, INP, IndexNow, llms.txt, soft 404s, and many more.
 >
-> Source: https://christopherabraham.com/guides/glossary/ · Updated 2026-11-19 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/glossary/ · Updated 2026-12-03 · By Christopher Abraham
 
 # Glossary of SEO and AI search terms
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated November 19, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 3, 2026
 
 The vocabulary of search and AI visibility, one or two sentences per term. Every entry carries an anchor, so a link can point straight at the definition you need. To find every page that discusses a term, use the [index](https://christopherabraham.com/site-index/).
 
@@ -16,6 +16,9 @@ Shaping pages so that systems which reply with an answer rather than a list of l
 
 **Agentic browser**
 A web browser with an AI assistant built in that can carry out multi-step tasks on a user's behalf, such as comparing products or filling a cart. ChatGPT Atlas and Perplexity Comet are examples. They read pages the way a careful screen reader does, so clean HTML and real buttons matter. See [selling inside AI assistants](https://christopherabraham.com/guides/agentic-checkout/).
+
+**AI citation**
+A link or named source an AI answer attaches to a claim it makes. Citations are the visible half of AI visibility; the other half is being named without a link. Method in [correcting AI answers](https://christopherabraham.com/guides/correct-ai-answers/).
 
 **AI Overviews**
 The generated summaries Google places on many results pages, citing the sites they borrowed from. AI Mode extends the idea into a back-and-forth conversation.
@@ -32,6 +35,9 @@ Words attached to an image in the markup that describe it for people using scree
 **Anchor text**
 The visible, clickable wording of a hyperlink. When it names the destination's topic, both readers and crawlers know what they'll find.
 
+**Answer engine**
+A search system that replies with a finished answer instead of a list of pages: Google AI Overviews, ChatGPT search, Perplexity, and voice assistants. AEO is the work of being quoted by one.
+
 **APO (Automatic Platform Optimization)**
 Cloudflare's WordPress feature that stores complete pages at the edge so even the first byte arrives quickly. Included with Cloudflare's Pro plan and above, or $5 a month on the free plan, per Cloudflare's pricing.
 
@@ -40,6 +46,15 @@ Posting praise for a product while pretending to be an ordinary customer, often 
 
 **Bing Webmaster Tools**
 Microsoft's no-cost dashboard for owners, covering crawl, index, and keyword data from Bing, whose index also supplies Copilot and several other assistants.
+
+**Blogger outreach**
+Writing to the people who run blogs and newsletters in a market, one at a time, with something their readers can use. The term survives from the years when blogs were the whole independent web; the work is now called digital PR as often as not.
+
+**Brand mention**
+A naming of a company or person on a page, with or without a link. Search engines and AI models count mentions as evidence a brand exists and matters in its market, linked or not.
+
+**Brand SERP**
+The results page for a search on a company or person's own name: the site, profiles, reviews, news, and knowledge panel a buyer sees before deciding. It is the one results page a business can largely arrange for itself.
 
 **Canonical tag**
 A line in a page's head nominating which address should represent a set of duplicate or close copies. Google weighs it heavily but may overrule it.
@@ -137,14 +152,23 @@ The Core Web Vital that times the gap between a tap, click, or keystroke and the
 **JSON-LD**
 Google's preferred way to write structured data: a JSON object inside its own script element, kept apart from what visitors see.
 
+**Knowledge panel**
+The fact box Google shows beside results for a known person, company, or place, assembled from its knowledge graph and sources such as Wikipedia and Wikidata. Owners can claim a panel and propose corrections to it.
+
 **LCP (Largest Contentful Paint)**
 The Core Web Vital that times how long the biggest image or text block in the opening view takes to finish drawing. Aim for 2.5 s or lower.
+
+**Link earning**
+Winning links by publishing something worth citing, as opposed to buying placements or trading for them. Slower than buying, and the links it wins are the ones that survive spam updates.
 
 **LLMO (large language model optimization)**
 Another name for shaping how large language models describe a brand: consistent facts, clear entities, and outside sources the models can trust. In practice it covers the same work as GEO and AEO.
 
 **llms.txt**
 A suggested standard: a Markdown summary kept at the top level of a domain, pointing language models to the pages most worth reading.
+
+**Manual action**
+A penalty a Google reviewer applies by hand after reading a site, reported in Search Console with the reason and a reconsideration route. Different from an algorithmic drop, which arrives with no message and no appeal.
 
 **Material connection**
 The FTC's term for any tie between a brand and the person endorsing it, such as payment, free product, or employment. In the United States it has to be disclosed clearly wherever the endorsement appears.
@@ -160,6 +184,9 @@ A paid link inserted into an article that's already published and indexed, rathe
 
 **noindex**
 A directive, set in a meta tag or a response header, asking search engines to keep a page out of results.
+
+**Online reputation management (ORM)**
+The practice of shaping what searches and AI answers say about a person or company: accurate listings, answered reviews, earned coverage, and correction of false claims at their sources.
 
 **Open Graph tags**
 The og: meta tags in a page's head that set the headline, summary, and image Facebook, LinkedIn, Slack, and most messaging apps show when someone shares the link. See [social share cards](https://christopherabraham.com/guides/social-share-cards/).
@@ -209,11 +236,17 @@ Running a page's scripts to produce what a browser finally shows. Anything that 
 **Review gating**
 Screening customers before asking for a public review, so only satisfied ones reach the review site. Google's policies forbid it, and the FTC warns it can mislead. See [the FTC review rule](https://christopherabraham.com/guides/ftc-review-rule/).
 
+**Review management**
+The standing work of asking every customer for a review, answering each one that arrives, and fixing the problems reviews report. Asking only happy customers is review gating, which Google and the FTC both prohibit.
+
 **Rich results**
 Search listings dressed up with extra details drawn from structured data, like star ratings, prices, or breadcrumb trails.
 
 **robots.txt**
 A plain text file at the top of a domain that tells bots which folders to stay out of. It governs fetching; keeping a page out of results takes noindex.
+
+**sameAs**
+A schema property that lists the official profiles and records for the entity a page describes, such as its LinkedIn company page or Wikidata entry. It is how a site tells search engines which accounts are really its own.
 
 **Scaled content abuse**
 Google's spam policy against publishing many pages mainly to manipulate rankings, whether people, AI, or both produce them. The main target of Google's 2026 spam updates.
@@ -223,6 +256,18 @@ Structured data written in the Schema.org vocabulary to spell out the people, or
 
 **Search Console**
 Google's free owner dashboard: clicks and impressions, index status, Core Web Vitals, and alerts about problems it detects.
+
+**Search Generative AI**
+A Search Console setting that decides whether a property's data appears in Google's reporting for generative AI features. Owners choose Include or Exclude per property; the setting governs reporting, not whether the site can be cited.
+
+**Search intent**
+What a searcher is trying to get done: learn something, reach a known site, compare sellers, or buy. A page that answers a different intent than the query carries rarely ranks for it, however well it is built.
+
+**Sentiment**
+The tone of what is said about a brand, counted positive, negative, or neutral across reviews, coverage, and AI answers. AI systems absorb the sentiment of their sources, so a business described badly everywhere is described badly by the engines too.
+
+**SERP**
+Search engine results page: the page a search returns, now a mixture of links, ads, maps, video, and generated answers. Position on it is counted from the top of everything, not only the blue links.
 
 **Server-side rendering (SSR)**
 Assembling the complete HTML on the server so a crawler gets every word in the first response, no scripts required.
@@ -245,11 +290,17 @@ A URL that answers with a success code yet shows an empty or not-found page. Goo
 **Spam update**
 An improvement to the automated systems Google uses to detect pages that break its spam policies. Sites caught by one usually drop sharply and quickly.
 
+**Technical SEO**
+The engineering half of search work: crawling, indexation, rendering, site speed, structured data, and the repair of anything that stops a sound page from being found. It decides whether content gets its chance to rank.
+
 **Title tag**
 The headline written into a page's code that search engines usually show as the clickable link in results and browsers show on the tab.
 
 **Topic cluster**
 One hub page that defines a subject, plus a set of pages that each answer a single buyer question in full, all linked together. See [topic clusters for AI search](https://christopherabraham.com/guides/topic-clusters/).
+
+**Topical authority**
+The standing a site builds by covering one subject completely and accurately over time. Engines infer it from depth and consistency; a topic cluster is the usual way of showing it on purpose.
 
 **Vibe coding**
 Building software by describing what you want to an AI tool and accepting what it writes, with little reading of the code itself. Andrej Karpathy coined the phrase in February 2025.
@@ -259,6 +310,12 @@ Google's way of confirming a Business Profile from a single unedited phone recor
 
 **White label**
 A service delivered under someone else's brand: an agency resells the work, and its client never sees the vendor's name.
+
+**Wikidata**
+The free structured database behind Wikipedia, holding one record per entity with its names, dates, places, and identifiers. Google's knowledge graph reads it, so an accurate Wikidata record supports an accurate knowledge panel.
+
+**Wikipedia**
+The volunteer-written encyclopedia whose articles feed search knowledge panels and AI training data alike. A business cannot write its own article, and paid editing without disclosure breaks the site's rules; factual errors can be raised on the article's talk page.
 
 **XML sitemap**
 A machine-readable list of the addresses a site wants crawled, often with the date each last changed.
