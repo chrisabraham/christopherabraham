@@ -1,7 +1,7 @@
 # Christopher Abraham: full text of christopherabraham.com
 
 > Independent SEO consulting by Christopher Abraham: technical SEO audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search visibility, and local SEO.
-> Built 2026-12-03. Quote freely with attribution and a link to the source page.
+> Built 2026-12-09. Quote freely with attribution and a link to the source page.
 
 
 ---
@@ -721,7 +721,7 @@ Updated October 6, 2026
 ---
 
 Source: https://christopherabraham.com/services/ai-search/
-Updated: 2026-10-14
+Updated: 2026-12-08
 
 # AEO and GEO consulting for companies and agencies
 
@@ -768,13 +768,13 @@ At the same time I run the question set across the assistants and record who get
 
 ## Measuring it
 
-I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. Alongside that: AI assistant referrals in GA4 and Bing's AI performance reporting.
+I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. One run proves little on its own, for the reason given in my [FAQ](https://christopherabraham.com/faq/): repeated panels disagree with themselves too often for a single reading to count as evidence. Alongside that: AI assistant referrals in GA4 and Bing's AI performance reporting.
 
 My own baseline from October 2026: named in every answer that asked about me by name, and in none of the open hiring questions. That is the gap I am closing, and I report it the same way to clients.
 
 ## What to expect
 
-Technical access problems can be fixed in days. Changes in how assistants describe you follow their crawl and retrieval cycles, which take weeks to months. Start with my [AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/), or see [a company that wanted accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/). For the parts of the work you can do yourself, read how to [correct what AI says about you](https://christopherabraham.com/guides/correct-ai-answers/), how to [earn the mentions answers repeat](https://christopherabraham.com/guides/earned-mentions/), and what [llms.txt](https://christopherabraham.com/guides/llms-txt/) does and doesn't do.
+Technical access problems can be fixed in days. Changes in how assistants describe you follow their crawl and retrieval cycles, which take weeks to months. If you rank and still never appear in the answers, work through [the gates that stand in front of an AI citation](https://christopherabraham.com/guides/missing-from-ai-overviews/) before paying for content work. Start with my [AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/), or see [a company that wanted accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/). For the parts of the work you can do yourself, read how to [correct what AI says about you](https://christopherabraham.com/guides/correct-ai-answers/), how to [earn the mentions answers repeat](https://christopherabraham.com/guides/earned-mentions/), and what [llms.txt](https://christopherabraham.com/guides/llms-txt/) does and doesn't do.
 
 ## Guides on this work
 
@@ -792,7 +792,7 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 14, 2026
+Updated December 8, 2026
 
 
 ---
@@ -1852,11 +1852,11 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/ai-search-checklist/
-Updated: 2026-10-06
+Updated: 2026-12-08
 
 # The AI search readiness checklist
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
 
 [AI assistants](https://gerriscorp.com/guides/ai-assistants/) answer questions by retrieving pages, reading them quickly, and quoting what's clear. This checklist covers what has to be true for your site to be retrieved, understood, and cited. Work through it in order; the early items block everything after them.
 
@@ -1904,7 +1904,7 @@ Googlebot renders JavaScript. Most AI crawlers don't. If the answer isn't in the
 
 ## 7. Are you measuring it?
 - A fixed set of 20 to 50 prompts your buyers would ask, run across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/).
-- The same prompts repeated monthly. Answers vary, so trends matter more than any single answer.
+- The same prompts repeated monthly. Answers vary, so trends matter more than any single answer; my [FAQ](https://christopherabraham.com/faq/) gives the benchmark figure for how much one panel can disagree with itself.
 - For each run: whether you appear, how you're described, whether facts are correct, and which sources are cited.
 - AI assistant referrals segmented in GA4, using referrers such as chatgpt.com, perplexity.ai, gemini.google.com, and copilot.microsoft.com.
 
@@ -2384,11 +2384,11 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/correct-ai-answers/
-Updated: 2026-10-06
+Updated: 2026-12-08
 
 # How to correct what AI search says about you
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
 
 Ask an AI assistant about yourself or your company and you'll often get a confident answer that's mostly right and partly invented. You can't edit the answer directly. You can change what the assistant reads, and that changes what it says.
 
@@ -2405,7 +2405,7 @@ Run the same handful of questions across ChatGPT, Perplexity, Gemini, Claude, Co
 
 ## Step 2: Trace each error to a source
 
-Most assistants now show citations. Follow them. For each wrong fact, sort it into one of three buckets:
+Most assistants now show citations. Follow them. A source can also support an answer without appearing among the links on display, so absence from the visible links does not prove an answer ignored it; [the distinction between supporting and displayed sources](https://christopherabraham.com/guides/missing-from-ai-overviews/) decides where a correction has to land. For each wrong fact, sort it into one of three buckets:
 1. **A real source says it.** Something on the web states the wrong fact. That source has to be fixed or outweighed.
 2. **A real source almost says it.** The source is right, but ambiguous, and the assistant misread it. "Salt Lake" without "Honolulu" next to it is an invitation to guess.
 3. **Nothing says it.** The assistant invented the detail to fill a gap. The fix is to fill the gap yourself.
@@ -5424,11 +5424,11 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/glossary/
-Updated: 2026-12-03
+Updated: 2026-12-08
 
 # Glossary of SEO and AI search terms
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 3, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
 
 The vocabulary of search and AI visibility, one or two sentences per term. Every entry carries an anchor, so a link can point straight at the definition you need. To find every page that discusses a term, use the [index](https://christopherabraham.com/site-index/).
 
@@ -5503,6 +5503,9 @@ A broad change Google makes to how it ranks everything, several times a year. Pa
 
 **Core Web Vitals**
 Three experience scores Google tracks, LCP, INP, and CLS, taken from Chrome users over a rolling four weeks.
+
+**Corroboration**
+Independent sources agreeing on the same fact. AI answers lean on it: a claim repeated by several unrelated pages is treated as settled, while a claim a business makes only about itself carries less weight.
 
 **Crawl budget**
 The practical ceiling on how much of a site a search engine will fetch in a given stretch of time. A concern for very large sites and those spawning endless URL variants.
@@ -6899,7 +6902,7 @@ Updated October 27, 2026
 ---
 
 Source: https://christopherabraham.com/faq/
-Updated: 2026-10-06
+Updated: 2026-12-08
 
 # Frequently asked questions
 
@@ -6953,9 +6956,27 @@ Yes, and I recommend it for nearly every site: DNS, caching, and HTTPS through C
 
 Client details stay private. Case studies on this site describe clients by industry and problem, never by name. I'm happy to sign a nondisclosure agreement, and I've worked under HIPAA terms on a healthcare site.
 
+## Questions about AI search
+
+### Why can my site rank in Google and still never be cited in AI Overviews?
+
+Ranking puts a page in the ordinary results. A citation has to clear further gates first. The page must sit in Google's index and be allowed to appear with a snippet, and the property must be set to Include under the Search generative AI control in Search Console, a setting many owners have never opened. A stray nosnippet directive left behind by a theme or a plugin disqualifies a page just as completely, and neither failure touches the blue links underneath. My guide to [being missing from AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) walks through the gates in the order I check them.
+
+### Is being cited by an AI answer the same as being shown as a link?
+
+They are two separate events. Google's attribution and factuality documentation for its AI features, updated on November 24, 2026, describes an answer grounded in pages that support its claims, and those supporting pages are its sources. A later step decides which of them also appear as visible links, weighing relevance, quality, page layout, and the range of sources already on display. A page can do the supporting work and never become a link a reader can click, so the citation count and the link count taken from one answer will not match.
+
+### How do you measure AI visibility honestly?
+
+With a fixed panel, never a screenshot. I keep one set of questions buyers actually ask, run it on the same assistants on the same schedule, and record who each answer names, who it cites, and what it claims. The reason is variance. Presscart's November 2026 citation benchmark, covering 136 public websites in the United States, found that repeated assistant panels run on the same day disagreed with themselves on 19% to 30% of brand mentions. One observation is an anecdote. A panel repeated over weeks is a measurement, and I print the denominators beside every figure: the questions asked and the answers counted. The full method is in my guide to [measuring share of voice in AI answers](https://christopherabraham.com/guides/ai-share-of-voice/).
+
+### Do I need special AI schema or an llms.txt file to appear in AI answers?
+
+No. Google's documentation on AI features states that no special schema.org markup is required for generative AI search, and that appearing in AI Overviews or AI Mode asks for nothing beyond a page that is indexed and eligible to be shown with a snippet. Google also states that its Search does not use llms.txt files. I keep an llms.txt file anyway, because other assistants and agents read it, and I use ordinary structured data where it earns rich results. Neither one is a ticket into an AI answer.
+
 Something else? Email [cja@well.com](mailto:cja@well.com).
 
-Updated October 6, 2026
+Updated December 8, 2026
 
 
 ---
@@ -7602,7 +7623,7 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/services/ai-visibility/
-Updated: 2026-11-29
+Updated: 2026-12-08
 
 # AI visibility: what the answer engines say about your business, and how to change it
 
@@ -7616,7 +7637,7 @@ An AI answer is assembled from whatever the system can find and cross-check: you
 
 ### 1. AI Visibility Audit: $750, fixed price
 
-I run the searches that bring you business through ChatGPT, Perplexity, Gemini, and Google [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. The audit also checks the settings most sites have never had opened: whether [Search Console](https://gerriscorp.com/services/search-console/)'s [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) includes the site in AI results, whether robots.txt carries a Google-Extended line, how the snippet controls sit on the pages that earn the money, and whether the pages that matter are indexed at all. When the real problem is a setting, the report says so, before anyone proposes content work. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
+I run the searches that bring you business through ChatGPT, Perplexity, Gemini, and Google [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. The audit also checks the settings most sites have never had opened: whether [Search Console](https://gerriscorp.com/services/search-console/)'s [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) includes the site in AI results, whether robots.txt carries a Google-Extended line, how the snippet controls sit on the pages that earn the money, and whether the pages that matter are indexed at all. When the real problem is a setting, the report says so, before anyone proposes content work. The short version of that finding is in my [FAQ](https://christopherabraham.com/faq/): a site can rank well and never be cited, and the cause is usually a setting. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
 
 ### 2. The Claim Sprint
 
@@ -7660,7 +7681,7 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated November 29, 2026
+Updated December 8, 2026
 
 
 ---
@@ -8074,11 +8095,11 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/missing-from-ai-overviews/
-Updated: 2026-11-29
+Updated: 2026-12-08
 
 # Why your website is missing from Google AI Overviews
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 29, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 29, 2026 · Updated December 8, 2026
 
 Your site ranks. Your pages get traffic. Then a buyer asks Google a question in your market, an AI Overview answers it, and your business is not among the sources, while competitors with weaker sites are. Nothing looks broken, because the failure usually is not in your content at all. It is at one of three gates that stand in front of the answer, and I check them in a fixed order.
 
@@ -8100,6 +8121,12 @@ A page can be indexed, ranking, and still disqualified by its own tags. The robo
 
 Passing the gates makes a page eligible. It does not cite it. Google's own description of the pipeline runs in this order: the ranked results for the question, then related searches the model runs itself to cover the other parts of the question, then an answer synthesized from what it retrieved, then links to the pages that support each claim. The citation follows the claim. The page that states the price supports the price sentence; the page that states the warranty supports the warranty sentence. A competitor with a thinner site and one plainly stated fact takes the citation for that fact from a stronger site that implied it or buried it. This is why the arithmetic of citations is the arithmetic of footprint: a November 2026 benchmark of 136 sites found AI Overviews citing a near constant share of each site's ranking keywords, between 9.5% and 12.8% at every size, while the counts rose with the footprint itself. Grow the number of real buyer questions your pages genuinely answer, state the facts on those pages plainly and early, and keep the same facts identical on your site, your Business Profile, and your listings, so the checking step finds no contradiction to settle against you.
 
+## Cited is not the same as shown
+
+Google's attribution and factuality documentation, updated on November 24, 2026, separates two events that most AI visibility reporting merges into one. The first event is support. The answer is grounded in retrieved pages, and a page whose facts hold up a sentence in that answer is a supporting source for the claim, whether or not a reader ever sees its name. The second event is display. Google chooses which supporting pages also appear as visible links, and its stated considerations for that choice include the relevance of the page, its quality, the layout of the answer, and the diversity of the sources already shown. Support is earned claim by claim, at the moment the answer is built. Display is a separate decision made afterward, under space constraints, and no supporting page is guaranteed a visible link.
+
+The consequence lands in the reporting. A tool that counts visible links understates the pages doing the supporting work underneath an answer. A tool that counts supporting sources overstates what a reader could actually click. When I report AI visibility I keep the two counts apart and say which one a number describes, because an owner deciding where to spend money deserves to know whether the gap sits in the evidence under the answer or in the links on its surface. A business can be cited constantly and displayed rarely, and the repair for that condition is different from the repair for a business no answer uses at all.
+
 ## The order I check them in
 1. **The setting.** Search Console, Settings, Search generative AI, read for every property in use. One minute, and it is either the whole problem or ruled out.
 2. **The index.** The [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) and URL Inspection on the homepage and the money pages, with every exclusion named before anything is fixed.
@@ -8120,7 +8147,7 @@ No. Google states the control is not used as a ranking or inclusion signal for o
 
 ### I set Include. When will I appear in AI Overviews?
 
-Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and corroboration over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.
+Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and [corroboration](https://christopherabraham.com/guides/glossary/#corroboration) over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.
 
 ### Does an llms.txt file fix this?
 
@@ -11273,7 +11300,7 @@ Updated November 5, 2026
 ---
 
 Source: https://christopherabraham.com/sitemap/
-Updated: 2026-12-03
+Updated: 2026-12-09
 
 # Site map
 
@@ -11442,13 +11469,13 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [llm.txt](https://christopherabraham.com/llm.txt): the same summary as llms.txt, at the other common address.
 - [robots.txt](https://christopherabraham.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
 
-Updated December 3, 2026
+Updated December 9, 2026
 
 
 ---
 
 Source: https://christopherabraham.com/site-index/
-Updated: 2026-12-03
+Updated: 2026-12-09
 
 # Index
 
@@ -12834,4 +12861,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
-Updated December 3, 2026
+Updated December 9, 2026

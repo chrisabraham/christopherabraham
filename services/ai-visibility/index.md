@@ -1,6 +1,6 @@
 > A fixed-price audit of what Google AI Overviews, ChatGPT, Perplexity, and Gemini say about your business, a sprint to fix the sources, and monthly checks.
 >
-> Source: https://christopherabraham.com/services/ai-visibility/ · Updated 2026-11-29 · By Christopher Abraham
+> Source: https://christopherabraham.com/services/ai-visibility/ · Updated 2026-12-08 · By Christopher Abraham
 
 # AI visibility: what the answer engines say about your business, and how to change it
 
@@ -14,7 +14,7 @@ An AI answer is assembled from whatever the system can find and cross-check: you
 
 ### 1. AI Visibility Audit: $750, fixed price
 
-I run the searches that bring you business through ChatGPT, Perplexity, Gemini, and Google [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. The audit also checks the settings most sites have never had opened: whether [Search Console](https://gerriscorp.com/services/search-console/)'s [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) includes the site in AI results, whether robots.txt carries a Google-Extended line, how the snippet controls sit on the pages that earn the money, and whether the pages that matter are indexed at all. When the real problem is a setting, the report says so, before anyone proposes content work. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
+I run the searches that bring you business through ChatGPT, Perplexity, Gemini, and Google [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and record every answer: correct, wrong, missing, or naming a rival. Then I compare your name, address, phone, and services across your site, your Business Profile, and the main directories. The audit also checks the settings most sites have never had opened: whether [Search Console](https://gerriscorp.com/services/search-console/)'s [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) includes the site in AI results, whether robots.txt carries a Google-Extended line, how the snippet controls sit on the pages that earn the money, and whether the pages that matter are indexed at all. When the real problem is a setting, the report says so, before anyone proposes content work. The short version of that finding is in my [FAQ](https://christopherabraham.com/faq/): a site can rank well and never be cited, and the cause is usually a setting. You receive a written report with each fix ranked by impact. You own it, and any developer or agency can act on it.
 
 ### 2. The Claim Sprint
 
@@ -58,4 +58,4 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated November 29, 2026
+Updated December 8, 2026

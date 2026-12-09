@@ -5,7 +5,7 @@ keywords: not in AI Overviews, AI Overviews eligibility, Search generative AI se
 type: guide
 published: 2026-11-29
 sources: Google Search Central: Attribution and factuality in Search generative AI features | https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality ;; Google Search Central: Control how your content is used for generative AI at Google | https://developers.google.com/search/docs/fundamentals/gen-ai-controls ;; Google Search Central: AI features and your website | https://developers.google.com/search/docs/appearance/ai-features
-updated: 2026-11-29
+updated: 2026-12-08
 ---
 <h1>Why your website is missing from Google AI Overviews</h1>
 <p class="lead">Your site ranks. Your pages get traffic. Then a buyer asks Google a question in your market, an AI Overview answers it, and your business is not among the sources, while competitors with weaker sites are. Nothing looks broken, because the failure usually is not in your content at all. It is at one of three gates that stand in front of the answer, and I check them in a fixed order.</p>
@@ -23,6 +23,10 @@ updated: 2026-11-29
 <h2>After the gates: ranking and corroboration</h2>
 <p>Passing the gates makes a page eligible. It does not cite it. Google's own description of the pipeline runs in this order: the ranked results for the question, then related searches the model runs itself to cover the other parts of the question, then an answer synthesized from what it retrieved, then links to the pages that support each claim. The citation follows the claim. The page that states the price supports the price sentence; the page that states the warranty supports the warranty sentence. A competitor with a thinner site and one plainly stated fact takes the citation for that fact from a stronger site that implied it or buried it. This is why the arithmetic of citations is the arithmetic of footprint: a November 2026 benchmark of 136 sites found AI Overviews citing a near constant share of each site's ranking keywords, between 9.5% and 12.8% at every size, while the counts rose with the footprint itself. Grow the number of real buyer questions your pages genuinely answer, state the facts on those pages plainly and early, and keep the same facts identical on your site, your Business Profile, and your listings, so the checking step finds no contradiction to settle against you.</p>
 
+<h2>Cited is not the same as shown</h2>
+<p>Google's attribution and factuality documentation, updated on November 24, 2026, separates two events that most AI visibility reporting merges into one. The first event is support. The answer is grounded in retrieved pages, and a page whose facts hold up a sentence in that answer is a supporting source for the claim, whether or not a reader ever sees its name. The second event is display. Google chooses which supporting pages also appear as visible links, and its stated considerations for that choice include the relevance of the page, its quality, the layout of the answer, and the diversity of the sources already shown. Support is earned claim by claim, at the moment the answer is built. Display is a separate decision made afterward, under space constraints, and no supporting page is guaranteed a visible link.</p>
+<p>The consequence lands in the reporting. A tool that counts visible links understates the pages doing the supporting work underneath an answer. A tool that counts supporting sources overstates what a reader could actually click. When I report AI visibility I keep the two counts apart and say which one a number describes, because an owner deciding where to spend money deserves to know whether the gap sits in the evidence under the answer or in the links on its surface. A business can be cited constantly and displayed rarely, and the repair for that condition is different from the repair for a business no answer uses at all.</p>
+
 <h2>The order I check them in</h2>
 <ol>
 <li><strong>The setting.</strong> Search Console, Settings, Search generative AI, read for every property in use. One minute, and it is either the whole problem or ruled out.</li>
@@ -39,7 +43,7 @@ updated: 2026-11-29
 <h3>Does the Search generative AI setting affect my normal Google rankings?</h3>
 <p>No. Google states the control is not used as a ranking or inclusion signal for other parts of Search. It governs grounding and display inside the generative AI features only, and it does not govern model training either. Training is the Google-Extended token in robots.txt, a different switch for a different use.</p>
 <h3>I set Include. When will I appear in AI Overviews?</h3>
-<p>Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and corroboration over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.</p>
+<p>Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and <a href="{root}guides/glossary/#corroboration">corroboration</a> over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.</p>
 <h3>Does an llms.txt file fix this?</h3>
 <p>No. Google has stated in writing that Google Search does not use llms.txt. The file has real readers among the other assistants and agents, and I keep one on my own sites, but it opens none of the three gates. My <a href="{root}guides/llms-txt/">llms.txt guide</a> gives the file its honest scope.</p>
 </section>

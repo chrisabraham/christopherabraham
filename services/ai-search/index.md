@@ -1,6 +1,6 @@
 > Improve how ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google AI Overviews describe and cite your business, with prompt testing, entities, and content.
 >
-> Source: https://christopherabraham.com/services/ai-search/ · Updated 2026-10-14 · By Christopher Abraham
+> Source: https://christopherabraham.com/services/ai-search/ · Updated 2026-12-08 · By Christopher Abraham
 
 # AEO and GEO consulting for companies and agencies
 
@@ -47,13 +47,13 @@ At the same time I run the question set across the assistants and record who get
 
 ## Measuring it
 
-I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. Alongside that: AI assistant referrals in GA4 and Bing's AI performance reporting.
+I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. One run proves little on its own, for the reason given in my [FAQ](https://christopherabraham.com/faq/): repeated panels disagree with themselves too often for a single reading to count as evidence. Alongside that: AI assistant referrals in GA4 and Bing's AI performance reporting.
 
 My own baseline from October 2026: named in every answer that asked about me by name, and in none of the open hiring questions. That is the gap I am closing, and I report it the same way to clients.
 
 ## What to expect
 
-Technical access problems can be fixed in days. Changes in how assistants describe you follow their crawl and retrieval cycles, which take weeks to months. Start with my [AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/), or see [a company that wanted accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/). For the parts of the work you can do yourself, read how to [correct what AI says about you](https://christopherabraham.com/guides/correct-ai-answers/), how to [earn the mentions answers repeat](https://christopherabraham.com/guides/earned-mentions/), and what [llms.txt](https://christopherabraham.com/guides/llms-txt/) does and doesn't do.
+Technical access problems can be fixed in days. Changes in how assistants describe you follow their crawl and retrieval cycles, which take weeks to months. If you rank and still never appear in the answers, work through [the gates that stand in front of an AI citation](https://christopherabraham.com/guides/missing-from-ai-overviews/) before paying for content work. Start with my [AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/), or see [a company that wanted accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/). For the parts of the work you can do yourself, read how to [correct what AI says about you](https://christopherabraham.com/guides/correct-ai-answers/), how to [earn the mentions answers repeat](https://christopherabraham.com/guides/earned-mentions/), and what [llms.txt](https://christopherabraham.com/guides/llms-txt/) does and doesn't do.
 
 ## Guides on this work
 
@@ -71,4 +71,4 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 14, 2026
+Updated December 8, 2026

@@ -1,6 +1,6 @@
 > Practical answers about an SEO engagement: what access is needed, how long audits take, time zones, Upwork contracts, invoicing, reports, and confidentiality.
 >
-> Source: https://christopherabraham.com/faq/ · Updated 2026-10-06 · By Christopher Abraham
+> Source: https://christopherabraham.com/faq/ · Updated 2026-12-08 · By Christopher Abraham
 
 # Frequently asked questions
 
@@ -54,6 +54,24 @@ Yes, and I recommend it for nearly every site: DNS, caching, and HTTPS through C
 
 Client details stay private. Case studies on this site describe clients by industry and problem, never by name. I'm happy to sign a nondisclosure agreement, and I've worked under HIPAA terms on a healthcare site.
 
+## Questions about AI search
+
+### Why can my site rank in Google and still never be cited in AI Overviews?
+
+Ranking puts a page in the ordinary results. A citation has to clear further gates first. The page must sit in Google's index and be allowed to appear with a snippet, and the property must be set to Include under the Search generative AI control in Search Console, a setting many owners have never opened. A stray nosnippet directive left behind by a theme or a plugin disqualifies a page just as completely, and neither failure touches the blue links underneath. My guide to [being missing from AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) walks through the gates in the order I check them.
+
+### Is being cited by an AI answer the same as being shown as a link?
+
+They are two separate events. Google's attribution and factuality documentation for its AI features, updated on November 24, 2026, describes an answer grounded in pages that support its claims, and those supporting pages are its sources. A later step decides which of them also appear as visible links, weighing relevance, quality, page layout, and the range of sources already on display. A page can do the supporting work and never become a link a reader can click, so the citation count and the link count taken from one answer will not match.
+
+### How do you measure AI visibility honestly?
+
+With a fixed panel, never a screenshot. I keep one set of questions buyers actually ask, run it on the same assistants on the same schedule, and record who each answer names, who it cites, and what it claims. The reason is variance. Presscart's November 2026 citation benchmark, covering 136 public websites in the United States, found that repeated assistant panels run on the same day disagreed with themselves on 19% to 30% of brand mentions. One observation is an anecdote. A panel repeated over weeks is a measurement, and I print the denominators beside every figure: the questions asked and the answers counted. The full method is in my guide to [measuring share of voice in AI answers](https://christopherabraham.com/guides/ai-share-of-voice/).
+
+### Do I need special AI schema or an llms.txt file to appear in AI answers?
+
+No. Google's documentation on AI features states that no special schema.org markup is required for generative AI search, and that appearing in AI Overviews or AI Mode asks for nothing beyond a page that is indexed and eligible to be shown with a snippet. Google also states that its Search does not use llms.txt files. I keep an llms.txt file anyway, because other assistants and agents read it, and I use ordinary structured data where it earns rich results. Neither one is a ticket into an AI answer.
+
 Something else? Email [cja@well.com](mailto:cja@well.com).
 
-Updated October 6, 2026
+Updated December 8, 2026

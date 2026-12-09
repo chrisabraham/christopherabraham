@@ -1,10 +1,10 @@
 > A site can rank well and still never appear in Google AI Overviews. I check three gates in order: a Search Console setting, the index, and the page itself.
 >
-> Source: https://christopherabraham.com/guides/missing-from-ai-overviews/ · Updated 2026-11-29 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/missing-from-ai-overviews/ · Updated 2026-12-08 · By Christopher Abraham
 
 # Why your website is missing from Google AI Overviews
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 29, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 29, 2026 · Updated December 8, 2026
 
 Your site ranks. Your pages get traffic. Then a buyer asks Google a question in your market, an AI Overview answers it, and your business is not among the sources, while competitors with weaker sites are. Nothing looks broken, because the failure usually is not in your content at all. It is at one of three gates that stand in front of the answer, and I check them in a fixed order.
 
@@ -26,6 +26,12 @@ A page can be indexed, ranking, and still disqualified by its own tags. The robo
 
 Passing the gates makes a page eligible. It does not cite it. Google's own description of the pipeline runs in this order: the ranked results for the question, then related searches the model runs itself to cover the other parts of the question, then an answer synthesized from what it retrieved, then links to the pages that support each claim. The citation follows the claim. The page that states the price supports the price sentence; the page that states the warranty supports the warranty sentence. A competitor with a thinner site and one plainly stated fact takes the citation for that fact from a stronger site that implied it or buried it. This is why the arithmetic of citations is the arithmetic of footprint: a November 2026 benchmark of 136 sites found AI Overviews citing a near constant share of each site's ranking keywords, between 9.5% and 12.8% at every size, while the counts rose with the footprint itself. Grow the number of real buyer questions your pages genuinely answer, state the facts on those pages plainly and early, and keep the same facts identical on your site, your Business Profile, and your listings, so the checking step finds no contradiction to settle against you.
 
+## Cited is not the same as shown
+
+Google's attribution and factuality documentation, updated on November 24, 2026, separates two events that most AI visibility reporting merges into one. The first event is support. The answer is grounded in retrieved pages, and a page whose facts hold up a sentence in that answer is a supporting source for the claim, whether or not a reader ever sees its name. The second event is display. Google chooses which supporting pages also appear as visible links, and its stated considerations for that choice include the relevance of the page, its quality, the layout of the answer, and the diversity of the sources already shown. Support is earned claim by claim, at the moment the answer is built. Display is a separate decision made afterward, under space constraints, and no supporting page is guaranteed a visible link.
+
+The consequence lands in the reporting. A tool that counts visible links understates the pages doing the supporting work underneath an answer. A tool that counts supporting sources overstates what a reader could actually click. When I report AI visibility I keep the two counts apart and say which one a number describes, because an owner deciding where to spend money deserves to know whether the gap sits in the evidence under the answer or in the links on its surface. A business can be cited constantly and displayed rarely, and the repair for that condition is different from the repair for a business no answer uses at all.
+
 ## The order I check them in
 1. **The setting.** Search Console, Settings, Search generative AI, read for every property in use. One minute, and it is either the whole problem or ruled out.
 2. **The index.** The [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) and URL Inspection on the homepage and the money pages, with every exclusion named before anything is fixed.
@@ -46,7 +52,7 @@ No. Google states the control is not used as a ranking or inclusion signal for o
 
 ### I set Include. When will I appear in AI Overviews?
 
-Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and corroboration over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.
+Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and [corroboration](https://christopherabraham.com/guides/glossary/#corroboration) over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.
 
 ### Does an llms.txt file fix this?
 

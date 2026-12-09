@@ -1,10 +1,10 @@
 > When ChatGPT, Gemini, or Google's AI Overviews get your facts wrong, here is how to find where the error came from and publish corrections that get picked up.
 >
-> Source: https://christopherabraham.com/guides/correct-ai-answers/ · Updated 2026-10-06 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/correct-ai-answers/ · Updated 2026-12-08 · By Christopher Abraham
 
 # How to correct what AI search says about you
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
 
 Ask an AI assistant about yourself or your company and you'll often get a confident answer that's mostly right and partly invented. You can't edit the answer directly. You can change what the assistant reads, and that changes what it says.
 
@@ -21,7 +21,7 @@ Run the same handful of questions across ChatGPT, Perplexity, Gemini, Claude, Co
 
 ## Step 2: Trace each error to a source
 
-Most assistants now show citations. Follow them. For each wrong fact, sort it into one of three buckets:
+Most assistants now show citations. Follow them. A source can also support an answer without appearing among the links on display, so absence from the visible links does not prove an answer ignored it; [the distinction between supporting and displayed sources](https://christopherabraham.com/guides/missing-from-ai-overviews/) decides where a correction has to land. For each wrong fact, sort it into one of three buckets:
 1. **A real source says it.** Something on the web states the wrong fact. That source has to be fixed or outweighed.
 2. **A real source almost says it.** The source is right, but ambiguous, and the assistant misread it. "Salt Lake" without "Honolulu" next to it is an invitation to guess.
 3. **Nothing says it.** The assistant invented the detail to fill a gap. The fix is to fill the gap yourself.

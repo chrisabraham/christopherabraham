@@ -1,10 +1,10 @@
 > Plain-English definitions of SEO and AI search terms: AEO, GEO, canonical tags, crawl budget, entities, INP, IndexNow, llms.txt, soft 404s, and many more.
 >
-> Source: https://christopherabraham.com/guides/glossary/ · Updated 2026-12-03 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/glossary/ · Updated 2026-12-08 · By Christopher Abraham
 
 # Glossary of SEO and AI search terms
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 3, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
 
 The vocabulary of search and AI visibility, one or two sentences per term. Every entry carries an anchor, so a link can point straight at the definition you need. To find every page that discusses a term, use the [index](https://christopherabraham.com/site-index/).
 
@@ -79,6 +79,9 @@ A broad change Google makes to how it ranks everything, several times a year. Pa
 
 **Core Web Vitals**
 Three experience scores Google tracks, LCP, INP, and CLS, taken from Chrome users over a rolling four weeks.
+
+**Corroboration**
+Independent sources agreeing on the same fact. AI answers lean on it: a claim repeated by several unrelated pages is treated as settled, while a claim a business makes only about itself carries less weight.
 
 **Crawl budget**
 The practical ceiling on how much of a site a search engine will fetch in a given stretch of time. A concern for very large sites and those spawning endless URL variants.

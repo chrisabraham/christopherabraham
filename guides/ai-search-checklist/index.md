@@ -1,10 +1,10 @@
 > A practical checklist for AI search: crawler access, server rendered content, entity schema, answer shaped pages, llms.txt, outside evidence, and measurement.
 >
-> Source: https://christopherabraham.com/guides/ai-search-checklist/ · Updated 2026-10-06 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/ai-search-checklist/ · Updated 2026-12-08 · By Christopher Abraham
 
 # The AI search readiness checklist
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
 
 [AI assistants](https://gerriscorp.com/guides/ai-assistants/) answer questions by retrieving pages, reading them quickly, and quoting what's clear. This checklist covers what has to be true for your site to be retrieved, understood, and cited. Work through it in order; the early items block everything after them.
 
@@ -52,7 +52,7 @@ Googlebot renders JavaScript. Most AI crawlers don't. If the answer isn't in the
 
 ## 7. Are you measuring it?
 - A fixed set of 20 to 50 prompts your buyers would ask, run across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/).
-- The same prompts repeated monthly. Answers vary, so trends matter more than any single answer.
+- The same prompts repeated monthly. Answers vary, so trends matter more than any single answer; my [FAQ](https://christopherabraham.com/faq/) gives the benchmark figure for how much one panel can disagree with itself.
 - For each run: whether you appear, how you're described, whether facts are correct, and which sources are cited.
 - AI assistant referrals segmented in GA4, using referrers such as chatgpt.com, perplexity.ai, gemini.google.com, and copilot.microsoft.com.
 

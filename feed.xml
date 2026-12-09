@@ -5,8 +5,532 @@
   <link href="https://christopherabraham.com/feed.xml" rel="self"/>
   <link href="https://christopherabraham.com/guides/"/>
   <id>https://christopherabraham.com/guides/</id>
-  <updated>2026-12-03T12:00:00Z</updated>
+  <updated>2026-12-08T12:00:00Z</updated>
   <author><name>Christopher Abraham</name><uri>https://christopherabraham.com/about/</uri></author>
+  <entry>
+    <title>Why your website is missing from Google AI Overviews</title>
+    <link href="https://christopherabraham.com/guides/missing-from-ai-overviews/"/>
+    <id>https://christopherabraham.com/guides/missing-from-ai-overviews/</id>
+    <published>2026-11-29T12:00:00Z</published>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary>A site can rank well and still never appear in Google AI Overviews. I check three gates in order: a Search Console setting, the index, and the page itself.</summary>
+    <content type="html">&lt;h1&gt;Why your website is missing from Google AI Overviews&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-11-29"&gt;November 29, 2026&lt;/time&gt; · Updated &lt;time datetime="2026-12-08"&gt;December 8, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;Your site ranks. Your pages get traffic. Then a buyer asks Google a question in your market, an AI Overview answers it, and your business is not among the sources, while competitors with weaker sites are. Nothing looks broken, because the failure usually is not in your content at all. It is at one of three gates that stand in front of the answer, and I check them in a fixed order.&lt;/p&gt;
+
+&lt;h2&gt;The first gate: a setting most owners have never opened&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://gerriscorp.com/services/search-console/"&gt;Search Console&lt;/a&gt; holds a setting called Search generative AI. It manages whether content from your site is used for grounding or displayed, links included, in generative AI features on Google Search and Discover, such as AI Overviews and AI Mode. The choices are Include, the default, and an exclusion that removes your links and content from those features. It does not touch your ordinary rankings, and it is not used as a ranking signal for the rest of Search. A site set to Exclude keeps every blue link it has earned and earns no AI citations at all, and no standard report announces the difference.&lt;/p&gt;
+&lt;p&gt;The setting reached every website worldwide on August 31, 2026, after a first rollout in the United Kingdom. It arrived inside Settings, a screen most owners open once, at verification, and never again. I learned that this setting existed on the morning of November 29, 2026, and I work in Search Console every day. If it hid from me, it can hide from anyone. The check takes a minute: select the property, open Settings, open Search generative AI, and read what it says. Do it for the domain property if you have one, and for every URL prefix property in real use, because a sub property can inherit the choice from its parent and the screen may be reporting a decision made one level up. A full walkthrough, with the inheritance cases, is published free on my practice site: &lt;a href="https://gerris.ai/guides/search-generative-ai-setting/"&gt;the Search generative AI setting, step by step&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;The second gate: the index&lt;/h2&gt;
+&lt;p&gt;Google states the eligibility rule flatly: only pages that are indexed and eligible to be shown in Search with a snippet can be shown as supporting links in &lt;a href="https://gerris.ai/guides/google-ai-overviews-sources/"&gt;AI Overviews&lt;/a&gt; or AI Mode. A page outside the index is not a candidate, whatever it says. The two failure states I meet most are crawled, currently &lt;a href="https://christopherabraham.com/services/indexing/"&gt;not indexed&lt;/a&gt;, where Google read the page and declined to store it, and discovered, currently not indexed, where the crawl has not yet been spent. Each has a cause, and the cause is the repair: crawl budget spent on junk URLs, canonical signals that contradict each other, a sitemap advertising pages the site itself disowns, thin templated duplicates competing with the real page. My &lt;a href="https://christopherabraham.com/guides/page-indexing-report/"&gt;page indexing report guide&lt;/a&gt; covers how to read the evidence. Until the money pages are verifiably in the index, every later step in this guide is premature.&lt;/p&gt;
+
+&lt;h2&gt;The third gate: the page's own snippet settings&lt;/h2&gt;
+&lt;p&gt;A page can be indexed, ranking, and still disqualified by its own tags. The robots meta directives nosnippet and max-snippet, and the data-nosnippet attribute on a passage, govern how much of your text may appear in Search results, AI Overviews and AI Mode included, and Google adds that nosnippet and max-snippet can also keep content from being used as a direct input to the AI features. Set deliberately, that is a surgical tool: a price under negotiation stays out of answers while the page stays in. Left on by accident, it is a silent disqualification, and accidents are the norm. Themes ship with it. Plugins set it. A staging migration carries it live, usually onto the money pages, because those are the pages themes and plugins touch most. I extract the robots directives and the X-Robots-Tag headers from every money page and compare them against what the owner intended. The gap between the two is where citations quietly die.&lt;/p&gt;
+
+&lt;h2&gt;After the gates: ranking and corroboration&lt;/h2&gt;
+&lt;p&gt;Passing the gates makes a page eligible. It does not cite it. Google's own description of the pipeline runs in this order: the ranked results for the question, then related searches the model runs itself to cover the other parts of the question, then an answer synthesized from what it retrieved, then links to the pages that support each claim. The citation follows the claim. The page that states the price supports the price sentence; the page that states the warranty supports the warranty sentence. A competitor with a thinner site and one plainly stated fact takes the citation for that fact from a stronger site that implied it or buried it. This is why the arithmetic of citations is the arithmetic of footprint: a November 2026 benchmark of 136 sites found AI Overviews citing a near constant share of each site's ranking keywords, between 9.5% and 12.8% at every size, while the counts rose with the footprint itself. Grow the number of real buyer questions your pages genuinely answer, state the facts on those pages plainly and early, and keep the same facts identical on your site, your Business Profile, and your listings, so the checking step finds no contradiction to settle against you.&lt;/p&gt;
+
+&lt;h2&gt;Cited is not the same as shown&lt;/h2&gt;
+&lt;p&gt;Google's attribution and factuality documentation, updated on November 24, 2026, separates two events that most AI visibility reporting merges into one. The first event is support. The answer is grounded in retrieved pages, and a page whose facts hold up a sentence in that answer is a supporting source for the claim, whether or not a reader ever sees its name. The second event is display. Google chooses which supporting pages also appear as visible links, and its stated considerations for that choice include the relevance of the page, its quality, the layout of the answer, and the diversity of the sources already shown. Support is earned claim by claim, at the moment the answer is built. Display is a separate decision made afterward, under space constraints, and no supporting page is guaranteed a visible link.&lt;/p&gt;
+&lt;p&gt;The consequence lands in the reporting. A tool that counts visible links understates the pages doing the supporting work underneath an answer. A tool that counts supporting sources overstates what a reader could actually click. When I report AI visibility I keep the two counts apart and say which one a number describes, because an owner deciding where to spend money deserves to know whether the gap sits in the evidence under the answer or in the links on its surface. A business can be cited constantly and displayed rarely, and the repair for that condition is different from the repair for a business no answer uses at all.&lt;/p&gt;
+
+&lt;h2&gt;The order I check them in&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;The setting.&lt;/strong&gt; Search Console, Settings, Search generative AI, read for every property in use. One minute, and it is either the whole problem or ruled out.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The index.&lt;/strong&gt; The &lt;a href="https://christopherabraham.com/guides/page-indexing-report/"&gt;Page indexing report&lt;/a&gt; and URL Inspection on the homepage and the money pages, with every exclusion named before anything is fixed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The snippet posture.&lt;/strong&gt; Every robots directive and header on the money pages, against the owner's intent.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The record.&lt;/strong&gt; Only then the content work: the questions the pages answer, the facts they state, and whether your site, profile, and listings tell one story.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;That order is the front half of my &lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI Visibility Audit&lt;/a&gt;, which runs it alongside the 24 buyer questions and the source comparison for $750 fixed. Owners who would rather run the order themselves have everything they need on this page and in the walkthrough it links to. The gates are not a secret. They are just unmarked, and unmarked is not the same as hidden once somebody points.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Questions I get asked about this&lt;/h2&gt;
+&lt;h3&gt;My rankings are fine. Can this still be a settings problem?&lt;/h3&gt;
+&lt;p&gt;Yes, and that is the usual shape of it. The Search generative AI exclusion and a stray nosnippet both leave ordinary rankings untouched while removing the page from the AI features. Healthy blue links and total AI absence is a settings signature, not a content signature.&lt;/p&gt;
+&lt;h3&gt;Does the Search generative AI setting affect my normal Google rankings?&lt;/h3&gt;
+&lt;p&gt;No. Google states the control is not used as a ranking or inclusion signal for other parts of Search. It governs grounding and display inside the generative AI features only, and it does not govern model training either. Training is the Google-Extended token in robots.txt, a different switch for a different use.&lt;/p&gt;
+&lt;h3&gt;I set Include. When will I appear in AI Overviews?&lt;/h3&gt;
+&lt;p&gt;Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and &lt;a href="https://christopherabraham.com/guides/glossary/#corroboration"&gt;corroboration&lt;/a&gt; over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.&lt;/p&gt;
+&lt;h3&gt;Does an llms.txt file fix this?&lt;/h3&gt;
+&lt;p&gt;No. Google has stated in writing that Google Search does not use llms.txt. The file has real readers among the other assistants and agents, and I keep one on my own sites, but it opens none of the three gates. My &lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;llms.txt guide&lt;/a&gt; gives the file its honest scope.&lt;/p&gt;
+&lt;/section&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/search-generative-ai-setting-check/"&gt;The Search Generative AI setting, checked property by property&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/schema/"&gt;Schema markup and entity SEO&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"&gt;Google Search Central: Attribution and factuality in Search generative AI features&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls"&gt;Google Search Central: Control how your content is used for generative AI at Google&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content>
+  </entry>
+  <entry>
+    <title>Glossary of SEO and AI search terms</title>
+    <link href="https://christopherabraham.com/guides/glossary/"/>
+    <id>https://christopherabraham.com/guides/glossary/</id>
+    <published>2026-10-06T12:00:00Z</published>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary>Plain-English definitions of SEO and AI search terms: AEO, GEO, canonical tags, crawl budget, entities, INP, IndexNow, llms.txt, soft 404s, and many more.</summary>
+    <content type="html">&lt;h1&gt;Glossary of SEO and AI search terms&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-06"&gt;October 6, 2026&lt;/time&gt; · Updated &lt;time datetime="2026-12-08"&gt;December 8, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;The vocabulary of search and AI visibility, one or two sentences per term. Every entry carries an anchor, so a link can point straight at the definition you need. To find every page that discusses a term, use the &lt;a href="https://christopherabraham.com/site-index/"&gt;index&lt;/a&gt;.&lt;/p&gt;
+
+&lt;dl class="glossary"&gt;
+  &lt;dt id="three-oh-one"&gt;301 redirect&lt;/dt&gt;
+  &lt;dd&gt;A permanent forwarding instruction from an old address to a new one, which passes nearly all of the old page's ranking signals along.&lt;/dd&gt;
+  &lt;dt id="aeo"&gt;AEO (&lt;a href="https://gerris.ai/guides/what-is-answer-engine-optimization/"&gt;answer engine optimization&lt;/a&gt;)&lt;/dt&gt;
+  &lt;dd&gt;Shaping pages so that systems which reply with an answer rather than a list of links, from featured snippets to voice assistants to chatbots, can lift a passage and credit it.&lt;/dd&gt;
+  &lt;dt id="agentic-browser"&gt;Agentic browser&lt;/dt&gt;
+  &lt;dd&gt;A web browser with an AI assistant built in that can carry out multi-step tasks on a user's behalf, such as comparing products or filling a cart. ChatGPT Atlas and Perplexity Comet are examples. They read pages the way a careful screen reader does, so clean HTML and real buttons matter. See &lt;a href="https://christopherabraham.com/guides/agentic-checkout/"&gt;selling inside AI assistants&lt;/a&gt;.&lt;/dd&gt;
+    &lt;dt id="ai-citation"&gt;AI citation&lt;/dt&gt;
+  &lt;dd&gt;A link or named source an AI answer attaches to a claim it makes. Citations are the visible half of AI visibility; the other half is being named without a link. Method in &lt;a href="https://christopherabraham.com/guides/correct-ai-answers/"&gt;correcting AI answers&lt;/a&gt;.&lt;/dd&gt;
+&lt;dt id="ai-overviews"&gt;AI Overviews&lt;/dt&gt;
+  &lt;dd&gt;The generated summaries Google places on many results pages, citing the sites they borrowed from. AI Mode extends the idea into a back-and-forth conversation.&lt;/dd&gt;
+  &lt;dt id="ai-share-of-voice"&gt;AI share of voice&lt;/dt&gt;
+  &lt;dd&gt;The share of relevant buyer questions where an AI assistant names your brand, measured against the competitors it names instead, tracked with the same question set every month. Method in &lt;a href="https://christopherabraham.com/guides/ai-share-of-voice/"&gt;measuring share of voice in AI answers&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="aio"&gt;AIO (AI optimization)&lt;/dt&gt;
+  &lt;dd&gt;A label with two meanings in circulation: some use it for all work on AI visibility, others for winning citations in Google's AI Overviews specifically. Ask anyone who sells it which one they mean.&lt;/dd&gt;
+  &lt;dt id="alt-text"&gt;Alt text&lt;/dt&gt;
+  &lt;dd&gt;Words attached to an image in the markup that describe it for people using screen readers and give crawlers a clue about the picture's subject.&lt;/dd&gt;
+  &lt;dt id="anchor-text"&gt;Anchor text&lt;/dt&gt;
+  &lt;dd&gt;The visible, clickable wording of a hyperlink. When it names the destination's topic, both readers and crawlers know what they'll find.&lt;/dd&gt;
+    &lt;dt id="answer-engine"&gt;Answer engine&lt;/dt&gt;
+  &lt;dd&gt;A search system that replies with a finished answer instead of a list of pages: Google AI Overviews, ChatGPT search, Perplexity, and voice assistants. AEO is the work of being quoted by one.&lt;/dd&gt;
+&lt;dt id="apo"&gt;APO (Automatic Platform Optimization)&lt;/dt&gt;
+  &lt;dd&gt;Cloudflare's WordPress feature that stores complete pages at the edge so even the first byte arrives quickly. Included with Cloudflare's Pro plan and above, or $5 a month on the free plan, per Cloudflare's pricing.&lt;/dd&gt;
+  &lt;dt id="astroturfing"&gt;Astroturfing&lt;/dt&gt;
+  &lt;dd&gt;Posting praise for a product while pretending to be an ordinary customer, often from new or borrowed accounts. Reddit moderators remove it on sight; see &lt;a href="https://christopherabraham.com/guides/reddit-ai-answers/"&gt;Reddit and AI answers&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="bing-webmaster-tools"&gt;Bing Webmaster Tools&lt;/dt&gt;
+  &lt;dd&gt;Microsoft's no-cost dashboard for owners, covering crawl, index, and keyword data from Bing, whose index also supplies Copilot and several other assistants.&lt;/dd&gt;
+    &lt;dt id="blogger-outreach"&gt;Blogger outreach&lt;/dt&gt;
+  &lt;dd&gt;Writing to the people who run blogs and newsletters in a market, one at a time, with something their readers can use. The term survives from the years when blogs were the whole independent web; the work is now called digital PR as often as not.&lt;/dd&gt;
+  &lt;dt id="brand-mention"&gt;Brand mention&lt;/dt&gt;
+  &lt;dd&gt;A naming of a company or person on a page, with or without a link. Search engines and AI models count mentions as evidence a brand exists and matters in its market, linked or not.&lt;/dd&gt;
+  &lt;dt id="brand-serp"&gt;Brand SERP&lt;/dt&gt;
+  &lt;dd&gt;The results page for a search on a company or person's own name: the site, profiles, reviews, news, and knowledge panel a buyer sees before deciding. It is the one results page a business can largely arrange for itself.&lt;/dd&gt;
+&lt;dt id="canonical"&gt;Canonical tag&lt;/dt&gt;
+  &lt;dd&gt;A line in a page's head nominating which address should represent a set of duplicate or close copies. Google weighs it heavily but may overrule it.&lt;/dd&gt;
+  &lt;dt id="cdn"&gt;CDN (content delivery network)&lt;/dt&gt;
+  &lt;dd&gt;A network of servers spread around the world that keeps copies of a site's files and hands them to each visitor from somewhere nearby.&lt;/dd&gt;
+  &lt;dt id="client-side-rendering"&gt;Client-side rendering (CSR)&lt;/dt&gt;
+  &lt;dd&gt;Building a page in the visitor's browser with JavaScript, so the HTML the server sends starts nearly empty. Crawlers that skip scripts see little or nothing. See &lt;a href="https://christopherabraham.com/guides/ai-built-websites/"&gt;SEO for AI-built websites&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="cls"&gt;CLS (Cumulative Layout Shift)&lt;/dt&gt;
+  &lt;dd&gt;The Core Web Vital that scores how far things jump around on screen during loading. Aim for 0.1 or lower.&lt;/dd&gt;
+  &lt;dt id="collaborator-account"&gt;Collaborator account&lt;/dt&gt;
+  &lt;dd&gt;Shopify's door for outside help: a partner reaches only the admin sections the merchant approves, without taking a staff seat. A request code keeps strangers from asking. See &lt;a href="https://christopherabraham.com/guides/give-seo-access/"&gt;Give your SEO access&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="comparison-cohort"&gt;Comparison cohort&lt;/dt&gt;
+  &lt;dd&gt;A fixed group of pages evaluated across reporting periods so changes in the page inventory can be distinguished from changes in performance. See &lt;a href="https://christopherabraham.com/guides/search-console-comparisons/"&gt;Search Console comparisons&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="core-update"&gt;Core update&lt;/dt&gt;
+  &lt;dd&gt;A broad change Google makes to how it ranks everything, several times a year. Pages can rise or fall without anything being wrong with them; Google lists each one on its Search Status Dashboard.&lt;/dd&gt;
+  &lt;dt id="core-web-vitals"&gt;Core Web Vitals&lt;/dt&gt;
+  &lt;dd&gt;Three experience scores Google tracks, LCP, INP, and CLS, taken from Chrome users over a rolling four weeks.&lt;/dd&gt;
+  &lt;dt id="corroboration"&gt;Corroboration&lt;/dt&gt;
+  &lt;dd&gt;Independent sources agreeing on the same fact. AI answers lean on it: a claim repeated by several unrelated pages is treated as settled, while a claim a business makes only about itself carries less weight.&lt;/dd&gt;
+  &lt;dt id="crawl-budget"&gt;Crawl budget&lt;/dt&gt;
+  &lt;dd&gt;The practical ceiling on how much of a site a search engine will fetch in a given stretch of time. A concern for very large sites and those spawning endless URL variants.&lt;/dd&gt;
+  &lt;dt id="crawler"&gt;Crawler&lt;/dt&gt;
+  &lt;dd&gt;Software that requests pages on its own to read them, such as Googlebot, Bingbot, GPTBot, or ClaudeBot. People also say bot or spider.&lt;/dd&gt;
+  &lt;dt id="custom-extraction"&gt;Custom extraction&lt;/dt&gt;
+  &lt;dd&gt;A crawler feature that pulls a chosen piece of every page, by XPath, CSS selector, or regex, into a column, so one crawl can audit headings, schema types, or tracking codes sitewide. Recipes are in &lt;a href="https://christopherabraham.com/guides/custom-extraction/"&gt;custom extraction&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="delegated-owner"&gt;Delegated owner&lt;/dt&gt;
+  &lt;dd&gt;A Search Console owner added by another owner rather than by placing a verification token on the site. Same powers as a verified owner, and the access ends the moment an owner removes it. See &lt;a href="https://christopherabraham.com/guides/give-seo-access/"&gt;Give your SEO access&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="digital-pr"&gt;Digital PR&lt;/dt&gt;
+  &lt;dd&gt;Earning coverage and mentions on other people's sites, newsletters, and shows by giving writers something worth using. The sentences those mentions contain now feed AI answers; see &lt;a href="https://christopherabraham.com/guides/earned-mentions/"&gt;digital PR for AI search&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="e-e-a-t"&gt;E-E-A-T&lt;/dt&gt;
+  &lt;dd&gt;Experience, expertise, authoritativeness, and trustworthiness: the qualities Google's quality raters look for in a page and its author, with trust counted as the most important.&lt;/dd&gt;
+  &lt;dt id="earned-media"&gt;Earned media&lt;/dt&gt;
+  &lt;dd&gt;Coverage a business didn't pay for and doesn't control: a reporter's article, a reviewer's post, a mention in someone else's newsletter.&lt;/dd&gt;
+  &lt;dt id="entity"&gt;Entity&lt;/dt&gt;
+  &lt;dd&gt;A single real-world thing, whether a company, person, place, or product, that search engines and AI models recognize as one concept however a page happens to phrase its name.&lt;/dd&gt;
+  &lt;dt id="faceted-navigation"&gt;&lt;a href="https://gerriscorp.com/guides/faceted-navigation/"&gt;Faceted navigation&lt;/a&gt;&lt;/dt&gt;
+  &lt;dd&gt;Category filters for attributes like color, size, or price. Left open to crawlers, the combinations can balloon into millions of addresses.&lt;/dd&gt;
+  &lt;dt id="field-data"&gt;Field data&lt;/dt&gt;
+  &lt;dd&gt;Speed and responsiveness figures gathered from actual visits, as opposed to one synthetic test run on a single machine.&lt;/dd&gt;
+  &lt;dt id="free-listings"&gt;Free listings&lt;/dt&gt;
+  &lt;dd&gt;Unpaid product results Google shows across Shopping, Search, Images, Lens, and Maps, fed by a store's Merchant Center data. See &lt;a href="https://christopherabraham.com/guides/merchant-center-free-listings/"&gt;Merchant Center free listings&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="geo"&gt;GEO (&lt;a href="https://gerris.ai/guides/what-is-generative-engine-optimization/"&gt;generative engine optimization&lt;/a&gt;)&lt;/dt&gt;
+  &lt;dd&gt;Work aimed at how generative AI tools portray and cite a company or a page. The name comes from a 2023 research paper of the same title by Pranjal Aggarwal and colleagues, presented at KDD 2024. In practice it overlaps almost entirely with AEO and AI SEO.&lt;/dd&gt;
+  &lt;dt id="google-business-profile"&gt;&lt;a href="https://gerriscorp.com/services/google-business-profile/"&gt;Google Business Profile&lt;/a&gt;&lt;/dt&gt;
+  &lt;dd&gt;The free Google listing that puts a business on Maps and in local results, carrying its hours, categories, photos, and reviews.&lt;/dd&gt;
+  &lt;dt id="google-extended"&gt;Google-Extended&lt;/dt&gt;
+  &lt;dd&gt;A robots.txt token that tells Google whether content it crawls may be used to train Gemini models and to ground their answers. Google states that it has no effect on inclusion or ranking in Google Search.&lt;/dd&gt;
+  &lt;dt id="gptbot"&gt;GPTBot&lt;/dt&gt;
+  &lt;dd&gt;OpenAI's crawler for collecting training data. Blocking it doesn't block OAI-SearchBot, which feeds ChatGPT search, because OpenAI treats each of its bots separately. See &lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;the AI search readiness checklist&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="grounding"&gt;Grounding&lt;/dt&gt;
+  &lt;dd&gt;Tying an AI model's answer to sources it retrieves at the moment of the question, instead of relying only on what it learned in training. Pages that get retrieved and quoted during grounding are the ones that earn citations.&lt;/dd&gt;
+  &lt;dt id="gtin"&gt;GTIN (Global Trade Item Number)&lt;/dt&gt;
+  &lt;dd&gt;The barcode number a manufacturer assigns to a product, such as a UPC or EAN. Resellers put it in their product feed; makers of their own goods mark it as not applicable.&lt;/dd&gt;
+  &lt;dt id="hreflang"&gt;hreflang&lt;/dt&gt;
+  &lt;dd&gt;Markup that pairs each language or country edition of a page with the audience that should see it.&lt;/dd&gt;
+  &lt;dt id="hsts"&gt;HSTS&lt;/dt&gt;
+  &lt;dd&gt;A security header telling browsers to reach a site only over HTTPS for a set period, so no visit ever falls back to an unencrypted connection.&lt;/dd&gt;
+  &lt;dt id="hybrid-business"&gt;Hybrid business&lt;/dt&gt;
+  &lt;dd&gt;A business that both receives customers at a posted address and travels to them, such as a tile showroom with installation crews. Its profile shows the address and a service area. See &lt;a href="https://christopherabraham.com/guides/service-area-business/"&gt;service-area businesses&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="index"&gt;Index&lt;/dt&gt;
+  &lt;dd&gt;The store of pages a search engine considers eligible for results. Nothing ranks until it's in there.&lt;/dd&gt;
+  &lt;dt id="indexnow"&gt;IndexNow&lt;/dt&gt;
+  &lt;dd&gt;A shared ping system: when a page appears, changes, or disappears, the site tells Bing, Yandex, and other members right away instead of waiting for a recrawl.&lt;/dd&gt;
+  &lt;dt id="inp"&gt;INP (Interaction to Next Paint)&lt;/dt&gt;
+  &lt;dd&gt;The Core Web Vital that times the gap between a tap, click, or keystroke and the screen's visible response. Aim for 200 ms or lower.&lt;/dd&gt;
+  &lt;dt id="json-ld"&gt;JSON-LD&lt;/dt&gt;
+  &lt;dd&gt;Google's preferred way to write structured data: a JSON object inside its own script element, kept apart from what visitors see.&lt;/dd&gt;
+    &lt;dt id="knowledge-panel"&gt;Knowledge panel&lt;/dt&gt;
+  &lt;dd&gt;The fact box Google shows beside results for a known person, company, or place, assembled from its knowledge graph and sources such as Wikipedia and Wikidata. Owners can claim a panel and propose corrections to it.&lt;/dd&gt;
+&lt;dt id="lcp"&gt;LCP (Largest Contentful Paint)&lt;/dt&gt;
+  &lt;dd&gt;The Core Web Vital that times how long the biggest image or text block in the opening view takes to finish drawing. Aim for 2.5 s or lower.&lt;/dd&gt;
+    &lt;dt id="link-earning"&gt;Link earning&lt;/dt&gt;
+  &lt;dd&gt;Winning links by publishing something worth citing, as opposed to buying placements or trading for them. Slower than buying, and the links it wins are the ones that survive spam updates.&lt;/dd&gt;
+&lt;dt id="llmo"&gt;LLMO (large language model optimization)&lt;/dt&gt;
+  &lt;dd&gt;Another name for shaping how large language models describe a brand: consistent facts, clear entities, and outside sources the models can trust. In practice it covers the same work as GEO and AEO.&lt;/dd&gt;
+  &lt;dt id="llms-txt"&gt;llms.txt&lt;/dt&gt;
+  &lt;dd&gt;A suggested standard: a Markdown summary kept at the top level of a domain, pointing language models to the pages most worth reading.&lt;/dd&gt;
+    &lt;dt id="manual-action"&gt;Manual action&lt;/dt&gt;
+  &lt;dd&gt;A penalty a Google reviewer applies by hand after reading a site, reported in Search Console with the reason and a reconsideration route. Different from an algorithmic drop, which arrives with no message and no appeal.&lt;/dd&gt;
+&lt;dt id="material-connection"&gt;Material connection&lt;/dt&gt;
+  &lt;dd&gt;The FTC's term for any tie between a brand and the person endorsing it, such as payment, free product, or employment. In the United States it has to be disclosed clearly wherever the endorsement appears.&lt;/dd&gt;
+  &lt;dt id="meta-description"&gt;Meta description&lt;/dt&gt;
+  &lt;dd&gt;The short summary written into a page's code that search engines often show beneath the title in results. It invites the click rather than setting the rank.&lt;/dd&gt;
+  &lt;dt id="near-duplicate"&gt;Near-duplicate&lt;/dt&gt;
+  &lt;dd&gt;Two pages whose text is almost, but not exactly, the same, such as product variants or city pages built from one template. Crawlers can flag them by similarity score; see &lt;a href="https://christopherabraham.com/guides/near-duplicates-and-h1s/"&gt;near duplicates and H1s&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="niche-edit"&gt;Niche edit&lt;/dt&gt;
+  &lt;dd&gt;A paid link inserted into an article that's already published and indexed, rather than a new article written for the purpose.&lt;/dd&gt;
+  &lt;dt id="noindex"&gt;noindex&lt;/dt&gt;
+  &lt;dd&gt;A directive, set in a meta tag or a response header, asking search engines to keep a page out of results.&lt;/dd&gt;
+    &lt;dt id="online-reputation-management"&gt;Online reputation management (ORM)&lt;/dt&gt;
+  &lt;dd&gt;The practice of shaping what searches and AI answers say about a person or company: accurate listings, answered reviews, earned coverage, and correction of false claims at their sources.&lt;/dd&gt;
+&lt;dt id="open-graph"&gt;Open Graph tags&lt;/dt&gt;
+  &lt;dd&gt;The og: meta tags in a page's head that set the headline, summary, and image Facebook, LinkedIn, Slack, and most messaging apps show when someone shares the link. See &lt;a href="https://christopherabraham.com/guides/social-share-cards/"&gt;social share cards&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="orange-cloud"&gt;Orange cloud&lt;/dt&gt;
+  &lt;dd&gt;Cloudflare's icon for a proxied DNS record, meaning visitors pass through Cloudflare's network, with its caching and protection, on the way to the site. A gray cloud means DNS only.&lt;/dd&gt;
+  &lt;dt id="orphan-page"&gt;Orphan page&lt;/dt&gt;
+  &lt;dd&gt;A page nothing else on the site links to. Only a sitemap entry or an outside link can lead anyone to it.&lt;/dd&gt;
+  &lt;dt id="permalink"&gt;Permalink&lt;/dt&gt;
+  &lt;dd&gt;The permanent address of a single post or page. In WordPress, the Permalinks settings screen decides its pattern; the post name pattern produces readable addresses.&lt;/dd&gt;
+  &lt;dt id="place-card"&gt;Place card&lt;/dt&gt;
+  &lt;dd&gt;Apple Maps' listing for a business: name, hours, phone, photos, and actions such as booking, managed through Apple's business tools. See &lt;a href="https://christopherabraham.com/guides/apple-and-bing-listings/"&gt;Apple and Bing listings&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="placed-article"&gt;Placed article&lt;/dt&gt;
+  &lt;dd&gt;An article published on another site through a paid arrangement, usually carrying a link back. Google expects the link to be marked rel="sponsored"; see &lt;a href="https://christopherabraham.com/guides/buying-backlinks/"&gt;why I turn down backlink work&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="prerendering"&gt;Prerendering&lt;/dt&gt;
+  &lt;dd&gt;Generating a finished HTML copy of a JavaScript page ahead of time and serving it to crawlers or visitors, so the content is readable without running scripts.&lt;/dd&gt;
+  &lt;dt id="primary-owner"&gt;Primary owner&lt;/dt&gt;
+  &lt;dd&gt;The single account on a Google Business Profile that can transfer the profile to someone else. It should belong to the business, never to a vendor. See &lt;a href="https://christopherabraham.com/guides/give-seo-access/"&gt;Give your SEO access&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="product-availability"&gt;Product availability&lt;/dt&gt;
+  &lt;dd&gt;The stock status a product page declares in its structured data and its Merchant Center feed, such as InStock, OutOfStock, BackOrder, or Discontinued. The value should match what the page tells shoppers. See &lt;a href="https://christopherabraham.com/guides/out-of-stock-products/"&gt;out-of-stock and discontinued product pages&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="pull-request"&gt;Pull request&lt;/dt&gt;
+  &lt;dd&gt;A proposed change to a code repository, shown line by line for review before it's merged. SEO fixes made this way are recorded, reviewable, and easy to undo; see &lt;a href="https://christopherabraham.com/guides/seo-in-your-repository/"&gt;SEO in your Git repository&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="query-fan-out"&gt;Query fan-out&lt;/dt&gt;
+  &lt;dd&gt;Google's name for how AI Mode answers a question: it splits the question into subtopics and runs many searches at once, then writes one answer from the results. A page can be cited for a subquestion the user never typed.&lt;/dd&gt;
+  &lt;dt id="reddit-answers"&gt;Reddit Answers&lt;/dt&gt;
+  &lt;dd&gt;Reddit's own AI search, launched in December 2024, which summarizes discussions from across the site in reply to a question.&lt;/dd&gt;
+  &lt;dt id="redirect-chain"&gt;Redirect chain&lt;/dt&gt;
+  &lt;dd&gt;Several redirects strung together before the visitor arrives. Every extra step costs time and can weaken the signals passed along.&lt;/dd&gt;
+  &lt;dt id="rel-sponsored"&gt;rel="sponsored"&lt;/dt&gt;
+  &lt;dd&gt;A link attribute that tells Google a link was paid for, so it passes no ranking credit. Google's spam policies ask for it on every paid or sponsored link.&lt;/dd&gt;
+  &lt;dt id="rendering"&gt;Rendering&lt;/dt&gt;
+  &lt;dd&gt;Running a page's scripts to produce what a browser finally shows. Anything that exists only after this step can escape crawlers that skip it.&lt;/dd&gt;
+  &lt;dt id="review-gating"&gt;Review gating&lt;/dt&gt;
+  &lt;dd&gt;Screening customers before asking for a public review, so only satisfied ones reach the review site. Google's policies forbid it, and the FTC warns it can mislead. See &lt;a href="https://christopherabraham.com/guides/ftc-review-rule/"&gt;the FTC review rule&lt;/a&gt;.&lt;/dd&gt;
+    &lt;dt id="review-management"&gt;Review management&lt;/dt&gt;
+  &lt;dd&gt;The standing work of asking every customer for a review, answering each one that arrives, and fixing the problems reviews report. Asking only happy customers is review gating, which Google and the FTC both prohibit.&lt;/dd&gt;
+&lt;dt id="rich-results"&gt;Rich results&lt;/dt&gt;
+  &lt;dd&gt;Search listings dressed up with extra details drawn from structured data, like star ratings, prices, or breadcrumb trails.&lt;/dd&gt;
+  &lt;dt id="robots-txt"&gt;robots.txt&lt;/dt&gt;
+  &lt;dd&gt;A plain text file at the top of a domain that tells bots which folders to stay out of. It governs fetching; keeping a page out of results takes noindex.&lt;/dd&gt;
+    &lt;dt id="sameas"&gt;sameAs&lt;/dt&gt;
+  &lt;dd&gt;A schema property that lists the official profiles and records for the entity a page describes, such as its LinkedIn company page or Wikidata entry. It is how a site tells search engines which accounts are really its own.&lt;/dd&gt;
+&lt;dt id="scaled-content-abuse"&gt;Scaled content abuse&lt;/dt&gt;
+  &lt;dd&gt;Google's spam policy against publishing many pages mainly to manipulate rankings, whether people, AI, or both produce them. The main target of Google's 2026 spam updates.&lt;/dd&gt;
+  &lt;dt id="schema"&gt;Schema markup&lt;/dt&gt;
+  &lt;dd&gt;Structured data written in the Schema.org vocabulary to spell out the people, organizations, places, and products on a page.&lt;/dd&gt;
+  &lt;dt id="search-console"&gt;Search Console&lt;/dt&gt;
+  &lt;dd&gt;Google's free owner dashboard: clicks and impressions, index status, Core Web Vitals, and alerts about problems it detects.&lt;/dd&gt;
+    &lt;dt id="search-generative-ai"&gt;Search Generative AI&lt;/dt&gt;
+  &lt;dd&gt;A Search Console setting that decides whether a property's data appears in Google's reporting for generative AI features. Owners choose Include or Exclude per property; the setting governs reporting, not whether the site can be cited.&lt;/dd&gt;
+  &lt;dt id="search-intent"&gt;Search intent&lt;/dt&gt;
+  &lt;dd&gt;What a searcher is trying to get done: learn something, reach a known site, compare sellers, or buy. A page that answers a different intent than the query carries rarely ranks for it, however well it is built.&lt;/dd&gt;
+  &lt;dt id="sentiment"&gt;Sentiment&lt;/dt&gt;
+  &lt;dd&gt;The tone of what is said about a brand, counted positive, negative, or neutral across reviews, coverage, and AI answers. AI systems absorb the sentiment of their sources, so a business described badly everywhere is described badly by the engines too.&lt;/dd&gt;
+  &lt;dt id="serp"&gt;SERP&lt;/dt&gt;
+  &lt;dd&gt;Search engine results page: the page a search returns, now a mixture of links, ads, maps, video, and generated answers. Position on it is counted from the top of everything, not only the blue links.&lt;/dd&gt;
+&lt;dt id="ssr"&gt;Server-side rendering (SSR)&lt;/dt&gt;
+  &lt;dd&gt;Assembling the complete HTML on the server so a crawler gets every word in the first response, no scripts required.&lt;/dd&gt;
+  &lt;dt id="service-area-business"&gt;Service-area business&lt;/dt&gt;
+  &lt;dd&gt;A business on Google that travels to its customers, such as a plumber or mobile groomer, and hides its street address from the public profile. It verifies by showing its tools, vehicle, and nearby street markers. See &lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;video verification&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="share-of-model"&gt;Share of model&lt;/dt&gt;
+  &lt;dd&gt;A newer name for AI share of voice: how often an AI assistant names your brand, compared with competitors, across a fixed set of questions. See &lt;a href="https://christopherabraham.com/guides/ai-share-of-voice/"&gt;measuring share of voice in AI answers&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="spa"&gt;Single page application (SPA)&lt;/dt&gt;
+  &lt;dd&gt;A website that loads one HTML shell and swaps content in with JavaScript as people click, instead of loading a new page for each address. Many AI app builders produce them.&lt;/dd&gt;
+  &lt;dt id="site-reputation-abuse"&gt;Site reputation abuse&lt;/dt&gt;
+  &lt;dd&gt;Placing a third party's low-value pages on a trusted site to borrow its standing in search, such as coupon or gambling sections rented out under a respected domain. Against Google's spam policies.&lt;/dd&gt;
+  &lt;dt id="soft-404"&gt;Soft 404&lt;/dt&gt;
+  &lt;dd&gt;A URL that answers with a success code yet shows an empty or not-found page. Google files it with the real 404s.&lt;/dd&gt;
+  &lt;dt id="spam-update"&gt;Spam update&lt;/dt&gt;
+  &lt;dd&gt;An improvement to the automated systems Google uses to detect pages that break its spam policies. Sites caught by one usually drop sharply and quickly.&lt;/dd&gt;
+    &lt;dt id="technical-seo"&gt;Technical SEO&lt;/dt&gt;
+  &lt;dd&gt;The engineering half of search work: crawling, indexation, rendering, site speed, structured data, and the repair of anything that stops a sound page from being found. It decides whether content gets its chance to rank.&lt;/dd&gt;
+&lt;dt id="title-tag"&gt;Title tag&lt;/dt&gt;
+  &lt;dd&gt;The headline written into a page's code that search engines usually show as the clickable link in results and browsers show on the tab.&lt;/dd&gt;
+  &lt;dt id="topic-cluster"&gt;Topic cluster&lt;/dt&gt;
+  &lt;dd&gt;One hub page that defines a subject, plus a set of pages that each answer a single buyer question in full, all linked together. See &lt;a href="https://christopherabraham.com/guides/topic-clusters/"&gt;topic clusters for AI search&lt;/a&gt;.&lt;/dd&gt;
+    &lt;dt id="topical-authority"&gt;Topical authority&lt;/dt&gt;
+  &lt;dd&gt;The standing a site builds by covering one subject completely and accurately over time. Engines infer it from depth and consistency; a topic cluster is the usual way of showing it on purpose.&lt;/dd&gt;
+&lt;dt id="vibe-coding"&gt;Vibe coding&lt;/dt&gt;
+  &lt;dd&gt;Building software by describing what you want to an AI tool and accepting what it writes, with little reading of the code itself. Andrej Karpathy coined the phrase in February 2025.&lt;/dd&gt;
+  &lt;dt id="video-verification"&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Video verification&lt;/a&gt;&lt;/dt&gt;
+  &lt;dd&gt;Google's way of confirming a Business Profile from a single unedited phone recording of at least 30 seconds that shows the location, the business, and proof the owner runs it. Explained in &lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;my video verification guide&lt;/a&gt;.&lt;/dd&gt;
+  &lt;dt id="white-label"&gt;White label&lt;/dt&gt;
+  &lt;dd&gt;A service delivered under someone else's brand: an agency resells the work, and its client never sees the vendor's name.&lt;/dd&gt;
+    &lt;dt id="wikidata"&gt;Wikidata&lt;/dt&gt;
+  &lt;dd&gt;The free structured database behind Wikipedia, holding one record per entity with its names, dates, places, and identifiers. Google's knowledge graph reads it, so an accurate Wikidata record supports an accurate knowledge panel.&lt;/dd&gt;
+  &lt;dt id="wikipedia"&gt;Wikipedia&lt;/dt&gt;
+  &lt;dd&gt;The volunteer-written encyclopedia whose articles feed search knowledge panels and AI training data alike. A business cannot write its own article, and paid editing without disclosure breaks the site's rules; factual errors can be raised on the article's talk page.&lt;/dd&gt;
+&lt;dt id="xml-sitemap"&gt;XML sitemap&lt;/dt&gt;
+  &lt;dd&gt;A machine-readable list of the addresses a site wants crawled, often with the date each last changed.&lt;/dd&gt;
+  &lt;dt id="zero-click-search"&gt;Zero-click search&lt;/dt&gt;
+  &lt;dd&gt;A search that ends on the results page or inside an AI answer without a visit to any website. Rankings and mentions can rise while clicks fall, which is why I report both.&lt;/dd&gt;
+&lt;/dl&gt;
+
+&lt;p&gt;These terms are used throughout the &lt;a href="https://christopherabraham.com/guides/"&gt;guides&lt;/a&gt; and &lt;a href="https://christopherabraham.com/services/"&gt;services&lt;/a&gt; pages.&lt;/p&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content>
+  </entry>
+  <entry>
+    <title>How to correct what AI search says about you</title>
+    <link href="https://christopherabraham.com/guides/correct-ai-answers/"/>
+    <id>https://christopherabraham.com/guides/correct-ai-answers/</id>
+    <published>2026-10-06T12:00:00Z</published>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary>When ChatGPT, Gemini, or Google's AI Overviews get your facts wrong, here is how to find where the error came from and publish corrections that get picked up.</summary>
+    <content type="html">&lt;h1&gt;How to correct what AI search says about you&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-06"&gt;October 6, 2026&lt;/time&gt; · Updated &lt;time datetime="2026-12-08"&gt;December 8, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;Ask an AI assistant about yourself or your company and you'll often get a confident answer that's mostly right and partly invented. You can't edit the answer directly. You can change what the assistant reads, and that changes what it says.&lt;/p&gt;
+
+&lt;h2&gt;Why the errors happen&lt;/h2&gt;
+&lt;p&gt;AI answers are stitched together from whatever the system retrieves plus whatever it absorbed in training. Three failure patterns cause most of the mistakes I see:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Name collisions.&lt;/strong&gt; Two people or companies share a name, and the assistant blends them. A search for one marketing consultant can pull in a theatre director and an ad-network salesperson with the same name.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Gap filling.&lt;/strong&gt; When sources are thin, the model fills holes with plausible details. A neighborhood called Salt Lake in Honolulu becomes Salt Lake City, Utah, because the city is the more common phrase.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Stale sources.&lt;/strong&gt; An old bio, an expired company page, or a ten-year-old article outranks the current truth because nothing newer says otherwise.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Step 1: Collect the errors properly&lt;/h2&gt;
+&lt;p&gt;Run the same handful of questions across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google with &lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;AI Overviews&lt;/a&gt; and AI Mode. Ask the plain questions a stranger would ask: who is this, what do they do, where are they based, what have they done. Save each answer with the date and the sources it cites. Run the set two or three times, because answers vary between runs, and an error that shows up every time matters more than a one-off.&lt;/p&gt;
+
+&lt;h2&gt;Step 2: Trace each error to a source&lt;/h2&gt;
+&lt;p&gt;Most assistants now show citations. Follow them. A source can also support an answer without appearing among the links on display, so absence from the visible links does not prove an answer ignored it; &lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;the distinction between supporting and displayed sources&lt;/a&gt; decides where a correction has to land. For each wrong fact, sort it into one of three buckets:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;A real source says it.&lt;/strong&gt; Something on the web states the wrong fact. That source has to be fixed or outweighed.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;A real source almost says it.&lt;/strong&gt; The source is right, but ambiguous, and the assistant misread it. "Salt Lake" without "Honolulu" next to it is an invitation to guess.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Nothing says it.&lt;/strong&gt; The assistant invented the detail to fill a gap. The fix is to fill the gap yourself.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;Step 3: Fix what you control first&lt;/h2&gt;
+&lt;p&gt;Your own pages carry the most weight, because they're the most authoritative source about you. On your &lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;About page&lt;/a&gt;:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;State the correct facts in plain sentences, with the specific words that remove ambiguity: the full place name, the full company name, the exact role.&lt;/li&gt;
+  &lt;li&gt;Where a mistake is common, correct it explicitly. A line like "Salt Lake, the Honolulu neighborhood, not the city in Utah" gives every crawler the correction in your own words.&lt;/li&gt;
+  &lt;li&gt;Add Person or Organization &lt;a href="https://gerris.ai/guides/schema-markup-for-ai-search/"&gt;structured data&lt;/a&gt; with your name, alternate names, job title, location, and links to your official profiles.&lt;/li&gt;
+  &lt;li&gt;Keep the page fast and in plain HTML, so crawlers that don't run JavaScript still read every word.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Step 4: Fix or outweigh other sources&lt;/h2&gt;
+&lt;p&gt;For wrong facts on sites you don't control:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Profiles you own:&lt;/strong&gt; update LinkedIn, Upwork, Crunchbase, author bios, speaker pages, and directory listings so they agree with each other.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Publications:&lt;/strong&gt; ask editors to correct factual errors. Most will fix a wrong title or location when you ask politely with evidence.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Sources you can't change:&lt;/strong&gt; publish newer, clearer material that states the correct fact, and earn links to it. Assistants weigh recent, consistent, well-linked sources over a single old page.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Step 5: Separate yourself from your namesakes&lt;/h2&gt;
+&lt;p&gt;If you share a name, make your distinguishing details unmissable: your field, your city, your middle name or initial, and the profiles that are yours. In structured data, use sameAs links to your own profiles and nothing else. Consistent pairing of your name with your field ("Christopher Abraham, SEO consultant") teaches the systems which person you are.&lt;/p&gt;
+
+&lt;h2&gt;Step 6: Use the feedback buttons, then wait&lt;/h2&gt;
+&lt;p&gt;Every major assistant has a thumbs-down or feedback option. Use it on wrong answers about you, with a short correction and a link to your source. It won't fix anything on its own, but it adds a signal. Then give it time. Retrieval-based answers can change within days of a crawl; facts baked into a model's training change only with the next model.&lt;/p&gt;
+
+&lt;h2&gt;Step 7: Re-run the questions monthly&lt;/h2&gt;
+&lt;p&gt;Keep the same question set and run it once a month. Track which errors disappear, which persist, and which new ones appear. Persistent errors usually point to a source you haven't found yet.&lt;/p&gt;
+
+&lt;h2&gt;What not to do&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Don't publish exaggerations to counter errors. The next assistant will repeat those too.&lt;/li&gt;
+  &lt;li&gt;Don't let unverified AI summaries back into your own bio. Check every detail against your own records before you publish it.&lt;/li&gt;
+  &lt;li&gt;Don't flood the web with thin pages repeating your name. A few strong, consistent sources beat dozens of weak ones.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;For businesses, the full approach is under &lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AI SEO, GEO, and AEO&lt;/a&gt;. For people, the companion guides are &lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;one person, two names&lt;/a&gt; and &lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;writing an About page AI trusts&lt;/a&gt;.&lt;/p&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on your name, your entity, and AI answers:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/"&gt;Claim and correct your Google knowledge panel&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;One person, two names: entity SEO for pen names and nicknames&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/third-party-proof/"&gt;Proving expertise with third-party sources&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;How to write an About page that search engines and AI trust&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content"&gt;Google Search Central: Creating helpful, reliable, people-first content&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://schema.org/Person"&gt;Schema.org: Person&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content>
+  </entry>
+  <entry>
+    <title>The AI search readiness checklist</title>
+    <link href="https://christopherabraham.com/guides/ai-search-checklist/"/>
+    <id>https://christopherabraham.com/guides/ai-search-checklist/</id>
+    <published>2026-10-06T12:00:00Z</published>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary>A practical checklist for AI search: crawler access, server rendered content, entity schema, answer shaped pages, llms.txt, outside evidence, and measurement.</summary>
+    <content type="html">&lt;h1&gt;The AI search readiness checklist&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-06"&gt;October 6, 2026&lt;/time&gt; · Updated &lt;time datetime="2026-12-08"&gt;December 8, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;&lt;a href="https://gerriscorp.com/guides/ai-assistants/"&gt;AI assistants&lt;/a&gt; answer questions by retrieving pages, reading them quickly, and quoting what's clear. This checklist covers what has to be true for your site to be retrieved, understood, and cited. Work through it in order; the early items block everything after them.&lt;/p&gt;
+
+&lt;h2&gt;1. Can AI crawlers reach you?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;robots.txt&lt;/strong&gt; allows the crawlers you want. The main ones: GPTBot and OAI-SearchBot (OpenAI), ClaudeBot and Claude-SearchBot (Anthropic), PerplexityBot, Google-Extended (Gemini training), Applebot-Extended, Bingbot (which also feeds Copilot), and CCBot (Common Crawl).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Your CDN and firewall&lt;/strong&gt; let them through. Cloudflare, Sucuri, and hosting firewalls can block &lt;a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/"&gt;AI crawlers&lt;/a&gt; by default, regardless of robots.txt. Check the setting and check the logs.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Pages respond quickly&lt;/strong&gt; and without errors. Retrieval systems working against a time limit skip slow pages.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Blocking AI crawlers is a legitimate business choice. Just make it deliberately, knowing that a blocked site can't be cited.&lt;/p&gt;
+
+&lt;h2&gt;2. Is your content in the HTML?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Fetch a key page with scripts turned off, or use "View source." Is the main text there?&lt;/li&gt;
+  &lt;li&gt;No important content hidden behind tabs, accordions, or "load more" buttons that require JavaScript to populate.&lt;/li&gt;
+  &lt;li&gt;Prices, specifications, hours, and addresses in text, not only in images or PDFs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Googlebot renders JavaScript. Most AI crawlers don't. If the answer isn't in the HTML, most assistants will never see it.&lt;/p&gt;
+
+&lt;h2&gt;3. Do machines know who you are?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Organization or LocalBusiness schema&lt;/strong&gt; on the home page, with your legal name, logo, address, phone, and founding date.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;sameAs links&lt;/strong&gt; from that schema to your official profiles: LinkedIn, Crunchbase, Wikipedia or Wikidata if you have them, and major directories.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Person schema&lt;/strong&gt; for founders and authors whose expertise matters.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;One description, everywhere.&lt;/strong&gt; The same name, the same one-sentence description, and the same facts on your site, your profiles, and directories.&lt;/li&gt;
+  &lt;li&gt;An &lt;strong&gt;About page&lt;/strong&gt; that states plainly who you are, what you do, where, since when, and for whom.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;4. Is your content shaped like an answer?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Each important page opens with a direct, one- or two-sentence answer to its main question.&lt;/li&gt;
+  &lt;li&gt;Sections are self-contained. A paragraph pulled out alone still makes sense, without "as mentioned above."&lt;/li&gt;
+  &lt;li&gt;Terms are defined where they're used. A glossary page helps.&lt;/li&gt;
+  &lt;li&gt;Specific numbers, dates, and names are stated rather than implied: prices, sizes, service areas, years.&lt;/li&gt;
+  &lt;li&gt;FAQs are written around questions your customers actually ask, with the answers visible on the page.&lt;/li&gt;
+  &lt;li&gt;Comparison pages are fair. Assistants are more willing to cite a balanced comparison than a sales pitch.&lt;/li&gt;
+  &lt;li&gt;Pages show who wrote them and when they were last updated.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;5. Have you published files for machines?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/guides/xml-sitemaps/"&gt;XML sitemap&lt;/a&gt;&lt;/strong&gt; with accurate last-modified dates, submitted to Google and Bing.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;IndexNow&lt;/strong&gt; enabled, so Bing learns about changes within minutes.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;llms.txt&lt;/strong&gt; at your site root: a short Markdown summary of who you are with links to your most important pages. It's an emerging convention, inexpensive to add, and some AI tools already read it.&lt;/li&gt;
+  &lt;li&gt;Optionally, clean Markdown versions of key pages linked from llms.txt.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;6. Does the rest of the web agree?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Your &lt;a href="https://gerriscorp.com/services/google-business-profile/"&gt;Google Business Profile&lt;/a&gt;, Bing Places listing, and Apple Business Connect are complete and consistent.&lt;/li&gt;
+  &lt;li&gt;Industry directories and review sites list current information.&lt;/li&gt;
+  &lt;li&gt;You know which third-party pages assistants cite when they answer questions in your category, and whether you appear on them.&lt;/li&gt;
+  &lt;li&gt;Outdated or wrong information elsewhere has been corrected at the source where possible.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;7. Are you measuring it?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;A fixed set of 20 to 50 prompts your buyers would ask, run across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's &lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;AI Overviews&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;The same prompts repeated monthly. Answers vary, so trends matter more than any single answer; my &lt;a href="https://christopherabraham.com/faq/"&gt;FAQ&lt;/a&gt; gives the benchmark figure for how much one panel can disagree with itself.&lt;/li&gt;
+  &lt;li&gt;For each run: whether you appear, how you're described, whether facts are correct, and which sources are cited.&lt;/li&gt;
+  &lt;li&gt;AI assistant referrals segmented in GA4, using referrers such as chatgpt.com, perplexity.ai, gemini.google.com, and copilot.microsoft.com.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Where to start&lt;/h2&gt;
+&lt;p&gt;If you only do three things this month, make them these: confirm crawlers can reach you, confirm your main content is in the HTML, and make your About page and Organization schema say exactly who you are. Everything else builds on those.&lt;/p&gt;
+&lt;p&gt;For help running the checklist against your own site, see &lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AI SEO, GEO, and AEO&lt;/a&gt;. Terms used here are defined in the &lt;a href="https://christopherabraham.com/guides/glossary/"&gt;glossary&lt;/a&gt;.&lt;/p&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/small-business-schema/"&gt;The schema markup a small business actually needs&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/reddit-ai-answers/"&gt;Reddit and AI answers: what a moderator wants brands to know&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/schema/"&gt;Schema markup and entity SEO&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://platform.openai.com/docs/bots"&gt;OpenAI: Overview of OpenAI crawlers&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro"&gt;Google Search Central: Introduction to robots.txt&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://llmstxt.org/"&gt;The llms.txt proposal&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.indexnow.org/"&gt;IndexNow&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content>
+  </entry>
   <entry>
     <title>The Search Generative AI setting, checked property by property</title>
     <link href="https://christopherabraham.com/guides/search-generative-ai-setting-check/"/>
@@ -239,242 +763,6 @@
 &lt;/aside&gt;</content>
   </entry>
   <entry>
-    <title>Glossary of SEO and AI search terms</title>
-    <link href="https://christopherabraham.com/guides/glossary/"/>
-    <id>https://christopherabraham.com/guides/glossary/</id>
-    <published>2026-10-06T12:00:00Z</published>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <summary>Plain-English definitions of SEO and AI search terms: AEO, GEO, canonical tags, crawl budget, entities, INP, IndexNow, llms.txt, soft 404s, and many more.</summary>
-    <content type="html">&lt;h1&gt;Glossary of SEO and AI search terms&lt;/h1&gt;
-&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-06"&gt;October 6, 2026&lt;/time&gt; · Updated &lt;time datetime="2026-12-03"&gt;December 3, 2026&lt;/time&gt;&lt;/p&gt;
-&lt;p class="lead"&gt;The vocabulary of search and AI visibility, one or two sentences per term. Every entry carries an anchor, so a link can point straight at the definition you need. To find every page that discusses a term, use the &lt;a href="https://christopherabraham.com/site-index/"&gt;index&lt;/a&gt;.&lt;/p&gt;
-
-&lt;dl class="glossary"&gt;
-  &lt;dt id="three-oh-one"&gt;301 redirect&lt;/dt&gt;
-  &lt;dd&gt;A permanent forwarding instruction from an old address to a new one, which passes nearly all of the old page's ranking signals along.&lt;/dd&gt;
-  &lt;dt id="aeo"&gt;AEO (&lt;a href="https://gerris.ai/guides/what-is-answer-engine-optimization/"&gt;answer engine optimization&lt;/a&gt;)&lt;/dt&gt;
-  &lt;dd&gt;Shaping pages so that systems which reply with an answer rather than a list of links, from featured snippets to voice assistants to chatbots, can lift a passage and credit it.&lt;/dd&gt;
-  &lt;dt id="agentic-browser"&gt;Agentic browser&lt;/dt&gt;
-  &lt;dd&gt;A web browser with an AI assistant built in that can carry out multi-step tasks on a user's behalf, such as comparing products or filling a cart. ChatGPT Atlas and Perplexity Comet are examples. They read pages the way a careful screen reader does, so clean HTML and real buttons matter. See &lt;a href="https://christopherabraham.com/guides/agentic-checkout/"&gt;selling inside AI assistants&lt;/a&gt;.&lt;/dd&gt;
-    &lt;dt id="ai-citation"&gt;AI citation&lt;/dt&gt;
-  &lt;dd&gt;A link or named source an AI answer attaches to a claim it makes. Citations are the visible half of AI visibility; the other half is being named without a link. Method in &lt;a href="https://christopherabraham.com/guides/correct-ai-answers/"&gt;correcting AI answers&lt;/a&gt;.&lt;/dd&gt;
-&lt;dt id="ai-overviews"&gt;AI Overviews&lt;/dt&gt;
-  &lt;dd&gt;The generated summaries Google places on many results pages, citing the sites they borrowed from. AI Mode extends the idea into a back-and-forth conversation.&lt;/dd&gt;
-  &lt;dt id="ai-share-of-voice"&gt;AI share of voice&lt;/dt&gt;
-  &lt;dd&gt;The share of relevant buyer questions where an AI assistant names your brand, measured against the competitors it names instead, tracked with the same question set every month. Method in &lt;a href="https://christopherabraham.com/guides/ai-share-of-voice/"&gt;measuring share of voice in AI answers&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="aio"&gt;AIO (AI optimization)&lt;/dt&gt;
-  &lt;dd&gt;A label with two meanings in circulation: some use it for all work on AI visibility, others for winning citations in Google's AI Overviews specifically. Ask anyone who sells it which one they mean.&lt;/dd&gt;
-  &lt;dt id="alt-text"&gt;Alt text&lt;/dt&gt;
-  &lt;dd&gt;Words attached to an image in the markup that describe it for people using screen readers and give crawlers a clue about the picture's subject.&lt;/dd&gt;
-  &lt;dt id="anchor-text"&gt;Anchor text&lt;/dt&gt;
-  &lt;dd&gt;The visible, clickable wording of a hyperlink. When it names the destination's topic, both readers and crawlers know what they'll find.&lt;/dd&gt;
-    &lt;dt id="answer-engine"&gt;Answer engine&lt;/dt&gt;
-  &lt;dd&gt;A search system that replies with a finished answer instead of a list of pages: Google AI Overviews, ChatGPT search, Perplexity, and voice assistants. AEO is the work of being quoted by one.&lt;/dd&gt;
-&lt;dt id="apo"&gt;APO (Automatic Platform Optimization)&lt;/dt&gt;
-  &lt;dd&gt;Cloudflare's WordPress feature that stores complete pages at the edge so even the first byte arrives quickly. Included with Cloudflare's Pro plan and above, or $5 a month on the free plan, per Cloudflare's pricing.&lt;/dd&gt;
-  &lt;dt id="astroturfing"&gt;Astroturfing&lt;/dt&gt;
-  &lt;dd&gt;Posting praise for a product while pretending to be an ordinary customer, often from new or borrowed accounts. Reddit moderators remove it on sight; see &lt;a href="https://christopherabraham.com/guides/reddit-ai-answers/"&gt;Reddit and AI answers&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="bing-webmaster-tools"&gt;Bing Webmaster Tools&lt;/dt&gt;
-  &lt;dd&gt;Microsoft's no-cost dashboard for owners, covering crawl, index, and keyword data from Bing, whose index also supplies Copilot and several other assistants.&lt;/dd&gt;
-    &lt;dt id="blogger-outreach"&gt;Blogger outreach&lt;/dt&gt;
-  &lt;dd&gt;Writing to the people who run blogs and newsletters in a market, one at a time, with something their readers can use. The term survives from the years when blogs were the whole independent web; the work is now called digital PR as often as not.&lt;/dd&gt;
-  &lt;dt id="brand-mention"&gt;Brand mention&lt;/dt&gt;
-  &lt;dd&gt;A naming of a company or person on a page, with or without a link. Search engines and AI models count mentions as evidence a brand exists and matters in its market, linked or not.&lt;/dd&gt;
-  &lt;dt id="brand-serp"&gt;Brand SERP&lt;/dt&gt;
-  &lt;dd&gt;The results page for a search on a company or person's own name: the site, profiles, reviews, news, and knowledge panel a buyer sees before deciding. It is the one results page a business can largely arrange for itself.&lt;/dd&gt;
-&lt;dt id="canonical"&gt;Canonical tag&lt;/dt&gt;
-  &lt;dd&gt;A line in a page's head nominating which address should represent a set of duplicate or close copies. Google weighs it heavily but may overrule it.&lt;/dd&gt;
-  &lt;dt id="cdn"&gt;CDN (content delivery network)&lt;/dt&gt;
-  &lt;dd&gt;A network of servers spread around the world that keeps copies of a site's files and hands them to each visitor from somewhere nearby.&lt;/dd&gt;
-  &lt;dt id="client-side-rendering"&gt;Client-side rendering (CSR)&lt;/dt&gt;
-  &lt;dd&gt;Building a page in the visitor's browser with JavaScript, so the HTML the server sends starts nearly empty. Crawlers that skip scripts see little or nothing. See &lt;a href="https://christopherabraham.com/guides/ai-built-websites/"&gt;SEO for AI-built websites&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="cls"&gt;CLS (Cumulative Layout Shift)&lt;/dt&gt;
-  &lt;dd&gt;The Core Web Vital that scores how far things jump around on screen during loading. Aim for 0.1 or lower.&lt;/dd&gt;
-  &lt;dt id="collaborator-account"&gt;Collaborator account&lt;/dt&gt;
-  &lt;dd&gt;Shopify's door for outside help: a partner reaches only the admin sections the merchant approves, without taking a staff seat. A request code keeps strangers from asking. See &lt;a href="https://christopherabraham.com/guides/give-seo-access/"&gt;Give your SEO access&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="comparison-cohort"&gt;Comparison cohort&lt;/dt&gt;
-  &lt;dd&gt;A fixed group of pages evaluated across reporting periods so changes in the page inventory can be distinguished from changes in performance. See &lt;a href="https://christopherabraham.com/guides/search-console-comparisons/"&gt;Search Console comparisons&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="core-update"&gt;Core update&lt;/dt&gt;
-  &lt;dd&gt;A broad change Google makes to how it ranks everything, several times a year. Pages can rise or fall without anything being wrong with them; Google lists each one on its Search Status Dashboard.&lt;/dd&gt;
-  &lt;dt id="core-web-vitals"&gt;Core Web Vitals&lt;/dt&gt;
-  &lt;dd&gt;Three experience scores Google tracks, LCP, INP, and CLS, taken from Chrome users over a rolling four weeks.&lt;/dd&gt;
-  &lt;dt id="crawl-budget"&gt;Crawl budget&lt;/dt&gt;
-  &lt;dd&gt;The practical ceiling on how much of a site a search engine will fetch in a given stretch of time. A concern for very large sites and those spawning endless URL variants.&lt;/dd&gt;
-  &lt;dt id="crawler"&gt;Crawler&lt;/dt&gt;
-  &lt;dd&gt;Software that requests pages on its own to read them, such as Googlebot, Bingbot, GPTBot, or ClaudeBot. People also say bot or spider.&lt;/dd&gt;
-  &lt;dt id="custom-extraction"&gt;Custom extraction&lt;/dt&gt;
-  &lt;dd&gt;A crawler feature that pulls a chosen piece of every page, by XPath, CSS selector, or regex, into a column, so one crawl can audit headings, schema types, or tracking codes sitewide. Recipes are in &lt;a href="https://christopherabraham.com/guides/custom-extraction/"&gt;custom extraction&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="delegated-owner"&gt;Delegated owner&lt;/dt&gt;
-  &lt;dd&gt;A Search Console owner added by another owner rather than by placing a verification token on the site. Same powers as a verified owner, and the access ends the moment an owner removes it. See &lt;a href="https://christopherabraham.com/guides/give-seo-access/"&gt;Give your SEO access&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="digital-pr"&gt;Digital PR&lt;/dt&gt;
-  &lt;dd&gt;Earning coverage and mentions on other people's sites, newsletters, and shows by giving writers something worth using. The sentences those mentions contain now feed AI answers; see &lt;a href="https://christopherabraham.com/guides/earned-mentions/"&gt;digital PR for AI search&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="e-e-a-t"&gt;E-E-A-T&lt;/dt&gt;
-  &lt;dd&gt;Experience, expertise, authoritativeness, and trustworthiness: the qualities Google's quality raters look for in a page and its author, with trust counted as the most important.&lt;/dd&gt;
-  &lt;dt id="earned-media"&gt;Earned media&lt;/dt&gt;
-  &lt;dd&gt;Coverage a business didn't pay for and doesn't control: a reporter's article, a reviewer's post, a mention in someone else's newsletter.&lt;/dd&gt;
-  &lt;dt id="entity"&gt;Entity&lt;/dt&gt;
-  &lt;dd&gt;A single real-world thing, whether a company, person, place, or product, that search engines and AI models recognize as one concept however a page happens to phrase its name.&lt;/dd&gt;
-  &lt;dt id="faceted-navigation"&gt;&lt;a href="https://gerriscorp.com/guides/faceted-navigation/"&gt;Faceted navigation&lt;/a&gt;&lt;/dt&gt;
-  &lt;dd&gt;Category filters for attributes like color, size, or price. Left open to crawlers, the combinations can balloon into millions of addresses.&lt;/dd&gt;
-  &lt;dt id="field-data"&gt;Field data&lt;/dt&gt;
-  &lt;dd&gt;Speed and responsiveness figures gathered from actual visits, as opposed to one synthetic test run on a single machine.&lt;/dd&gt;
-  &lt;dt id="free-listings"&gt;Free listings&lt;/dt&gt;
-  &lt;dd&gt;Unpaid product results Google shows across Shopping, Search, Images, Lens, and Maps, fed by a store's Merchant Center data. See &lt;a href="https://christopherabraham.com/guides/merchant-center-free-listings/"&gt;Merchant Center free listings&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="geo"&gt;GEO (&lt;a href="https://gerris.ai/guides/what-is-generative-engine-optimization/"&gt;generative engine optimization&lt;/a&gt;)&lt;/dt&gt;
-  &lt;dd&gt;Work aimed at how generative AI tools portray and cite a company or a page. The name comes from a 2023 research paper of the same title by Pranjal Aggarwal and colleagues, presented at KDD 2024. In practice it overlaps almost entirely with AEO and AI SEO.&lt;/dd&gt;
-  &lt;dt id="google-business-profile"&gt;&lt;a href="https://gerriscorp.com/services/google-business-profile/"&gt;Google Business Profile&lt;/a&gt;&lt;/dt&gt;
-  &lt;dd&gt;The free Google listing that puts a business on Maps and in local results, carrying its hours, categories, photos, and reviews.&lt;/dd&gt;
-  &lt;dt id="google-extended"&gt;Google-Extended&lt;/dt&gt;
-  &lt;dd&gt;A robots.txt token that tells Google whether content it crawls may be used to train Gemini models and to ground their answers. Google states that it has no effect on inclusion or ranking in Google Search.&lt;/dd&gt;
-  &lt;dt id="gptbot"&gt;GPTBot&lt;/dt&gt;
-  &lt;dd&gt;OpenAI's crawler for collecting training data. Blocking it doesn't block OAI-SearchBot, which feeds ChatGPT search, because OpenAI treats each of its bots separately. See &lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;the AI search readiness checklist&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="grounding"&gt;Grounding&lt;/dt&gt;
-  &lt;dd&gt;Tying an AI model's answer to sources it retrieves at the moment of the question, instead of relying only on what it learned in training. Pages that get retrieved and quoted during grounding are the ones that earn citations.&lt;/dd&gt;
-  &lt;dt id="gtin"&gt;GTIN (Global Trade Item Number)&lt;/dt&gt;
-  &lt;dd&gt;The barcode number a manufacturer assigns to a product, such as a UPC or EAN. Resellers put it in their product feed; makers of their own goods mark it as not applicable.&lt;/dd&gt;
-  &lt;dt id="hreflang"&gt;hreflang&lt;/dt&gt;
-  &lt;dd&gt;Markup that pairs each language or country edition of a page with the audience that should see it.&lt;/dd&gt;
-  &lt;dt id="hsts"&gt;HSTS&lt;/dt&gt;
-  &lt;dd&gt;A security header telling browsers to reach a site only over HTTPS for a set period, so no visit ever falls back to an unencrypted connection.&lt;/dd&gt;
-  &lt;dt id="hybrid-business"&gt;Hybrid business&lt;/dt&gt;
-  &lt;dd&gt;A business that both receives customers at a posted address and travels to them, such as a tile showroom with installation crews. Its profile shows the address and a service area. See &lt;a href="https://christopherabraham.com/guides/service-area-business/"&gt;service-area businesses&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="index"&gt;Index&lt;/dt&gt;
-  &lt;dd&gt;The store of pages a search engine considers eligible for results. Nothing ranks until it's in there.&lt;/dd&gt;
-  &lt;dt id="indexnow"&gt;IndexNow&lt;/dt&gt;
-  &lt;dd&gt;A shared ping system: when a page appears, changes, or disappears, the site tells Bing, Yandex, and other members right away instead of waiting for a recrawl.&lt;/dd&gt;
-  &lt;dt id="inp"&gt;INP (Interaction to Next Paint)&lt;/dt&gt;
-  &lt;dd&gt;The Core Web Vital that times the gap between a tap, click, or keystroke and the screen's visible response. Aim for 200 ms or lower.&lt;/dd&gt;
-  &lt;dt id="json-ld"&gt;JSON-LD&lt;/dt&gt;
-  &lt;dd&gt;Google's preferred way to write structured data: a JSON object inside its own script element, kept apart from what visitors see.&lt;/dd&gt;
-    &lt;dt id="knowledge-panel"&gt;Knowledge panel&lt;/dt&gt;
-  &lt;dd&gt;The fact box Google shows beside results for a known person, company, or place, assembled from its knowledge graph and sources such as Wikipedia and Wikidata. Owners can claim a panel and propose corrections to it.&lt;/dd&gt;
-&lt;dt id="lcp"&gt;LCP (Largest Contentful Paint)&lt;/dt&gt;
-  &lt;dd&gt;The Core Web Vital that times how long the biggest image or text block in the opening view takes to finish drawing. Aim for 2.5 s or lower.&lt;/dd&gt;
-    &lt;dt id="link-earning"&gt;Link earning&lt;/dt&gt;
-  &lt;dd&gt;Winning links by publishing something worth citing, as opposed to buying placements or trading for them. Slower than buying, and the links it wins are the ones that survive spam updates.&lt;/dd&gt;
-&lt;dt id="llmo"&gt;LLMO (large language model optimization)&lt;/dt&gt;
-  &lt;dd&gt;Another name for shaping how large language models describe a brand: consistent facts, clear entities, and outside sources the models can trust. In practice it covers the same work as GEO and AEO.&lt;/dd&gt;
-  &lt;dt id="llms-txt"&gt;llms.txt&lt;/dt&gt;
-  &lt;dd&gt;A suggested standard: a Markdown summary kept at the top level of a domain, pointing language models to the pages most worth reading.&lt;/dd&gt;
-    &lt;dt id="manual-action"&gt;Manual action&lt;/dt&gt;
-  &lt;dd&gt;A penalty a Google reviewer applies by hand after reading a site, reported in Search Console with the reason and a reconsideration route. Different from an algorithmic drop, which arrives with no message and no appeal.&lt;/dd&gt;
-&lt;dt id="material-connection"&gt;Material connection&lt;/dt&gt;
-  &lt;dd&gt;The FTC's term for any tie between a brand and the person endorsing it, such as payment, free product, or employment. In the United States it has to be disclosed clearly wherever the endorsement appears.&lt;/dd&gt;
-  &lt;dt id="meta-description"&gt;Meta description&lt;/dt&gt;
-  &lt;dd&gt;The short summary written into a page's code that search engines often show beneath the title in results. It invites the click rather than setting the rank.&lt;/dd&gt;
-  &lt;dt id="near-duplicate"&gt;Near-duplicate&lt;/dt&gt;
-  &lt;dd&gt;Two pages whose text is almost, but not exactly, the same, such as product variants or city pages built from one template. Crawlers can flag them by similarity score; see &lt;a href="https://christopherabraham.com/guides/near-duplicates-and-h1s/"&gt;near duplicates and H1s&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="niche-edit"&gt;Niche edit&lt;/dt&gt;
-  &lt;dd&gt;A paid link inserted into an article that's already published and indexed, rather than a new article written for the purpose.&lt;/dd&gt;
-  &lt;dt id="noindex"&gt;noindex&lt;/dt&gt;
-  &lt;dd&gt;A directive, set in a meta tag or a response header, asking search engines to keep a page out of results.&lt;/dd&gt;
-    &lt;dt id="online-reputation-management"&gt;Online reputation management (ORM)&lt;/dt&gt;
-  &lt;dd&gt;The practice of shaping what searches and AI answers say about a person or company: accurate listings, answered reviews, earned coverage, and correction of false claims at their sources.&lt;/dd&gt;
-&lt;dt id="open-graph"&gt;Open Graph tags&lt;/dt&gt;
-  &lt;dd&gt;The og: meta tags in a page's head that set the headline, summary, and image Facebook, LinkedIn, Slack, and most messaging apps show when someone shares the link. See &lt;a href="https://christopherabraham.com/guides/social-share-cards/"&gt;social share cards&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="orange-cloud"&gt;Orange cloud&lt;/dt&gt;
-  &lt;dd&gt;Cloudflare's icon for a proxied DNS record, meaning visitors pass through Cloudflare's network, with its caching and protection, on the way to the site. A gray cloud means DNS only.&lt;/dd&gt;
-  &lt;dt id="orphan-page"&gt;Orphan page&lt;/dt&gt;
-  &lt;dd&gt;A page nothing else on the site links to. Only a sitemap entry or an outside link can lead anyone to it.&lt;/dd&gt;
-  &lt;dt id="permalink"&gt;Permalink&lt;/dt&gt;
-  &lt;dd&gt;The permanent address of a single post or page. In WordPress, the Permalinks settings screen decides its pattern; the post name pattern produces readable addresses.&lt;/dd&gt;
-  &lt;dt id="place-card"&gt;Place card&lt;/dt&gt;
-  &lt;dd&gt;Apple Maps' listing for a business: name, hours, phone, photos, and actions such as booking, managed through Apple's business tools. See &lt;a href="https://christopherabraham.com/guides/apple-and-bing-listings/"&gt;Apple and Bing listings&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="placed-article"&gt;Placed article&lt;/dt&gt;
-  &lt;dd&gt;An article published on another site through a paid arrangement, usually carrying a link back. Google expects the link to be marked rel="sponsored"; see &lt;a href="https://christopherabraham.com/guides/buying-backlinks/"&gt;why I turn down backlink work&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="prerendering"&gt;Prerendering&lt;/dt&gt;
-  &lt;dd&gt;Generating a finished HTML copy of a JavaScript page ahead of time and serving it to crawlers or visitors, so the content is readable without running scripts.&lt;/dd&gt;
-  &lt;dt id="primary-owner"&gt;Primary owner&lt;/dt&gt;
-  &lt;dd&gt;The single account on a Google Business Profile that can transfer the profile to someone else. It should belong to the business, never to a vendor. See &lt;a href="https://christopherabraham.com/guides/give-seo-access/"&gt;Give your SEO access&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="product-availability"&gt;Product availability&lt;/dt&gt;
-  &lt;dd&gt;The stock status a product page declares in its structured data and its Merchant Center feed, such as InStock, OutOfStock, BackOrder, or Discontinued. The value should match what the page tells shoppers. See &lt;a href="https://christopherabraham.com/guides/out-of-stock-products/"&gt;out-of-stock and discontinued product pages&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="pull-request"&gt;Pull request&lt;/dt&gt;
-  &lt;dd&gt;A proposed change to a code repository, shown line by line for review before it's merged. SEO fixes made this way are recorded, reviewable, and easy to undo; see &lt;a href="https://christopherabraham.com/guides/seo-in-your-repository/"&gt;SEO in your Git repository&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="query-fan-out"&gt;Query fan-out&lt;/dt&gt;
-  &lt;dd&gt;Google's name for how AI Mode answers a question: it splits the question into subtopics and runs many searches at once, then writes one answer from the results. A page can be cited for a subquestion the user never typed.&lt;/dd&gt;
-  &lt;dt id="reddit-answers"&gt;Reddit Answers&lt;/dt&gt;
-  &lt;dd&gt;Reddit's own AI search, launched in December 2024, which summarizes discussions from across the site in reply to a question.&lt;/dd&gt;
-  &lt;dt id="redirect-chain"&gt;Redirect chain&lt;/dt&gt;
-  &lt;dd&gt;Several redirects strung together before the visitor arrives. Every extra step costs time and can weaken the signals passed along.&lt;/dd&gt;
-  &lt;dt id="rel-sponsored"&gt;rel="sponsored"&lt;/dt&gt;
-  &lt;dd&gt;A link attribute that tells Google a link was paid for, so it passes no ranking credit. Google's spam policies ask for it on every paid or sponsored link.&lt;/dd&gt;
-  &lt;dt id="rendering"&gt;Rendering&lt;/dt&gt;
-  &lt;dd&gt;Running a page's scripts to produce what a browser finally shows. Anything that exists only after this step can escape crawlers that skip it.&lt;/dd&gt;
-  &lt;dt id="review-gating"&gt;Review gating&lt;/dt&gt;
-  &lt;dd&gt;Screening customers before asking for a public review, so only satisfied ones reach the review site. Google's policies forbid it, and the FTC warns it can mislead. See &lt;a href="https://christopherabraham.com/guides/ftc-review-rule/"&gt;the FTC review rule&lt;/a&gt;.&lt;/dd&gt;
-    &lt;dt id="review-management"&gt;Review management&lt;/dt&gt;
-  &lt;dd&gt;The standing work of asking every customer for a review, answering each one that arrives, and fixing the problems reviews report. Asking only happy customers is review gating, which Google and the FTC both prohibit.&lt;/dd&gt;
-&lt;dt id="rich-results"&gt;Rich results&lt;/dt&gt;
-  &lt;dd&gt;Search listings dressed up with extra details drawn from structured data, like star ratings, prices, or breadcrumb trails.&lt;/dd&gt;
-  &lt;dt id="robots-txt"&gt;robots.txt&lt;/dt&gt;
-  &lt;dd&gt;A plain text file at the top of a domain that tells bots which folders to stay out of. It governs fetching; keeping a page out of results takes noindex.&lt;/dd&gt;
-    &lt;dt id="sameas"&gt;sameAs&lt;/dt&gt;
-  &lt;dd&gt;A schema property that lists the official profiles and records for the entity a page describes, such as its LinkedIn company page or Wikidata entry. It is how a site tells search engines which accounts are really its own.&lt;/dd&gt;
-&lt;dt id="scaled-content-abuse"&gt;Scaled content abuse&lt;/dt&gt;
-  &lt;dd&gt;Google's spam policy against publishing many pages mainly to manipulate rankings, whether people, AI, or both produce them. The main target of Google's 2026 spam updates.&lt;/dd&gt;
-  &lt;dt id="schema"&gt;Schema markup&lt;/dt&gt;
-  &lt;dd&gt;Structured data written in the Schema.org vocabulary to spell out the people, organizations, places, and products on a page.&lt;/dd&gt;
-  &lt;dt id="search-console"&gt;Search Console&lt;/dt&gt;
-  &lt;dd&gt;Google's free owner dashboard: clicks and impressions, index status, Core Web Vitals, and alerts about problems it detects.&lt;/dd&gt;
-    &lt;dt id="search-generative-ai"&gt;Search Generative AI&lt;/dt&gt;
-  &lt;dd&gt;A Search Console setting that decides whether a property's data appears in Google's reporting for generative AI features. Owners choose Include or Exclude per property; the setting governs reporting, not whether the site can be cited.&lt;/dd&gt;
-  &lt;dt id="search-intent"&gt;Search intent&lt;/dt&gt;
-  &lt;dd&gt;What a searcher is trying to get done: learn something, reach a known site, compare sellers, or buy. A page that answers a different intent than the query carries rarely ranks for it, however well it is built.&lt;/dd&gt;
-  &lt;dt id="sentiment"&gt;Sentiment&lt;/dt&gt;
-  &lt;dd&gt;The tone of what is said about a brand, counted positive, negative, or neutral across reviews, coverage, and AI answers. AI systems absorb the sentiment of their sources, so a business described badly everywhere is described badly by the engines too.&lt;/dd&gt;
-  &lt;dt id="serp"&gt;SERP&lt;/dt&gt;
-  &lt;dd&gt;Search engine results page: the page a search returns, now a mixture of links, ads, maps, video, and generated answers. Position on it is counted from the top of everything, not only the blue links.&lt;/dd&gt;
-&lt;dt id="ssr"&gt;Server-side rendering (SSR)&lt;/dt&gt;
-  &lt;dd&gt;Assembling the complete HTML on the server so a crawler gets every word in the first response, no scripts required.&lt;/dd&gt;
-  &lt;dt id="service-area-business"&gt;Service-area business&lt;/dt&gt;
-  &lt;dd&gt;A business on Google that travels to its customers, such as a plumber or mobile groomer, and hides its street address from the public profile. It verifies by showing its tools, vehicle, and nearby street markers. See &lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;video verification&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="share-of-model"&gt;Share of model&lt;/dt&gt;
-  &lt;dd&gt;A newer name for AI share of voice: how often an AI assistant names your brand, compared with competitors, across a fixed set of questions. See &lt;a href="https://christopherabraham.com/guides/ai-share-of-voice/"&gt;measuring share of voice in AI answers&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="spa"&gt;Single page application (SPA)&lt;/dt&gt;
-  &lt;dd&gt;A website that loads one HTML shell and swaps content in with JavaScript as people click, instead of loading a new page for each address. Many AI app builders produce them.&lt;/dd&gt;
-  &lt;dt id="site-reputation-abuse"&gt;Site reputation abuse&lt;/dt&gt;
-  &lt;dd&gt;Placing a third party's low-value pages on a trusted site to borrow its standing in search, such as coupon or gambling sections rented out under a respected domain. Against Google's spam policies.&lt;/dd&gt;
-  &lt;dt id="soft-404"&gt;Soft 404&lt;/dt&gt;
-  &lt;dd&gt;A URL that answers with a success code yet shows an empty or not-found page. Google files it with the real 404s.&lt;/dd&gt;
-  &lt;dt id="spam-update"&gt;Spam update&lt;/dt&gt;
-  &lt;dd&gt;An improvement to the automated systems Google uses to detect pages that break its spam policies. Sites caught by one usually drop sharply and quickly.&lt;/dd&gt;
-    &lt;dt id="technical-seo"&gt;Technical SEO&lt;/dt&gt;
-  &lt;dd&gt;The engineering half of search work: crawling, indexation, rendering, site speed, structured data, and the repair of anything that stops a sound page from being found. It decides whether content gets its chance to rank.&lt;/dd&gt;
-&lt;dt id="title-tag"&gt;Title tag&lt;/dt&gt;
-  &lt;dd&gt;The headline written into a page's code that search engines usually show as the clickable link in results and browsers show on the tab.&lt;/dd&gt;
-  &lt;dt id="topic-cluster"&gt;Topic cluster&lt;/dt&gt;
-  &lt;dd&gt;One hub page that defines a subject, plus a set of pages that each answer a single buyer question in full, all linked together. See &lt;a href="https://christopherabraham.com/guides/topic-clusters/"&gt;topic clusters for AI search&lt;/a&gt;.&lt;/dd&gt;
-    &lt;dt id="topical-authority"&gt;Topical authority&lt;/dt&gt;
-  &lt;dd&gt;The standing a site builds by covering one subject completely and accurately over time. Engines infer it from depth and consistency; a topic cluster is the usual way of showing it on purpose.&lt;/dd&gt;
-&lt;dt id="vibe-coding"&gt;Vibe coding&lt;/dt&gt;
-  &lt;dd&gt;Building software by describing what you want to an AI tool and accepting what it writes, with little reading of the code itself. Andrej Karpathy coined the phrase in February 2025.&lt;/dd&gt;
-  &lt;dt id="video-verification"&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Video verification&lt;/a&gt;&lt;/dt&gt;
-  &lt;dd&gt;Google's way of confirming a Business Profile from a single unedited phone recording of at least 30 seconds that shows the location, the business, and proof the owner runs it. Explained in &lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;my video verification guide&lt;/a&gt;.&lt;/dd&gt;
-  &lt;dt id="white-label"&gt;White label&lt;/dt&gt;
-  &lt;dd&gt;A service delivered under someone else's brand: an agency resells the work, and its client never sees the vendor's name.&lt;/dd&gt;
-    &lt;dt id="wikidata"&gt;Wikidata&lt;/dt&gt;
-  &lt;dd&gt;The free structured database behind Wikipedia, holding one record per entity with its names, dates, places, and identifiers. Google's knowledge graph reads it, so an accurate Wikidata record supports an accurate knowledge panel.&lt;/dd&gt;
-  &lt;dt id="wikipedia"&gt;Wikipedia&lt;/dt&gt;
-  &lt;dd&gt;The volunteer-written encyclopedia whose articles feed search knowledge panels and AI training data alike. A business cannot write its own article, and paid editing without disclosure breaks the site's rules; factual errors can be raised on the article's talk page.&lt;/dd&gt;
-&lt;dt id="xml-sitemap"&gt;XML sitemap&lt;/dt&gt;
-  &lt;dd&gt;A machine-readable list of the addresses a site wants crawled, often with the date each last changed.&lt;/dd&gt;
-  &lt;dt id="zero-click-search"&gt;Zero-click search&lt;/dt&gt;
-  &lt;dd&gt;A search that ends on the results page or inside an AI answer without a visit to any website. Rankings and mentions can rise while clicks fall, which is why I report both.&lt;/dd&gt;
-&lt;/dl&gt;
-
-&lt;p&gt;These terms are used throughout the &lt;a href="https://christopherabraham.com/guides/"&gt;guides&lt;/a&gt; and &lt;a href="https://christopherabraham.com/services/"&gt;services&lt;/a&gt; pages.&lt;/p&gt;
-&lt;aside class="help-box" aria-label="Get help"&gt;
-  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
-  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
-  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
-  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
-&lt;/aside&gt;
-&lt;aside class="author-box" aria-label="About the author"&gt;
-  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
-  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
-&lt;/aside&gt;</content>
-  </entry>
-  <entry>
     <title>Don't Spook Google: The Restomod Doctrine for Websites</title>
     <link href="https://christopherabraham.com/guides/dont-spook-google/"/>
     <id>https://christopherabraham.com/guides/dont-spook-google/</id>
@@ -523,83 +811,6 @@
   &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
   &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
 &lt;/aside&gt;
-&lt;aside class="author-box" aria-label="About the author"&gt;
-  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
-  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
-&lt;/aside&gt;</content>
-  </entry>
-  <entry>
-    <title>Why your website is missing from Google AI Overviews</title>
-    <link href="https://christopherabraham.com/guides/missing-from-ai-overviews/"/>
-    <id>https://christopherabraham.com/guides/missing-from-ai-overviews/</id>
-    <published>2026-11-29T12:00:00Z</published>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <summary>A site can rank well and still never appear in Google AI Overviews. I check three gates in order: a Search Console setting, the index, and the page itself.</summary>
-    <content type="html">&lt;h1&gt;Why your website is missing from Google AI Overviews&lt;/h1&gt;
-&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-11-29"&gt;November 29, 2026&lt;/time&gt;&lt;/p&gt;
-&lt;p class="lead"&gt;Your site ranks. Your pages get traffic. Then a buyer asks Google a question in your market, an AI Overview answers it, and your business is not among the sources, while competitors with weaker sites are. Nothing looks broken, because the failure usually is not in your content at all. It is at one of three gates that stand in front of the answer, and I check them in a fixed order.&lt;/p&gt;
-
-&lt;h2&gt;The first gate: a setting most owners have never opened&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://gerriscorp.com/services/search-console/"&gt;Search Console&lt;/a&gt; holds a setting called Search generative AI. It manages whether content from your site is used for grounding or displayed, links included, in generative AI features on Google Search and Discover, such as AI Overviews and AI Mode. The choices are Include, the default, and an exclusion that removes your links and content from those features. It does not touch your ordinary rankings, and it is not used as a ranking signal for the rest of Search. A site set to Exclude keeps every blue link it has earned and earns no AI citations at all, and no standard report announces the difference.&lt;/p&gt;
-&lt;p&gt;The setting reached every website worldwide on August 31, 2026, after a first rollout in the United Kingdom. It arrived inside Settings, a screen most owners open once, at verification, and never again. I learned that this setting existed on the morning of November 29, 2026, and I work in Search Console every day. If it hid from me, it can hide from anyone. The check takes a minute: select the property, open Settings, open Search generative AI, and read what it says. Do it for the domain property if you have one, and for every URL prefix property in real use, because a sub property can inherit the choice from its parent and the screen may be reporting a decision made one level up. A full walkthrough, with the inheritance cases, is published free on my practice site: &lt;a href="https://gerris.ai/guides/search-generative-ai-setting/"&gt;the Search generative AI setting, step by step&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2&gt;The second gate: the index&lt;/h2&gt;
-&lt;p&gt;Google states the eligibility rule flatly: only pages that are indexed and eligible to be shown in Search with a snippet can be shown as supporting links in &lt;a href="https://gerris.ai/guides/google-ai-overviews-sources/"&gt;AI Overviews&lt;/a&gt; or AI Mode. A page outside the index is not a candidate, whatever it says. The two failure states I meet most are crawled, currently &lt;a href="https://christopherabraham.com/services/indexing/"&gt;not indexed&lt;/a&gt;, where Google read the page and declined to store it, and discovered, currently not indexed, where the crawl has not yet been spent. Each has a cause, and the cause is the repair: crawl budget spent on junk URLs, canonical signals that contradict each other, a sitemap advertising pages the site itself disowns, thin templated duplicates competing with the real page. My &lt;a href="https://christopherabraham.com/guides/page-indexing-report/"&gt;page indexing report guide&lt;/a&gt; covers how to read the evidence. Until the money pages are verifiably in the index, every later step in this guide is premature.&lt;/p&gt;
-
-&lt;h2&gt;The third gate: the page's own snippet settings&lt;/h2&gt;
-&lt;p&gt;A page can be indexed, ranking, and still disqualified by its own tags. The robots meta directives nosnippet and max-snippet, and the data-nosnippet attribute on a passage, govern how much of your text may appear in Search results, AI Overviews and AI Mode included, and Google adds that nosnippet and max-snippet can also keep content from being used as a direct input to the AI features. Set deliberately, that is a surgical tool: a price under negotiation stays out of answers while the page stays in. Left on by accident, it is a silent disqualification, and accidents are the norm. Themes ship with it. Plugins set it. A staging migration carries it live, usually onto the money pages, because those are the pages themes and plugins touch most. I extract the robots directives and the X-Robots-Tag headers from every money page and compare them against what the owner intended. The gap between the two is where citations quietly die.&lt;/p&gt;
-
-&lt;h2&gt;After the gates: ranking and corroboration&lt;/h2&gt;
-&lt;p&gt;Passing the gates makes a page eligible. It does not cite it. Google's own description of the pipeline runs in this order: the ranked results for the question, then related searches the model runs itself to cover the other parts of the question, then an answer synthesized from what it retrieved, then links to the pages that support each claim. The citation follows the claim. The page that states the price supports the price sentence; the page that states the warranty supports the warranty sentence. A competitor with a thinner site and one plainly stated fact takes the citation for that fact from a stronger site that implied it or buried it. This is why the arithmetic of citations is the arithmetic of footprint: a November 2026 benchmark of 136 sites found AI Overviews citing a near constant share of each site's ranking keywords, between 9.5% and 12.8% at every size, while the counts rose with the footprint itself. Grow the number of real buyer questions your pages genuinely answer, state the facts on those pages plainly and early, and keep the same facts identical on your site, your Business Profile, and your listings, so the checking step finds no contradiction to settle against you.&lt;/p&gt;
-
-&lt;h2&gt;The order I check them in&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;The setting.&lt;/strong&gt; Search Console, Settings, Search generative AI, read for every property in use. One minute, and it is either the whole problem or ruled out.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The index.&lt;/strong&gt; The &lt;a href="https://christopherabraham.com/guides/page-indexing-report/"&gt;Page indexing report&lt;/a&gt; and URL Inspection on the homepage and the money pages, with every exclusion named before anything is fixed.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The snippet posture.&lt;/strong&gt; Every robots directive and header on the money pages, against the owner's intent.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The record.&lt;/strong&gt; Only then the content work: the questions the pages answer, the facts they state, and whether your site, profile, and listings tell one story.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;That order is the front half of my &lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI Visibility Audit&lt;/a&gt;, which runs it alongside the 24 buyer questions and the source comparison for $750 fixed. Owners who would rather run the order themselves have everything they need on this page and in the walkthrough it links to. The gates are not a secret. They are just unmarked, and unmarked is not the same as hidden once somebody points.&lt;/p&gt;
-
-&lt;section class="faq"&gt;
-&lt;h2&gt;Questions I get asked about this&lt;/h2&gt;
-&lt;h3&gt;My rankings are fine. Can this still be a settings problem?&lt;/h3&gt;
-&lt;p&gt;Yes, and that is the usual shape of it. The Search generative AI exclusion and a stray nosnippet both leave ordinary rankings untouched while removing the page from the AI features. Healthy blue links and total AI absence is a settings signature, not a content signature.&lt;/p&gt;
-&lt;h3&gt;Does the Search generative AI setting affect my normal Google rankings?&lt;/h3&gt;
-&lt;p&gt;No. Google states the control is not used as a ranking or inclusion signal for other parts of Search. It governs grounding and display inside the generative AI features only, and it does not govern model training either. Training is the Google-Extended token in robots.txt, a different switch for a different use.&lt;/p&gt;
-&lt;h3&gt;I set Include. When will I appear in AI Overviews?&lt;/h3&gt;
-&lt;p&gt;Changes generally apply within a few days. Appearing is a second question: the page must be indexed and snippet eligible, and then citations follow rankings and corroboration over weeks, not overnight. Watch the Generative AI performance report in Search Console to see your pages begin to surface.&lt;/p&gt;
-&lt;h3&gt;Does an llms.txt file fix this?&lt;/h3&gt;
-&lt;p&gt;No. Google has stated in writing that Google Search does not use llms.txt. The file has real readers among the other assistants and agents, and I keep one on my own sites, but it opens none of the three gates. My &lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;llms.txt guide&lt;/a&gt; gives the file its honest scope.&lt;/p&gt;
-&lt;/section&gt;
-&lt;aside class="related" aria-label="Related reading"&gt;
-  &lt;h2&gt;Related reading&lt;/h2&gt;
-  &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/search-generative-ai-setting-check/"&gt;The Search Generative AI setting, checked property by property&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-search-checklist/"&gt;The AI search readiness checklist&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
-  &lt;/ul&gt;
-  &lt;p&gt;When you want it done for you:&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/schema/"&gt;Schema markup and entity SEO&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/aside&gt;
-&lt;aside class="help-box" aria-label="Get help"&gt;
-  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
-  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
-  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
-  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
-&lt;/aside&gt;
-&lt;h2&gt;Sources&lt;/h2&gt;
-&lt;ul class="sources"&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"&gt;Google Search Central: Attribution and factuality in Search generative AI features&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls"&gt;Google Search Central: Control how your content is used for generative AI at Google&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
 &lt;aside class="author-box" aria-label="About the author"&gt;
   &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
   &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
@@ -6093,102 +6304,6 @@ Phone: +1-703-555-0100. Email: office@example.com.
 &lt;/aside&gt;</content>
   </entry>
   <entry>
-    <title>How to correct what AI search says about you</title>
-    <link href="https://christopherabraham.com/guides/correct-ai-answers/"/>
-    <id>https://christopherabraham.com/guides/correct-ai-answers/</id>
-    <published>2026-10-06T12:00:00Z</published>
-    <updated>2026-10-06T12:00:00Z</updated>
-    <summary>When ChatGPT, Gemini, or Google's AI Overviews get your facts wrong, here is how to find where the error came from and publish corrections that get picked up.</summary>
-    <content type="html">&lt;h1&gt;How to correct what AI search says about you&lt;/h1&gt;
-&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-06"&gt;October 6, 2026&lt;/time&gt;&lt;/p&gt;
-&lt;p class="lead"&gt;Ask an AI assistant about yourself or your company and you'll often get a confident answer that's mostly right and partly invented. You can't edit the answer directly. You can change what the assistant reads, and that changes what it says.&lt;/p&gt;
-
-&lt;h2&gt;Why the errors happen&lt;/h2&gt;
-&lt;p&gt;AI answers are stitched together from whatever the system retrieves plus whatever it absorbed in training. Three failure patterns cause most of the mistakes I see:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Name collisions.&lt;/strong&gt; Two people or companies share a name, and the assistant blends them. A search for one marketing consultant can pull in a theatre director and an ad-network salesperson with the same name.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Gap filling.&lt;/strong&gt; When sources are thin, the model fills holes with plausible details. A neighborhood called Salt Lake in Honolulu becomes Salt Lake City, Utah, because the city is the more common phrase.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Stale sources.&lt;/strong&gt; An old bio, an expired company page, or a ten-year-old article outranks the current truth because nothing newer says otherwise.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;Step 1: Collect the errors properly&lt;/h2&gt;
-&lt;p&gt;Run the same handful of questions across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google with &lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;AI Overviews&lt;/a&gt; and AI Mode. Ask the plain questions a stranger would ask: who is this, what do they do, where are they based, what have they done. Save each answer with the date and the sources it cites. Run the set two or three times, because answers vary between runs, and an error that shows up every time matters more than a one-off.&lt;/p&gt;
-
-&lt;h2&gt;Step 2: Trace each error to a source&lt;/h2&gt;
-&lt;p&gt;Most assistants now show citations. Follow them. For each wrong fact, sort it into one of three buckets:&lt;/p&gt;
-&lt;ol&gt;
-  &lt;li&gt;&lt;strong&gt;A real source says it.&lt;/strong&gt; Something on the web states the wrong fact. That source has to be fixed or outweighed.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;A real source almost says it.&lt;/strong&gt; The source is right, but ambiguous, and the assistant misread it. "Salt Lake" without "Honolulu" next to it is an invitation to guess.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Nothing says it.&lt;/strong&gt; The assistant invented the detail to fill a gap. The fix is to fill the gap yourself.&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;h2&gt;Step 3: Fix what you control first&lt;/h2&gt;
-&lt;p&gt;Your own pages carry the most weight, because they're the most authoritative source about you. On your &lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;About page&lt;/a&gt;:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;State the correct facts in plain sentences, with the specific words that remove ambiguity: the full place name, the full company name, the exact role.&lt;/li&gt;
-  &lt;li&gt;Where a mistake is common, correct it explicitly. A line like "Salt Lake, the Honolulu neighborhood, not the city in Utah" gives every crawler the correction in your own words.&lt;/li&gt;
-  &lt;li&gt;Add Person or Organization &lt;a href="https://gerris.ai/guides/schema-markup-for-ai-search/"&gt;structured data&lt;/a&gt; with your name, alternate names, job title, location, and links to your official profiles.&lt;/li&gt;
-  &lt;li&gt;Keep the page fast and in plain HTML, so crawlers that don't run JavaScript still read every word.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;Step 4: Fix or outweigh other sources&lt;/h2&gt;
-&lt;p&gt;For wrong facts on sites you don't control:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Profiles you own:&lt;/strong&gt; update LinkedIn, Upwork, Crunchbase, author bios, speaker pages, and directory listings so they agree with each other.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Publications:&lt;/strong&gt; ask editors to correct factual errors. Most will fix a wrong title or location when you ask politely with evidence.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Sources you can't change:&lt;/strong&gt; publish newer, clearer material that states the correct fact, and earn links to it. Assistants weigh recent, consistent, well-linked sources over a single old page.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;Step 5: Separate yourself from your namesakes&lt;/h2&gt;
-&lt;p&gt;If you share a name, make your distinguishing details unmissable: your field, your city, your middle name or initial, and the profiles that are yours. In structured data, use sameAs links to your own profiles and nothing else. Consistent pairing of your name with your field ("Christopher Abraham, SEO consultant") teaches the systems which person you are.&lt;/p&gt;
-
-&lt;h2&gt;Step 6: Use the feedback buttons, then wait&lt;/h2&gt;
-&lt;p&gt;Every major assistant has a thumbs-down or feedback option. Use it on wrong answers about you, with a short correction and a link to your source. It won't fix anything on its own, but it adds a signal. Then give it time. Retrieval-based answers can change within days of a crawl; facts baked into a model's training change only with the next model.&lt;/p&gt;
-
-&lt;h2&gt;Step 7: Re-run the questions monthly&lt;/h2&gt;
-&lt;p&gt;Keep the same question set and run it once a month. Track which errors disappear, which persist, and which new ones appear. Persistent errors usually point to a source you haven't found yet.&lt;/p&gt;
-
-&lt;h2&gt;What not to do&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;Don't publish exaggerations to counter errors. The next assistant will repeat those too.&lt;/li&gt;
-  &lt;li&gt;Don't let unverified AI summaries back into your own bio. Check every detail against your own records before you publish it.&lt;/li&gt;
-  &lt;li&gt;Don't flood the web with thin pages repeating your name. A few strong, consistent sources beat dozens of weak ones.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;For businesses, the full approach is under &lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AI SEO, GEO, and AEO&lt;/a&gt;. For people, the companion guides are &lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;one person, two names&lt;/a&gt; and &lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;writing an About page AI trusts&lt;/a&gt;.&lt;/p&gt;
-&lt;aside class="related" aria-label="Related reading"&gt;
-  &lt;h2&gt;Related reading&lt;/h2&gt;
-  &lt;p&gt;More guides on your name, your entity, and AI answers:&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/claim-and-correct-your-knowledge-panel/"&gt;Claim and correct your Google knowledge panel&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/two-names-one-entity/"&gt;One person, two names: entity SEO for pen names and nicknames&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/third-party-proof/"&gt;Proving expertise with third-party sources&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/about-page-ai/"&gt;How to write an About page that search engines and AI trust&lt;/a&gt;&lt;/li&gt;
-  &lt;/ul&gt;
-  &lt;p&gt;When you want it done for you:&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/aside&gt;
-&lt;aside class="help-box" aria-label="Get help"&gt;
-  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
-  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
-  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
-  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
-&lt;/aside&gt;
-&lt;h2&gt;Sources&lt;/h2&gt;
-&lt;ul class="sources"&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content"&gt;Google Search Central: Creating helpful, reliable, people-first content&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://schema.org/Person"&gt;Schema.org: Person&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;aside class="author-box" aria-label="About the author"&gt;
-  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
-  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
-&lt;/aside&gt;</content>
-  </entry>
-  <entry>
     <title>Core Web Vitals in plain English</title>
     <link href="https://christopherabraham.com/guides/core-web-vitals/"/>
     <id>https://christopherabraham.com/guides/core-web-vitals/</id>
@@ -6277,115 +6392,6 @@ Phone: +1-703-555-0100. Email: office@example.com.
 &lt;ul class="sources"&gt;
   &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/core-web-vitals"&gt;Google Search Central: Understanding Core Web Vitals and Google search results&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="https://web.dev/articles/vitals"&gt;web.dev: Web Vitals&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;aside class="author-box" aria-label="About the author"&gt;
-  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
-  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
-&lt;/aside&gt;</content>
-  </entry>
-  <entry>
-    <title>The AI search readiness checklist</title>
-    <link href="https://christopherabraham.com/guides/ai-search-checklist/"/>
-    <id>https://christopherabraham.com/guides/ai-search-checklist/</id>
-    <published>2026-10-06T12:00:00Z</published>
-    <updated>2026-10-06T12:00:00Z</updated>
-    <summary>A practical checklist for AI search: crawler access, server rendered content, entity schema, answer shaped pages, llms.txt, outside evidence, and measurement.</summary>
-    <content type="html">&lt;h1&gt;The AI search readiness checklist&lt;/h1&gt;
-&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-06"&gt;October 6, 2026&lt;/time&gt;&lt;/p&gt;
-&lt;p class="lead"&gt;&lt;a href="https://gerriscorp.com/guides/ai-assistants/"&gt;AI assistants&lt;/a&gt; answer questions by retrieving pages, reading them quickly, and quoting what's clear. This checklist covers what has to be true for your site to be retrieved, understood, and cited. Work through it in order; the early items block everything after them.&lt;/p&gt;
-
-&lt;h2&gt;1. Can AI crawlers reach you?&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;robots.txt&lt;/strong&gt; allows the crawlers you want. The main ones: GPTBot and OAI-SearchBot (OpenAI), ClaudeBot and Claude-SearchBot (Anthropic), PerplexityBot, Google-Extended (Gemini training), Applebot-Extended, Bingbot (which also feeds Copilot), and CCBot (Common Crawl).&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Your CDN and firewall&lt;/strong&gt; let them through. Cloudflare, Sucuri, and hosting firewalls can block &lt;a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/"&gt;AI crawlers&lt;/a&gt; by default, regardless of robots.txt. Check the setting and check the logs.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Pages respond quickly&lt;/strong&gt; and without errors. Retrieval systems working against a time limit skip slow pages.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Blocking AI crawlers is a legitimate business choice. Just make it deliberately, knowing that a blocked site can't be cited.&lt;/p&gt;
-
-&lt;h2&gt;2. Is your content in the HTML?&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;Fetch a key page with scripts turned off, or use "View source." Is the main text there?&lt;/li&gt;
-  &lt;li&gt;No important content hidden behind tabs, accordions, or "load more" buttons that require JavaScript to populate.&lt;/li&gt;
-  &lt;li&gt;Prices, specifications, hours, and addresses in text, not only in images or PDFs.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Googlebot renders JavaScript. Most AI crawlers don't. If the answer isn't in the HTML, most assistants will never see it.&lt;/p&gt;
-
-&lt;h2&gt;3. Do machines know who you are?&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Organization or LocalBusiness schema&lt;/strong&gt; on the home page, with your legal name, logo, address, phone, and founding date.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;sameAs links&lt;/strong&gt; from that schema to your official profiles: LinkedIn, Crunchbase, Wikipedia or Wikidata if you have them, and major directories.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Person schema&lt;/strong&gt; for founders and authors whose expertise matters.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;One description, everywhere.&lt;/strong&gt; The same name, the same one-sentence description, and the same facts on your site, your profiles, and directories.&lt;/li&gt;
-  &lt;li&gt;An &lt;strong&gt;About page&lt;/strong&gt; that states plainly who you are, what you do, where, since when, and for whom.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;4. Is your content shaped like an answer?&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;Each important page opens with a direct, one- or two-sentence answer to its main question.&lt;/li&gt;
-  &lt;li&gt;Sections are self-contained. A paragraph pulled out alone still makes sense, without "as mentioned above."&lt;/li&gt;
-  &lt;li&gt;Terms are defined where they're used. A glossary page helps.&lt;/li&gt;
-  &lt;li&gt;Specific numbers, dates, and names are stated rather than implied: prices, sizes, service areas, years.&lt;/li&gt;
-  &lt;li&gt;FAQs are written around questions your customers actually ask, with the answers visible on the page.&lt;/li&gt;
-  &lt;li&gt;Comparison pages are fair. Assistants are more willing to cite a balanced comparison than a sales pitch.&lt;/li&gt;
-  &lt;li&gt;Pages show who wrote them and when they were last updated.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;5. Have you published files for machines?&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/guides/xml-sitemaps/"&gt;XML sitemap&lt;/a&gt;&lt;/strong&gt; with accurate last-modified dates, submitted to Google and Bing.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;IndexNow&lt;/strong&gt; enabled, so Bing learns about changes within minutes.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;llms.txt&lt;/strong&gt; at your site root: a short Markdown summary of who you are with links to your most important pages. It's an emerging convention, inexpensive to add, and some AI tools already read it.&lt;/li&gt;
-  &lt;li&gt;Optionally, clean Markdown versions of key pages linked from llms.txt.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;6. Does the rest of the web agree?&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;Your &lt;a href="https://gerriscorp.com/services/google-business-profile/"&gt;Google Business Profile&lt;/a&gt;, Bing Places listing, and Apple Business Connect are complete and consistent.&lt;/li&gt;
-  &lt;li&gt;Industry directories and review sites list current information.&lt;/li&gt;
-  &lt;li&gt;You know which third-party pages assistants cite when they answer questions in your category, and whether you appear on them.&lt;/li&gt;
-  &lt;li&gt;Outdated or wrong information elsewhere has been corrected at the source where possible.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;7. Are you measuring it?&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;A fixed set of 20 to 50 prompts your buyers would ask, run across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's &lt;a href="https://christopherabraham.com/guides/missing-from-ai-overviews/"&gt;AI Overviews&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;The same prompts repeated monthly. Answers vary, so trends matter more than any single answer.&lt;/li&gt;
-  &lt;li&gt;For each run: whether you appear, how you're described, whether facts are correct, and which sources are cited.&lt;/li&gt;
-  &lt;li&gt;AI assistant referrals segmented in GA4, using referrers such as chatgpt.com, perplexity.ai, gemini.google.com, and copilot.microsoft.com.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;Where to start&lt;/h2&gt;
-&lt;p&gt;If you only do three things this month, make them these: confirm crawlers can reach you, confirm your main content is in the HTML, and make your About page and Organization schema say exactly who you are. Everything else builds on those.&lt;/p&gt;
-&lt;p&gt;For help running the checklist against your own site, see &lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AI SEO, GEO, and AEO&lt;/a&gt;. Terms used here are defined in the &lt;a href="https://christopherabraham.com/guides/glossary/"&gt;glossary&lt;/a&gt;.&lt;/p&gt;
-&lt;aside class="related" aria-label="Related reading"&gt;
-  &lt;h2&gt;Related reading&lt;/h2&gt;
-  &lt;p&gt;More guides on aI search and structured data:&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ai-catnip/"&gt;AI catnip for fall 2026: become the source worth citing&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/llms-txt/"&gt;How to write an llms.txt file&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/small-business-schema/"&gt;The schema markup a small business actually needs&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/reddit-ai-answers/"&gt;Reddit and AI answers: what a moderator wants brands to know&lt;/a&gt;&lt;/li&gt;
-  &lt;/ul&gt;
-  &lt;p&gt;When you want it done for you:&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-search/"&gt;AEO and GEO consulting for companies and agencies&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/schema/"&gt;Schema markup and entity SEO&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-visibility/"&gt;AI visibility: what the answer engines say about your business, and how to change it&lt;/a&gt;&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/aside&gt;
-&lt;aside class="help-box" aria-label="Get help"&gt;
-  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
-  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
-  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
-  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
-&lt;/aside&gt;
-&lt;h2&gt;Sources&lt;/h2&gt;
-&lt;ul class="sources"&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://platform.openai.com/docs/bots"&gt;OpenAI: Overview of OpenAI crawlers&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro"&gt;Google Search Central: Introduction to robots.txt&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://llmstxt.org/"&gt;The llms.txt proposal&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.indexnow.org/"&gt;IndexNow&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;aside class="author-box" aria-label="About the author"&gt;
   &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
