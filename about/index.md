@@ -1,6 +1,6 @@
 > Christopher Abraham is an SEO consultant in Arlington, VA, working on AI search, rendering forensics, and modern stacks, with SEO experience dating to 1998.
 >
-> Source: https://christopherabraham.com/about/ · Updated 2026-11-19 · By Christopher Abraham
+> Source: https://christopherabraham.com/about/ · Updated 2026-12-09 · By Christopher Abraham
 
 # About Christopher Abraham
 
@@ -82,5 +82,6 @@ For the technical inventory, every skill with the case study that proves it, see
 - [Gerris Corp](https://gerriscorp.com/), my consultancy since 2012, for reputation management, influencer marketing, and SEO.
 - [Case studies](https://christopherabraham.com/case-studies/), written up with the evidence and anonymized.
 - [Guides](https://christopherabraham.com/guides/) that show how I think about indexing, audits, schema, and AI search.
+- [My GitHub](https://github.com/chrisabraham), where my open-source tools live, including [connectsaver](https://github.com/chrisabraham/connectsaver), a read-only Claude Code plugin that triages my Upwork feed and drafts pitches in my voice.
 
-Updated November 19, 2026
+Updated December 9, 2026

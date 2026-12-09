@@ -6554,7 +6554,7 @@ Updated December 8, 2026
 ---
 
 Source: https://christopherabraham.com/about/
-Updated: 2026-11-19
+Updated: 2026-12-09
 
 # About Christopher Abraham
 
@@ -6636,8 +6636,9 @@ For the technical inventory, every skill with the case study that proves it, see
 - [Gerris Corp](https://gerriscorp.com/), my consultancy since 2012, for reputation management, influencer marketing, and SEO.
 - [Case studies](https://christopherabraham.com/case-studies/), written up with the evidence and anonymized.
 - [Guides](https://christopherabraham.com/guides/) that show how I think about indexing, audits, schema, and AI search.
+- [My GitHub](https://github.com/chrisabraham), where my open-source tools live, including [connectsaver](https://github.com/chrisabraham/connectsaver), a read-only Claude Code plugin that triages my Upwork feed and drafts pitches in my voice.
 
-Updated November 19, 2026
+Updated December 9, 2026
 
 
 ---
@@ -11576,7 +11577,7 @@ Updated: 2026-12-09
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 684 headings across 143 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 685 headings across 143 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -11910,6 +11911,7 @@ People are listed surname first. Cross-references point to related headings. For
 - compensation facts, [Recruiting Answers](https://christopherabraham.com/case-studies/recruiting-answers/)
 - competitors, local listings, **[Local Competitor Recon](https://christopherabraham.com/services/local-competitor-recon/)**
 - confidence, stating, [SEO Audit Deliverables](https://christopherabraham.com/guides/seo-audit-deliverables/)
+- connectsaver, [About](https://christopherabraham.com/about/)
 - consent mode, [GA4 and PageSpeed](https://christopherabraham.com/guides/ga4-pagespeed/), [Privacy](https://christopherabraham.com/privacy/)
 - consent tools, [Home](https://christopherabraham.com/), [SEO Audit](https://christopherabraham.com/services/seo-audit/), [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), **[Consent Banner](https://christopherabraham.com/case-studies/consent-banner/)**, [SEO Release QA](https://christopherabraham.com/services/seo-release-qa/)
   - prior-consent blocking, [Consent Banner](https://christopherabraham.com/case-studies/consent-banner/)
