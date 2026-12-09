@@ -996,11 +996,14 @@
     "guides/accessibility-seo-dividends",
     "guides/lynx-test",
     "guides/wordpress-seo-101",
-    "case-studies/podcast-site"
+    "case-studies/podcast-site",
+    "case-studies/dog-training-alt-text"
    ],
    "subs": {},
    "see": [],
-   "main": []
+   "main": [
+    "case-studies/dog-training-alt-text"
+   ]
   },
   "AltaVista": {
    "kind": "topic",
@@ -3854,7 +3857,8 @@
     "guides/accessible-websites",
     "guides/accessibility-seo-dividends",
     "guides/near-duplicates-and-h1s",
-    "guides/custom-extraction"
+    "guides/custom-extraction",
+    "case-studies/squarespace-titles-headings"
    ],
    "subs": {
     "what multiple H1s cost": [
@@ -7786,7 +7790,8 @@
     "case-studies/shopify-cleanup",
     "about/reviews",
     "services/website-builder-seo",
-    "about/skills"
+    "about/skills",
+    "case-studies/squarespace-titles-headings"
    ],
    "subs": {},
    "see": [],
@@ -7879,7 +7884,8 @@
     "guides/correct-ai-answers",
     "case-studies/shopify-cleanup",
     "case-studies/closet-locations",
-    "services/website-builder-seo"
+    "services/website-builder-seo",
+    "case-studies/squarespace-titles-headings"
    ],
    "subs": {
     "common mistakes": [
@@ -8182,7 +8188,9 @@
    "kind": "topic",
    "pages": [
     "guides/brand-name-in-titles",
-    "case-studies/profile-reinstated"
+    "case-studies/profile-reinstated",
+    "case-studies/squarespace-titles-headings",
+    "case-studies/sitemap-consolidation"
    ],
    "subs": {},
    "see": [],
@@ -8968,7 +8976,8 @@
     "services",
     "guides/small-business-schema",
     "services/website-builder-seo",
-    "about/skills"
+    "about/skills",
+    "case-studies/dog-training-alt-text"
    ],
    "subs": {},
    "see": [],
@@ -9003,7 +9012,8 @@
     "services/wordpress-seo",
     "services/static-sites",
     "guides/wordpress-seo-101",
-    "guides/cloudflare-wordpress"
+    "guides/cloudflare-wordpress",
+    "case-studies/sitemap-consolidation"
    ],
    "subs": {
     "attachment pages": [
@@ -9131,7 +9141,8 @@
     "guides/xml-sitemaps",
     "services/indexing-audit",
     "guides/why-google-wont-index-your-site",
-    "guides/out-of-stock-products"
+    "guides/out-of-stock-products",
+    "case-studies/sitemap-consolidation"
    ],
    "subs": {
     "split by page type": [
@@ -9374,6 +9385,9 @@
   "services/gbp-reinstatement",
   "services/github-pages-website",
   "guides/complete-compliance",
-  "guides/missing-from-ai-overviews"
+  "guides/missing-from-ai-overviews",
+  "case-studies/squarespace-titles-headings",
+  "case-studies/sitemap-consolidation",
+  "case-studies/dog-training-alt-text"
  ]
 }

@@ -1,6 +1,6 @@
 > Anonymized SEO case studies: hidden product content, consent tools blocking Google, React apps, migrations, programmatic indexing, schema, and local listings.
 >
-> Source: https://christopherabraham.com/case-studies/ · Updated 2026-10-07 · By Christopher Abraham
+> Source: https://christopherabraham.com/case-studies/ · Updated 2026-12-08 · By Christopher Abraham
 
 # Case studies
 
@@ -11,6 +11,8 @@ Each case explains the problem, my role, what I found, what was done and by whom
 - [Equipment retailer: product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/). Magento and Hyvä, Alpine.js, and a backlink spike kept on its own track.
 - [Film review site: a consent tool that emptied every article](https://christopherabraham.com/case-studies/consent-banner/). A cookie platform blocking the script that displayed the reviews.
 - [Event discovery app: 2,000 pages with no way in](https://christopherabraham.com/case-studies/event-app-links/). A React app, a 13-page spec, and testable fixes.
+- [Counselling practice on Squarespace: 64 pages given back their own headings](https://christopherabraham.com/case-studies/squarespace-titles-headings/). One H1 between 64 core pages, titles running to 162 characters, a fix the client caught failing, redone overnight and verified twice.
+- [Dog training company: 69 image alt texts written from the photos](https://christopherabraham.com/case-studies/dog-training-alt-text/). A 60 photo testimonial gallery and service dog images described one at a time, published in one monthly cycle, and verified in the live HTML.
 
 ## Modern stacks and migrations
 - [Junk removal company on a headless stack](https://christopherabraham.com/case-studies/headless-local/). Sanity, Vercel, and SEO changes merged through GitHub.
@@ -21,6 +23,7 @@ Each case explains the problem, my role, what I found, what was done and by whom
 ## Indexing at scale and recovery
 - [Trading card price site: 20,000 pages in the index](https://christopherabraham.com/case-studies/card-price-index/). Segmented sitemaps and parameter rules.
 - [Health-testing store: after the SEO plugin went dark](https://christopherabraham.com/case-studies/plugin-outage/). Recovery checked in Google and Bing.
+- [Therapy center: six legacy sitemap addresses, one sitemap](https://christopherabraham.com/case-studies/sitemap-consolidation/). Legacy, core, and plugin sitemaps routed to a single destination, with feeds settled as agreed and every address rechecked live.
 
 ## Entities, local, and AI search
 - [Custom closet brand: the company versus its first showroom](https://christopherabraham.com/case-studies/closet-locations/). Entity modeling and location pages.
@@ -33,4 +36,4 @@ Each case explains the problem, my role, what I found, what was done and by whom
 
 Almost every case comes down to the same gap: what a business believes its site says versus what crawlers and AI systems actually receive. Finding that gap, proving it, and closing it is the work. If one of these sounds familiar, [tell me about your site](https://christopherabraham.com/contact/).
 
-Updated October 7, 2026
+Updated December 8, 2026

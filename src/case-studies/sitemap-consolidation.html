@@ -1,0 +1,22 @@
+name: Therapy Center Sitemap Consolidation
+title: Case study: six sitemap addresses consolidated into one
+description: A Bay Area therapy center's WordPress site answered at six sitemap addresses. A pattern rule consolidated them onto one sitemap, verified address by address.
+keywords: sitemap consolidation, legacy sitemap redirects, WordPress feed cleanup
+updated: 2026-12-08
+---
+<h1>Therapy center: six legacy sitemap addresses consolidated onto one sitemap</h1>
+<p class="lead">A therapy center in the San Francisco Bay Area runs a WordPress site that had accumulated sitemap addresses the way WordPress sites do: the legacy sitemap index, the core WordPress sitemaps, and the SEO plugin's sitemaps, all live at once, some of them dead ends. The engagement set one destination, /sitemap.xml, routed every legacy address to it with a pattern rule the client's developer shipped, and verified each address live afterward.</p>
+
+<h2>The decisions</h2>
+<ul>
+  <li>One <a href="{root}guides/xml-sitemaps/">canonical sitemap address</a>: /sitemap.xml, serving 200.</li>
+  <li>Every legacy sitemap address redirects to it in one hop: the old index, the category and author sitemaps, the numbered post sitemaps, and the .xml.gz versions.</li>
+  <li>The comments feed returns 410 Gone. It is retired, not redirected.</li>
+  <li>The main feed routes to the blog, and the retreats feed returns 404, as agreed with the client.</li>
+</ul>
+
+<h2>How it was checked</h2>
+<p>The client approved all three redirect decisions on October 19, 2026, and her developer shipped the pattern rule that night. The recheck on October 20 fetched each address individually: sitemap_index.xml, category-sitemap.xml, author-sitemap.xml, wp-sitemap-posts-post-1.xml, post-sitemap.xml, and wp-sitemap.xml each returned a single 301 to /sitemap.xml, which served a clean 200. No chains, no loops. The verified result was reported to the client the same day, and an on-page SEO next-steps plan followed on October 21.</p>
+
+<h2>Status</h2>
+<p>The sitemap and feed work is complete and verified. This study claims that consolidation and its verification. The record holds no traffic measurement for the period after the fix, so it claims no traffic outcome.</p>
