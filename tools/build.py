@@ -209,6 +209,9 @@ FILES += ["guides/shrink-video-for-transcription"]
 FILES += ["guides/github-pages-website"]
 # Skills and offerings pass, November 5, 2026: Upwork reviews, coaching, and hosted-builder SEO.
 FILES += ["about/reviews", "services/seo-coaching", "services/website-builder-seo"]
+# The git-based websites flagship, December 12, 2026: the lead service, first in Technical SEO.
+FILES += ["services/git-based-websites"]
+SERVICE_GROUPS[0][1].insert(0, "services/git-based-websites/")
 _g = next(g for g in SERVICE_GROUPS if "services/seo-retainer/" in g[1])[1]
 _g.insert(_g.index("services/wordpress-seo/") + 1, "services/website-builder-seo/")
 _g.insert(_g.index("services/seo-retainer/"), "services/seo-coaching/")

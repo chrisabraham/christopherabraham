@@ -3303,6 +3303,7 @@
   "Git repositories": {
    "kind": "topic",
    "pages": [
+    "services/git-based-websites",
     "services/sitewide-technical-seo",
     "services/static-sites",
     "services/podcast-website",
@@ -3328,6 +3329,7 @@
   "GitHub": {
    "kind": "topic",
    "pages": [
+    "services/git-based-websites",
     "guides/ai-built-websites",
     "guides/seo-in-your-repository",
     "case-studies/headless-local",
@@ -9397,6 +9399,7 @@
   "guides/missing-from-ai-overviews",
   "case-studies/squarespace-titles-headings",
   "case-studies/sitemap-consolidation",
-  "case-studies/dog-training-alt-text"
+  "case-studies/dog-training-alt-text",
+  "services/git-based-websites"
  ]
 }

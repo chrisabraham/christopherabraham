@@ -4,7 +4,7 @@
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 685 headings across 143 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 685 headings across 144 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -514,12 +514,12 @@ People are listed surname first. Cross-references point to related headings. For
 - George Washington University, The, [About](https://christopherabraham.com/about/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - Georgetown University, [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [About](https://christopherabraham.com/about/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - German, [About](https://christopherabraham.com/about/)
-- Git repositories, [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), [Static Websites](https://christopherabraham.com/services/static-sites/), [Podcast Website SEO](https://christopherabraham.com/services/podcast-website/), [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), **[SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)**
+- Git repositories, [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), [Static Websites](https://christopherabraham.com/services/static-sites/), [Podcast Website SEO](https://christopherabraham.com/services/podcast-website/), [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), **[SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)**, [Git-Based Websites](https://christopherabraham.com/services/git-based-websites/)
   - history of Git, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
   - how Chris works in one, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
   - questions for an SEO, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
 
-- GitHub, [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/), [Card Price Index](https://christopherabraham.com/case-studies/card-price-index/)
+- GitHub, [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/), [Card Price Index](https://christopherabraham.com/case-studies/card-price-index/), [Git-Based Websites](https://christopherabraham.com/services/git-based-websites/)
   - README as an AI source, [AI Visibility Baseline](https://christopherabraham.com/case-studies/ai-visibility-baseline/)
 
 - GitHub Actions, [Podcast Site](https://christopherabraham.com/case-studies/podcast-site/), [Skills and Proof](https://christopherabraham.com/about/skills/)
