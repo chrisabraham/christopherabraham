@@ -6,7 +6,7 @@
 
 Most of the web now runs on website builders—Wix, Squarespace, page-builder WordPress—where every fix is a ticket, a plugin, or a prayer. My practice runs the other way. The sites I build, audit, and repair live in repositories: GitHub, Bitbucket, [GitHub Pages](https://christopherabraham.com/services/github-pages-website/), and the static generators—Hugo, Jekyll, Eleventy and their kin—that turn a codebase into a website. If your site is one of those, I don't need a login to your builder. I need your repo, and I work in it directly.
 
-That changes what an SEO engagement can be. A deep dive isn't a screenshot audit of rendered pages; it's a read of the whole codebase—templates, build pipeline, feeds, sitemaps, structured data, redirect logic, the works. A fix isn't a recommendation you hand to a developer and hope for. It's a commit: reviewed, versioned, reversible, and live the moment it ships. A holistic update—new information architecture, a design refresh, a platform cleanup—lands as one coherent revision across hundreds or thousands of files, not as six months of tickets.
+That changes what an SEO engagement can be. A deep dive isn't a screenshot audit of rendered pages; it's a read of the whole codebase—templates, build pipeline, feeds, sitemaps, structured data, redirect logic, the works. A fix isn't a recommendation you hand to a developer and hope for. It's a commit: reviewed, versioned, reversible, and live the moment it ships. A holistic update—new information architecture, a design refresh, a platform cleanup—lands as [one coherent revision](https://gerris.io/services/) across hundreds or thousands of files, not as six months of tickets.
 
 The frame, plainly: I'm not a web developer and I'm not a UX guy—I'm a repair shop. I fix git AMGs. Code-level repair is squarely in the offering: broken builds, failed pipelines, stale dependencies, busted themes, whole deployments fixed, repaired, and updated. New development and UX design are not the offering and never will be.
 
@@ -17,7 +17,7 @@ The frame, plainly: I'm not a web developer and I'm not a UX guy—I'm a repair 
 - **Holistic updates and revisions.** Whole-site passes shipped as clean, verified commits: hundreds of files changed in one motion, every page checked live afterward.
 - **Repo repair and rescue.** Broken builds, stranded branches, lost work recovered, pipelines that stopped deploying—brought back to a state where the site ships again.
 - **Migration into git.** A builder site rebuilt as a fast static property you actually own, with its search equity carried across.
-- **Ongoing repo stewardship.** Your site maintained the way I maintain my own fleet: in the open, in version control, every change accounted for.
+- **Ongoing repo stewardship.** Your site [maintained the way I maintain my own fleet](https://gerris.io/): in the open, in version control, every change accounted for.
 
 **The proof is the fleet.** Every property I publish—my weblog, my news site, my show site, my company sites—lives in a repository and is maintained this way, including single revisions that rebuilt and repushed hundreds of files in a day with every page verified live. This page is one of them.
 

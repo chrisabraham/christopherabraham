@@ -7,7 +7,7 @@
 Every service starts from the same place: find out what search engines and AI systems actually receive from your site, compare it with what you meant to publish, and close the gap. Pick the symptom closest to yours, or start with an [audit](https://christopherabraham.com/services/seo-audit/) if you aren't sure.
 
 ## Technical SEO
-- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, holistic updates, and repairs shipped as commits.
+- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, [holistic updates](https://gerris.io/services/), and repairs shipped as commits.
 - [Website inquiry audits](https://christopherabraham.com/services/inquiry-path-audit/): test contact buttons, form delivery, and the events counted as leads.
 - [Internal linking strategy](https://christopherabraham.com/services/internal-linking/): contextual text links, clear anchors, useful destinations, and a plan to stitch existing pages together.
 - [SEO release QA](https://christopherabraham.com/services/seo-release-qa/): independent checks of a named redesign, template update, or deployment, before and after it goes live.
