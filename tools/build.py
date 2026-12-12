@@ -150,7 +150,9 @@ LINKEDIN = "https://www.linkedin.com/in/chrisabraham"
 YOUTUBE = "https://www.youtube.com/@ChrisAbrahamShow"  # The Chris Abraham Show on YouTube
 GBP = "https://share.google/xZ98ksFq3nhO2OvuF"  # Google Business Profile "Chris Abraham" (verified)
 # Profiles and bylines published as Chris Abraham: the same person, for search engines and AI.
-PROFILES = [UPWORK, LINKEDIN, YOUTUBE, "https://chrisabraham.com/", "https://biznology.com/author/chrisabraham/",
+PROFILES = [UPWORK, LINKEDIN, YOUTUBE, "https://chrisabraham.com/", "https://gerris.ai/", "https://gerris.io/",
+            "https://gerriscorp.com/", "https://thechrisabrahamshow.com/", "https://objectivedailynews.com/",
+            "https://biznology.com/author/chrisabraham/",
             "https://www.huffpost.com/author/chris-abraham", "https://muckrack.com/chrisabraham",
             "https://rheingold.com/Associates/team_abraham.html", "https://www.reddit.com/user/chrisabraham/", "https://mastodon.social/@chrisa",
             "https://adage.com/author/chris-abraham/1797", "https://chrisabraham.net/"]
@@ -458,7 +460,8 @@ ORG = {
     "numberOfEmployees": {"@type": "QuantitativeValue", "value": 1},
     "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "telephone": "+1-202-352-5051",
                       "areaServed": [c for _, _, c in ENGLISH_SPEAKING], "availableLanguage": "English"}],
-    "sameAs": [UPWORK, LINKEDIN, GBP], "publishingPrinciples": SITE + "about/editorial-policy/",
+    "sameAs": [UPWORK, LINKEDIN, GBP, "https://gerris.ai/", "https://gerris.io/", "https://gerriscorp.com/"],
+    "publishingPrinciples": SITE + "about/editorial-policy/",
 }
 PERSON = {
     "@type": "Person", "@id": AUTHOR, "name": "Christopher Abraham", "givenName": "Christopher",
@@ -838,7 +841,7 @@ def render(p):
 <footer class="site-footer">
   <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="{CALENDLY}">Book a call</a>&nbsp;· <a href="{UPWORK}">Hire me on Upwork</a>&nbsp;· <a href="{LINKEDIN}">LinkedIn</a>&nbsp;· <a href="{YOUTUBE}">YouTube</a></p>
   <p>© {TODAY[:4]} Christopher Abraham, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}about/editorial-policy/">How I write</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}about/colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a></p>
-  <p>My other sites: <a href="https://gerriscorp.com/">Gerris Corp</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a></p>
+  <p>My other sites: <a href="https://gerriscorp.com/">Gerris Corp</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://gerris.io/">Gerris.io</a>, repo-native website operations&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
   <p>Unless a page says otherwise, everything I wrote or made here is free to reuse under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit me and link&nbsp;back.</p>
   <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
@@ -1105,7 +1108,7 @@ llms = f"""# Christopher Abraham, SEO consultant
 
 > {ORG["description"]} Based in Arlington, Virginia. Building websites since 1994 and doing SEO since 1998.
 
-Every engagement starts with a scoped, paid audit or diagnostic. Contact: {EMAIL}, {PHONE}, {CALENDLY} (book a 30 minute call), or {UPWORK}. Also published as Chris Abraham: {LINKEDIN}, https://biznology.com/author/chrisabraham/, and https://www.huffpost.com/author/chris-abraham. Each link below goes to the Markdown version of a page; the HTML version is the same URL without index.md.
+Every engagement starts with a scoped, paid audit or diagnostic. Contact: {EMAIL}, {PHONE}, {CALENDLY} (book a 30 minute call), or {UPWORK}. Also published as Chris Abraham: {LINKEDIN}, https://biznology.com/author/chrisabraham/, and https://www.huffpost.com/author/chris-abraham. His other sites: https://gerris.ai/ (AI search visibility), https://gerris.io/ (repo-native website operations), https://gerriscorp.com/ (the consultancy), https://thechrisabrahamshow.com/ (the show), and https://objectivedailynews.com/ (the news site). Each link below goes to the Markdown version of a page; the HTML version is the same URL without index.md.
 """ + "".join(f"\n## {title}\n\n" + "".join(f"- [{p['h1']}]({p['url']}index.md): {p['description']}\n" for p in group)
               for title, group in sections) + f"""
 ## Optional
