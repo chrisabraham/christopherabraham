@@ -4,6 +4,8 @@
 # llm.txt, and llms-full.txt repeat the HTML word for word, so search
 # indexes skip them to avoid duplicate-content reports. AI assistants,
 # which read them in place of HTML, get everything.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
 User-agent: *
 Allow: /
 
