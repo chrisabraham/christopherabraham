@@ -714,6 +714,19 @@ RELME = '\n<link rel="me" href="https://mastodon.social/@chrisa">'  # Mastodon p
 SPECULATION = """
 <script type="speculationrules">{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": ["/*.md", "/*.txt", "/*.xml"]}}]}, "eagerness": "moderate"}]}</script>"""
 
+# MailerLite universal snippet: loads the Gerris Weekly signup form embedded in
+# every page's footer (the ml-embedded div in the page template below).
+MAILERLITE = """
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->"""
+
 
 # Per-page share cards (tools/cards.py): the site card's slate bar, CA monogram, and headshot.
 def _card_chrome(im, d, W, H, M):
@@ -780,7 +793,7 @@ def render(p):
 <link rel="alternate" type="application/atom+xml" title="SEO guides by Christopher Abraham" href="{r}feed.xml">
 <link rel="alternate" type="text/plain" title="llms.txt" href="{r}llms.txt">
 <link rel="sitemap" type="application/xml" href="{r}sitemap.xml">
-<meta name="theme-color" content="#ffffff">{GA}{SPECULATION}{RELME}
+<meta name="theme-color" content="#ffffff">{GA}{MAILERLITE}{SPECULATION}{RELME}
 <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
 <meta property="og:site_name" content="Christopher Abraham">
 <meta property="og:locale" content="en_US">
@@ -827,6 +840,7 @@ def render(p):
   <p>© {TODAY[:4]} Christopher Abraham, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}about/editorial-policy/">How I write</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}about/colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a></p>
   <p>My other sites: <a href="https://gerriscorp.com/">Gerris Corp</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a></p>
   <p>Unless a page says otherwise, everything I wrote or made here is free to reuse under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit me and link&nbsp;back.</p>
+  <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
 </div>
 </body>
