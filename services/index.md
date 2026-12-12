@@ -7,6 +7,7 @@
 Every service starts from the same place: find out what search engines and AI systems actually receive from your site, compare it with what you meant to publish, and close the gap. Pick the symptom closest to yours, or start with an [audit](https://christopherabraham.com/services/seo-audit/) if you aren't sure.
 
 ## Technical SEO
+- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, holistic updates, and repairs shipped as commits.
 - [Website inquiry audits](https://christopherabraham.com/services/inquiry-path-audit/): test contact buttons, form delivery, and the events counted as leads.
 - [Internal linking strategy](https://christopherabraham.com/services/internal-linking/): contextual text links, clear anchors, useful destinations, and a plan to stitch existing pages together.
 - [SEO release QA](https://christopherabraham.com/services/seo-release-qa/): independent checks of a named redesign, template update, or deployment, before and after it goes live.
@@ -44,6 +45,15 @@ Every service starts from the same place: find out what search engines and AI sy
 - [Squarespace, Wix, Webflow, and HubSpot SEO](https://christopherabraham.com/services/website-builder-seo/): page settings, headings, redirects, schema, and moves between hosted builders.
 - [SEO coaching and consultations](https://christopherabraham.com/services/seo-coaching/): one-to-one sessions in your own Search Console and site, with written notes after each call.
 - [Monthly SEO retainer](https://christopherabraham.com/services/seo-retainer/): steady monitoring, fixes, and reporting from a senior consultant.
+
+## The full menu
+- [AI visibility audit](https://christopherabraham.com/services/ai-visibility/): how ChatGPT, Perplexity, and Google's AI answers describe you today, and who they name instead. $750 flat.
+- [Answer-engine presence (AEO, GEO, AIO)](https://christopherabraham.com/services/ai-search/): the work that gets you named: claim sprints from $1,500, presence programs priced on inquiry.
+- **Online reputation management**: what search says about you, repaired at the source and defended over time. Programs priced on inquiry.
+- **Perception management**: the long game: how a person or a company is found, read, and believed. Priced on inquiry.
+- **Crisis management and response**: when the first page turns on you, speed and judgment are the product. Engagements priced on inquiry, retainers available.
+- **Influencer and blogger outreach**: hand-built outreach to the people whose audiences you need—researched, personal, and followed through. Priced per campaign.
+- **Handmade bespoke backlinks**: links earned and placed one at a time, vetted domain by domain—no packages, no networks, no PBNs. Vetting passes from $100 per 40 domains; production priced on inquiry.
 
 ## How each service is delivered
 

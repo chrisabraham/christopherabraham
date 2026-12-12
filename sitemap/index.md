@@ -19,6 +19,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Index](https://christopherabraham.com/site-index/): every person, tool, platform, and topic on the site, A to Z, with links to the pages that cover each one.
 
 ## Technical SEO
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/): Your site lives in a GitHub or Bitbucket repo? I work in the repo: deep SEO audits in the code, holistic updates, and repairs shipped as commits.
 - [Sitewide technical SEO: crawl, trace, fix, recrawl](https://christopherabraham.com/services/sitewide-technical-seo/): I crawl every URL on your site, trace each problem to the template, component, or script behind it, fix the cause once, then crawl again to prove it held.
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/): A technical SEO audit that answers one question with evidence: why traffic fell or stalled, the mechanism behind it, and which fixes should come first.
 - [Indexing repair](https://christopherabraham.com/services/indexing/): Fix Google indexing problems: pages crawled but not indexed, discovered but never crawled, soft 404s, canonical conflicts, and sitemaps that mislead.

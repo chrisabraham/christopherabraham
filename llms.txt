@@ -6,6 +6,7 @@ Every engagement starts with a scoped, paid audit or diagnostic. Contact: cja@we
 
 ## Technical SEO
 
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/index.md): Your site lives in a GitHub or Bitbucket repo? I work in the repo: deep SEO audits in the code, holistic updates, and repairs shipped as commits.
 - [Sitewide technical SEO: crawl, trace, fix, recrawl](https://christopherabraham.com/services/sitewide-technical-seo/index.md): I crawl every URL on your site, trace each problem to the template, component, or script behind it, fix the cause once, then crawl again to prove it held.
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/index.md): A technical SEO audit that answers one question with evidence: why traffic fell or stalled, the mechanism behind it, and which fixes should come first.
 - [Indexing repair](https://christopherabraham.com/services/indexing/index.md): Fix Google indexing problems: pages crawled but not indexed, discovered but never crawled, soft 404s, canonical conflicts, and sitemaps that mislead.

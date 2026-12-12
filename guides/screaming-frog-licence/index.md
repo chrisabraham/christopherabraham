@@ -131,9 +131,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [What a technical SEO audit should give you](https://christopherabraham.com/guides/seo-audit-deliverables/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
