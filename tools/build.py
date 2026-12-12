@@ -615,6 +615,23 @@ def related_html(p, r):
     return ""
 
 
+def suggested_next_html(p, r):
+    # Suggested next (2026-12-12): a page with no related block closes with a
+    # pointer to a sibling page in its own section, the TCAS pattern.
+    parts = [s for s in p["path"].split("/") if s]
+    sibs = []
+    if len(parts) >= 2:
+        sibs = [q for q in pages if q["path"].startswith(parts[0] + "/") and q["path"].count("/") == 2 and q["path"] != p["path"]]
+    if not sibs and p["path"] != "services/":
+        q = by_path.get("services/")
+        sibs = [q] if q else []
+    if not sibs:
+        return ""
+    q = sibs[pages.index(p) % len(sibs)]
+    return (f'\n<aside class="related" aria-label="Suggested next">\n  <h2>Suggested next</h2>\n'
+            f'  <p>If this page was useful, read this next: <a href="{r}{q["path"]}">{html.escape(q["h1"])}</a>.</p>\n</aside>')
+
+
 def body_html(p, *, contents=True):
     r = p["root"] or "./"
     body = p["body"].replace("{root}", r)
@@ -641,6 +658,8 @@ def body_html(p, *, contents=True):
   <p>Every engagement starts with a conversation about your site and what you need. Pick whichever route suits you.</p>
   <p><a class="button" href="{CALENDLY}">Book a 30 minute call</a> <a class="button" href="{UPWORK}">Hire me on Upwork</a></p>
 </aside>"""
+    if 'class="related"' not in body:
+        body += suggested_next_html(p, r)
     if p["sources"]:
         body += ('\n<h2>Sources</h2>\n<ul class="sources">\n'
                  + "".join(f'  <li><a href="{u}">{html.escape(label)}</a></li>\n' for label, u in p["sources"]) + "</ul>")
