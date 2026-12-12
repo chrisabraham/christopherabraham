@@ -57,4 +57,8 @@ Google decides every one of these cases, on its own schedule, and no tier promis
 
 Two paths, both simple. Buy through [Upwork](https://www.upwork.com/freelancers/chrisjabraham) as a fixed price contract, or [book a thirty minute call](https://calendly.com/chrisabraham/30) first if the question list or the tier needs ten minutes of talk. Scope and price are confirmed in writing before work starts. Nothing on this page carries a guarantee: each product delivers the report or the case work described, and the findings are yours to keep, hand to your own developers, or bring back here for the fix work.
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated October 29, 2026

@@ -34,4 +34,8 @@ That is the work I sell, and I sell it in pieces so you can stop wherever it sto
 
 If you have never actually read what the machine says about your business, you are flying on instruments somebody else set. Let's have a chat about it. I can help. Thirty minutes, bring your website and the searches you wish you won: [book a 30 minute call](https://calendly.com/chrisabraham/30).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated October 29, 2026
