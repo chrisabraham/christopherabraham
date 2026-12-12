@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://christopherabraham.com/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://christopherabraham.com/logo.png</image:loc></image:image>
     <image:image><image:loc>https://christopherabraham.com/social-card.png</image:loc></image:image>
   </url>
@@ -578,10 +578,10 @@
   </url>
   <url>
     <loc>https://christopherabraham.com/sitemap/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://christopherabraham.com/site-index/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

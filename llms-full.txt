@@ -1,23 +1,23 @@
 # Christopher Abraham: full text of christopherabraham.com
 
 > Independent SEO consulting by Christopher Abraham: technical SEO audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search visibility, and local SEO.
-> Built 2026-12-09. Quote freely with attribution and a link to the source page.
+> Built 2026-12-12. Quote freely with attribution and a link to the source page.
 
 
 ---
 
 Source: https://christopherabraham.com/
-Updated: 2026-10-15
+Updated: 2026-12-12
 
 # Senior SEO help, from the person who does the work
 
 I'm Christopher Abraham, an independent SEO consultant. When traffic drops, pages vanish from Google, or AI assistants describe your business wrong, I find the cause, write the fix, and make sure it lands. You work with me directly, from the first audit to the last verification crawl.
 
-This year's work looks like this: GEO and AEO audits that test what ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's AI Overviews say about a business; rendering forensics on React, Next.js, and Hyvä builds; SEO changes merged through GitHub on headless stacks; and AI-assisted analysis of a site's code before a migration. The fundamentals carry across every engine. Pages that load fast, render cleanly, say plainly what they are about, and carry accurate structured data get crawled, indexed, ranked, and quoted.
+This year's work looks like this: GEO and AEO audits that test what ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's AI Overviews say about a business; rendering forensics on React, Next.js, and Hyvä builds; SEO changes merged through GitHub on headless stacks; and analysis of a site's code before a migration. The fundamentals carry across every engine. Pages that load fast, render cleanly, say plainly what they are about, and carry accurate structured data get crawled, indexed, ranked, and quoted.
 
 I know those fundamentals cold because I've been practicing them a long time: I built my first websites in 1994 and started doing search engine optimization in 1998, back when the job meant hand-editing meta tags for AltaVista. Every shift since then, from links to mobile to AI answers, has been one more thing to learn, and learning it is my favorite part of the job.
 
-I use OpenAI Codex and Claude Code as my primary coding assistants, alongside GitHub Copilot, Gemini, Grok, and occasional Perplexity research. My approach is platform agnostic: I choose the tool to suit the task and verify what it produces.
+My approach is platform agnostic: I choose the tool to suit the task and verify what it produces.
 
 ## Problems I solve
 - **Traffic dropped and nobody knows why.** A [technical SEO audit](https://christopherabraham.com/services/seo-audit/) that ends with a cause, evidence, and a ranked list of fixes.
@@ -26,7 +26,7 @@ I use OpenAI Codex and Claude Code as my primary coding assistants, alongside Gi
 - **ChatGPT has never heard of the business.** [AI SEO, GEO, and AEO](https://christopherabraham.com/services/ai-search/): being understood and cited by answer engines.
 - **A platform move is coming next month.** [Migration planning and 301 redirect maps](https://christopherabraham.com/services/migrations/) that carry your rankings across.
 - **Pages are slow.** [Core Web Vitals and Cloudflare](https://christopherabraham.com/services/site-speed/) work measured in field data.
-- **Customers can't find the business on the map.** [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/) alignment.
+- **Customers can't find the business on the map, or the profile is suspended and the appeal already failed.** [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/) work. My specialty is recovering difficult-to-recover profiles and getting difficult-to-list businesses listed: suspensions, rejected appeals, hijacked or merged listings, duplicates, and verification loops.
 
 The complete list, including [schema markup](https://christopherabraham.com/services/schema/), [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/), [ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), and [monthly retainers](https://christopherabraham.com/services/seo-retainer/), is on the [services page](https://christopherabraham.com/services/).
 
@@ -84,7 +84,7 @@ Send me your site's address and a sentence about what's wrong. Email [cja@well.c
 
 [Contact me](https://christopherabraham.com/contact/) [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 15, 2026
+Updated December 12, 2026
 
 
 ---
@@ -11395,7 +11395,7 @@ Updated November 5, 2026
 ---
 
 Source: https://christopherabraham.com/sitemap/
-Updated: 2026-12-09
+Updated: 2026-12-12
 
 # Site map
 
@@ -11567,13 +11567,13 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [llm.txt](https://christopherabraham.com/llm.txt): the same summary as llms.txt, at the other common address.
 - [robots.txt](https://christopherabraham.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
 
-Updated December 9, 2026
+Updated December 12, 2026
 
 
 ---
 
 Source: https://christopherabraham.com/site-index/
-Updated: 2026-12-09
+Updated: 2026-12-12
 
 # Index
 
@@ -12960,4 +12960,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
-Updated December 9, 2026
+Updated December 12, 2026
