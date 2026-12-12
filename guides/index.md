@@ -116,4 +116,8 @@ New and updated guides appear in the [full-text RSS feed](https://christopherabr
 
 If you've worked through a guide and the problem is still there, that's usually the point where a second set of eyes on the actual site helps. Every engagement begins with a scoped audit; see the [services](https://christopherabraham.com/services/) or [get in touch](https://christopherabraham.com/contact/).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated November 19, 2026

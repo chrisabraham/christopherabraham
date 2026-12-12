@@ -40,4 +40,8 @@ If you found me there, send an invitation or a message to Christopher A. directl
 
 I work from Arlington, Virginia 22204, on US Eastern time, with clients across the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand. My process is on [Hire Me](https://christopherabraham.com/hire-me/), and practical questions are answered in the [FAQ](https://christopherabraham.com/faq/).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated October 27, 2026

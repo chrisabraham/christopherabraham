@@ -26,6 +26,10 @@ While I worked on it, the gym's Business Profile reports showed monthly interact
 
 Start with the name and the facts, then the pages. A listing that matches the real business, a site that answers each audience separately, and monthly numbers the owner can read in a minute are still the core of the job. For gyms, studios, and clinics with more than one location, the next step is a page and a profile per location that clearly belong to one company. See [local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/).
 
+## Suggested next
+
+If this page was useful, read this next: [Custom closet brand: separating the company from its first showroom](https://christopherabraham.com/case-studies/closet-locations/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 7, 2026

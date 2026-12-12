@@ -27,6 +27,10 @@ An earlier completion claim on this work had failed, and the client caught it: o
 
 Both stages are complete and live-verified. The blog side of the audit (31 posts, one shared title) is recorded as a finding with its root cause fixed; the per-post title pass on the last batch was still partial at the last verification, and this study claims the core pages only.
 
+## Suggested next
+
+If this page was useful, read this next: [My own podcast: 458 episodes, each with a page of its own](https://christopherabraham.com/case-studies/podcast-site/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 8, 2026

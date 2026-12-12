@@ -84,6 +84,10 @@ Send me your site's address and a sentence about what's wrong. Email [cja@well.c
 
 [Contact me](https://christopherabraham.com/contact/) [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated December 12, 2026
 
 
@@ -184,7 +188,7 @@ Updated: 2026-11-19
 Every service starts from the same place: find out what search engines and AI systems actually receive from your site, compare it with what you meant to publish, and close the gap. Pick the symptom closest to yours, or start with an [audit](https://christopherabraham.com/services/seo-audit/) if you aren't sure.
 
 ## Technical SEO
-- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, [holistic updates](https://gerris.io/services/), and repairs shipped as commits.
+- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, holistic updates, and repairs shipped as commits.
 - [Website inquiry audits](https://christopherabraham.com/services/inquiry-path-audit/): test contact buttons, form delivery, and the events counted as leads.
 - [Internal linking strategy](https://christopherabraham.com/services/internal-linking/): contextual text links, clear anchors, useful destinations, and a plan to stitch existing pages together.
 - [SEO release QA](https://christopherabraham.com/services/seo-release-qa/): independent checks of a named redesign, template update, or deployment, before and after it goes live.
@@ -1494,6 +1498,10 @@ New and updated guides appear in the [full-text RSS feed](https://christopherabr
 ## When a guide isn't enough
 
 If you've worked through a guide and the problem is still there, that's usually the point where a second set of eyes on the actual site helps. Every engagement begins with a scoped audit; see the [services](https://christopherabraham.com/services/) or [get in touch](https://christopherabraham.com/contact/).
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
 Updated November 19, 2026
 
@@ -5770,6 +5778,10 @@ If you'd rather have this done than do it yourself, it's exactly the work I do f
 
 Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+If this page was useful, read this next: [The Search Generative AI setting, checked property by property](https://christopherabraham.com/guides/search-generative-ai-setting-check/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 
@@ -5883,6 +5895,10 @@ Each case explains the problem, my role, what I found, what was done and by whom
 
 Almost every case comes down to the same gap: what a business believes its site says versus what crawlers and AI systems actually receive. Finding that gap, proving it, and closing it is the work. If one of these sounds familiar, [tell me about your site](https://christopherabraham.com/contact/).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated December 8, 2026
 
 
@@ -5919,6 +5935,10 @@ During the same months, a burst of spam backlinks from cloud-hosting ranges arri
 ## The lesson
 
 Page weight and word count can disagree wildly. When a heavy page yields little text to a crawler, look for content waiting on an interaction that bots never perform. More on this pattern under [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/).
+
+## Suggested next
+
+If this page was useful, read this next: [Therapy center: six legacy sitemap addresses consolidated onto one sitemap](https://christopherabraham.com/case-studies/sitemap-consolidation/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -5963,6 +5983,10 @@ Side-by-side browser sessions, one consenting and one not, showed the tabs empty
 
 Consent platforms are installed by legal and marketing teams and almost never tested against crawlers. If your site uses one, load a page with consent declined and check what's left. See [reading the Page indexing report](https://christopherabraham.com/guides/page-indexing-report/). When the content depends on a script, my [JavaScript SEO work](https://christopherabraham.com/services/javascript-seo/) starts with exactly this test: the page as a crawler gets it, compared with the page a person sees.
 
+## Suggested next
+
+If this page was useful, read this next: [Dog training company: 69 image alt texts, written from the photos themselves](https://christopherabraham.com/case-studies/dog-training-alt-text/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated November 19, 2026
@@ -5998,6 +6022,10 @@ Every item had a test anyone could run, for example "event links appear in the s
 ## The takeaway
 
 Good pages can still be invisible if nothing links to them in a way crawlers understand. Real links in real HTML remain the foundation of discovery. More under [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/).
+
+## Suggested next
+
+If this page was useful, read this next: [Equipment retailer: product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6038,6 +6066,10 @@ On headless sites, SEO lives in templates, routes, and build settings. Working t
 
 Core fixes are live and verified, with a final audit under way. See [JavaScript and headless SEO](https://christopherabraham.com/services/javascript-seo/).
 
+## Suggested next
+
+If this page was useful, read this next: [Film review site: a consent tool that emptied every article for Google](https://christopherabraham.com/case-studies/consent-banner/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 6, 2026
@@ -6071,6 +6103,10 @@ Blurry images from the image CDN, script and stylesheet errors, instability, and
 ## The point
 
 Migrations rarely fail on launch day. They fail weeks later, through media still on the old host, missing redirects, and stories told too early. Read my [rules for 301 redirects](https://christopherabraham.com/guides/redirect-rules/) or see [migration services](https://christopherabraham.com/services/migrations/).
+
+## Suggested next
+
+If this page was useful, read this next: [Event discovery app: 2,000 pages with no way in](https://christopherabraham.com/case-studies/event-app-links/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6110,6 +6146,10 @@ The audit and the first product pass are delivered. Remaining items, including t
 
 A platform move isn't finished when the new store launches. It's finished when every old URL lands somewhere useful and the new theme's markup is checked rather than trusted. See [ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/).
 
+## Suggested next
+
+If this page was useful, read this next: [Junk removal company on a headless stack: SEO through the repository](https://christopherabraham.com/case-studies/headless-local/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 6, 2026
@@ -6147,6 +6187,10 @@ Because the site is built by developers, fixes go through the repository. Seeing
 
 Ongoing. I'm not claiming recovery numbers here; at this scale, indexing moves over weeks and months, and honest reporting means waiting for the trend. See [indexing repair](https://christopherabraham.com/services/indexing/).
 
+## Suggested next
+
+If this page was useful, read this next: [Medical clinic: WordPress to Next.js without losing the trail](https://christopherabraham.com/case-studies/clinic-migration/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 6, 2026
@@ -6183,6 +6227,10 @@ I tracked several indicators over time rather than trusting one dashboard, and t
 ## Status
 
 Recovery checks continue, with redirects, merchant structured data, and crawler policy as possible next steps. Related: [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/) and [Search Console setup](https://christopherabraham.com/services/search-console/).
+
+## Suggested next
+
+If this page was useful, read this next: [Fly fishing shop: cleaning up after Squarespace to Shopify](https://christopherabraham.com/case-studies/shopify-cleanup/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6232,6 +6280,10 @@ When every page and listing describes the business the same way, search engines 
 
 Delivered. See [schema markup and entity SEO](https://christopherabraham.com/services/schema/) and [local SEO](https://christopherabraham.com/services/local-seo/).
 
+## Suggested next
+
+If this page was useful, read this next: [Trading card price site: managing 20,000 pages in Google's index](https://christopherabraham.com/case-studies/card-price-index/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 6, 2026
@@ -6270,6 +6322,10 @@ Google restored the profile in February 2025.
 
 Google gives no timetable and no guarantee for appeals, and two cases that look alike can end differently. For that reason a suspension now starts with a paid written assessment: the likely trigger, the proof Google will expect, and an honest view of the odds. If an appeal makes sense, it's quoted on its own. I take the same approach with harder situations, like duplicate records, listings stranded with a former agency, or an established listing that should be repaired rather than replaced. See [local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/).
 
+## Suggested next
+
+If this page was useful, read this next: [Health-testing store: recovering after the SEO plugin went dark](https://christopherabraham.com/case-studies/plugin-outage/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 6, 2026
@@ -6303,6 +6359,10 @@ While I worked on it, the gym's Business Profile reports showed monthly interact
 ## What I'd do the same way today
 
 Start with the name and the facts, then the pages. A listing that matches the real business, a site that answers each audience separately, and monthly numbers the owner can read in a minute are still the core of the job. For gyms, studios, and clinics with more than one location, the next step is a page and a profile per location that clearly belong to one company. See [local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/).
+
+## Suggested next
+
+If this page was useful, read this next: [Custom closet brand: separating the company from its first showroom](https://christopherabraham.com/case-studies/closet-locations/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6345,6 +6405,10 @@ Careers questions are a clean test of AI visibility because the facts are specif
 ## Status
 
 Recommendations delivered; the engagement is paused. See [AI SEO, GEO, and AEO](https://christopherabraham.com/services/ai-search/) or the [AI search readiness checklist](https://christopherabraham.com/guides/ai-search-checklist/).
+
+## Suggested next
+
+If this page was useful, read this next: [Therapy practice: a suspended Business Profile restored](https://christopherabraham.com/case-studies/profile-reinstated/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6390,6 +6454,10 @@ The full run cost $1.88 in API fees and took about fifteen minutes. The same six
 
 The errors on the sites I build from code were corrected the same day, and the older profile page is next. Outreach follows, and the next run will show whether the open questions start to name me. See [AEO and GEO consulting](https://christopherabraham.com/services/ai-search/) for the same audit on your brand.
 
+## Suggested next
+
+If this page was useful, read this next: [Private training gym: a brand name Google kept misreading](https://christopherabraham.com/case-studies/training-gym/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 14, 2026
@@ -6431,6 +6499,10 @@ On one episode I misidentified a car I'd photographed. The episode's page now ca
 
 A podcast feed already holds everything a website needs. What keeps the site honest and current is a set of rules the build enforces every day. If you want the same for your show, see [podcast website SEO](https://christopherabraham.com/services/podcast-website/).
 
+## Suggested next
+
+If this page was useful, read this next: [AI research company: accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 15, 2026
@@ -6464,6 +6536,10 @@ The old host also ran the domain's DNS, so canceling hosting would have taken DN
 ## The point
 
 A small site gets the same discipline as a large one: count every URL first, keep the ones you can, and redirect the rest. The same approach carried a [medical clinic from WordPress to Next.js](https://christopherabraham.com/case-studies/clinic-migration/). See my [migration services](https://christopherabraham.com/services/migrations/).
+
+## Suggested next
+
+If this page was useful, read this next: [My own consultancy: an AI visibility baseline, with nothing redacted](https://christopherabraham.com/case-studies/ai-visibility-baseline/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6500,6 +6576,10 @@ An earlier completion claim on this work had failed, and the client caught it: o
 
 Both stages are complete and live-verified. The blog side of the audit (31 posts, one shared title) is recorded as a finding with its root cause fixed; the per-post title pass on the last batch was still partial at the last verification, and this study claims the core pages only.
 
+## Suggested next
+
+If this page was useful, read this next: [My own podcast: 458 episodes, each with a page of its own](https://christopherabraham.com/case-studies/podcast-site/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 8, 2026
@@ -6528,6 +6608,10 @@ The client approved all three redirect decisions on October 19, 2026, and her de
 
 The sitemap and feed work is complete and verified. This study claims that consolidation and its verification. The record holds no traffic measurement for the period after the fix, so it claims no traffic outcome.
 
+## Suggested next
+
+If this page was useful, read this next: [A serialized novel: 17 years of Movable Type URLs, all kept](https://christopherabraham.com/case-studies/movable-type-novel/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 8, 2026
@@ -6555,6 +6639,10 @@ A dog training company in Boulder, Colorado, runs its site on Wix under a $300 m
 ## How it was checked
 
 All 9 individual page edits were verified in the published HTML after the session, and 11 of the gallery images were independently spot-checked in the live gallery. Two internal links the audit also called for were deferred to the December cycle in the client email itself, so they are not claimed here. Search performance in the record predates these edits, and nothing in it attributes any movement to the alt-text work, so this study does not either. [Alt text is accessibility work first](https://christopherabraham.com/guides/accessibility-seo-dividends/): it puts a description where a description was missing, and the verification standard is that the words are live and match the photos.
+
+## Suggested next
+
+If this page was useful, read this next: [Counselling practice on Squarespace: 64 pages given back their own headings](https://christopherabraham.com/case-studies/squarespace-titles-headings/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6647,6 +6735,10 @@ For the technical inventory, every skill with the case study that proves it, see
 - [Case studies](https://christopherabraham.com/case-studies/), written up with the evidence and anonymized.
 - [Guides](https://christopherabraham.com/guides/) that show how I think about indexing, audits, schema, and AI search.
 - [My GitHub](https://github.com/chrisabraham), where my open-source tools live, including [connectsaver](https://github.com/chrisabraham/connectsaver), a read-only Claude Code plugin that triages my Upwork feed and drafts pitches in my voice.
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
 Updated December 9, 2026
 
@@ -6771,6 +6863,10 @@ Want this on your site? [Send me the URL and the problem](https://christopherabr
 
 I separate the pages already on a site from newly published pages when interpreting growth, record the filters behind a comparison, and distinguish a deployed fix from a later change in search performance. My guide to [Search Console comparisons](https://christopherabraham.com/guides/search-console-comparisons/) sets out that method so a client can question the conclusion and inspect the evidence.
 
+## Suggested next
+
+If this page was useful, read this next: [How these pages are written and checked](https://christopherabraham.com/about/editorial-policy/).
+
 Updated October 24, 2026
 
 
@@ -6855,6 +6951,10 @@ A polymath is a big word for a modest man, so I'll settle for generalist with a 
 
 Links to books and films on Amazon carry my Amazon Associates tag. As an Amazon Associate I earn from qualifying purchases.
 
+## Suggested next
+
+If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
+
 Updated October 6, 2026
 
 
@@ -6908,6 +7008,10 @@ If you find an error, email [cja@well.com](mailto:cja@well.com) with the page an
 
 This is a one-person practice. My background, credentials, and the third-party sources that confirm them are on the [About page](https://christopherabraham.com/about/), and the life behind the work is [off the clock](https://christopherabraham.com/about/off-the-clock/). You can also find me on [Upwork](https://www.upwork.com/freelancers/chrisjabraham) and [LinkedIn](https://www.linkedin.com/in/chrisabraham), or [get in touch directly](https://christopherabraham.com/contact/).
 
+## Suggested next
+
+If this page was useful, read this next: [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/).
+
 Updated October 15, 2026
 
 
@@ -6946,6 +7050,10 @@ GitHub Pages serves the static files over HTTPS, and Cloudflare handles DNS. Not
 The source is public at [github.com/chrisabraham/christopherabraham](https://github.com/chrisabraham/christopherabraham). The site launched on October 6, 2026, the same day the first line of it was written.
 
 As an Amazon Associate I earn from qualifying purchases.
+
+## Suggested next
+
+If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
 
 Updated October 15, 2026
 
@@ -7000,6 +7108,10 @@ I quote every engagement as a fixed fee. Audits are scoped and priced before the
 I sell expertise, diagnosis, and hands-on work. Rankings, indexing decisions, AI answers, and Google Business Profile reviews belong to the platforms, and each one decides on its own schedule. So I commit to the work and the evidence, and I report honestly on what the platforms do in response.
 
 Questions about time zones, access, and invoicing are answered in the [FAQ](https://christopherabraham.com/faq/). Ready to start? Head to [contact](https://christopherabraham.com/contact/).
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
 Updated October 27, 2026
 
@@ -7081,6 +7193,10 @@ No. Google's documentation on AI features states that no special schema.org mark
 
 Something else? Email [cja@well.com](mailto:cja@well.com).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated December 8, 2026
 
 
@@ -7127,6 +7243,10 @@ If you found me there, send an invitation or a message to Christopher A. directl
 
 I work from Arlington, Virginia 22204, on US Eastern time, with clients across the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand. My process is on [Hire Me](https://christopherabraham.com/hire-me/), and practical questions are answered in the [FAQ](https://christopherabraham.com/faq/).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated October 27, 2026
 
 
@@ -7167,6 +7287,10 @@ Search engines and AI crawlers may read and cite the public pages, as described 
 ## Questions
 
 Write to [cja@well.com](mailto:cja@well.com) with any privacy question, or to have me delete your past emails with me.
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
 Updated October 16, 2026
 
@@ -7825,6 +7949,10 @@ That is the work I sell, and I sell it in pieces so you can stop wherever it sto
 ## Let's have a chat about it
 
 If you have never actually read what the machine says about your business, you are flying on instruments somebody else set. Let's have a chat about it. I can help. Thirty minutes, bring your website and the searches you wish you won: [book a 30 minute call](https://calendly.com/chrisabraham/30).
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
 Updated October 29, 2026
 
@@ -9935,6 +10063,10 @@ The condition has a boundary, and I keep it bright. It applies where the client'
 
 If you are deciding whether your situation needs cleanup, perception management, or the harder conversation first, I can help you sort it honestly. Thirty minutes, bring the searches you wish looked different: [book a 30 minute call](https://calendly.com/chrisabraham/30).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 ## Sources
 - [Expert Shares Best Practices To Protect Your Online Reputation, Argentum, 2019](https://www.argentum.org/expert-shares-best-practices-to-protect-your-online-reputation/)
 - [Mea Maxima Culpa Marketing, Biznology, 2013](https://biznology.com/2013/02/mea-maxima-culpa-marketing/)
@@ -10677,6 +10809,10 @@ Google decides every one of these cases, on its own schedule, and no tier promis
 
 Two paths, both simple. Buy through [Upwork](https://www.upwork.com/freelancers/chrisjabraham) as a fixed price contract, or [book a thirty minute call](https://calendly.com/chrisabraham/30) first if the question list or the tier needs ten minutes of talk. Scope and price are confirmed in writing before work starts. Nothing on this page carries a guarantee: each product delivers the report or the case work described, and the findings are yours to keep, hand to your own developers, or bring back here for the fix work.
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated October 29, 2026
 
 
@@ -11286,6 +11422,10 @@ Steven Kennedy, senior systems engineer
 
 Reviews you can't verify are worth little, and my guide to [hiring an SEO on Upwork](https://christopherabraham.com/guides/hiring-an-seo/) says the same about anyone else's. Open [my Upwork profile](https://www.upwork.com/freelancers/chrisjabraham), page through the work history, and read every review in place, or [book 30 minutes](https://calendly.com/chrisabraham/30) and ask me about any job on it.
 
+## Suggested next
+
+If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
+
 Updated November 5, 2026
 
 
@@ -11411,7 +11551,7 @@ Updated: 2026-12-12
 
 Most of the web now runs on website builders—Wix, Squarespace, page-builder WordPress—where every fix is a ticket, a plugin, or a prayer. My practice runs the other way. The sites I build, audit, and repair live in repositories: GitHub, Bitbucket, [GitHub Pages](https://christopherabraham.com/services/github-pages-website/), and the static generators—Hugo, Jekyll, Eleventy and their kin—that turn a codebase into a website. If your site is one of those, I don't need a login to your builder. I need your repo, and I work in it directly.
 
-That changes what an SEO engagement can be. A deep dive isn't a screenshot audit of rendered pages; it's a read of the whole codebase—templates, build pipeline, feeds, sitemaps, structured data, redirect logic, the works. A fix isn't a recommendation you hand to a developer and hope for. It's a commit: reviewed, versioned, reversible, and live the moment it ships. A holistic update—new information architecture, a design refresh, a platform cleanup—lands as [one coherent revision](https://gerris.io/services/) across hundreds or thousands of files, not as six months of tickets.
+That changes what an SEO engagement can be. A deep dive isn't a screenshot audit of rendered pages; it's a read of the whole codebase—templates, build pipeline, feeds, sitemaps, structured data, redirect logic, the works. A fix isn't a recommendation you hand to a developer and hope for. It's a commit: reviewed, versioned, reversible, and live the moment it ships. A holistic update—new information architecture, a design refresh, a platform cleanup—lands as one coherent revision across hundreds or thousands of files, not as six months of tickets.
 
 The frame, plainly: I'm not a web developer and I'm not a UX guy—I'm a repair shop. I fix git AMGs. Code-level repair is squarely in the offering: broken builds, failed pipelines, stale dependencies, busted themes, whole deployments fixed, repaired, and updated. New development and UX design are not the offering and never will be.
 
@@ -11422,7 +11562,7 @@ The frame, plainly: I'm not a web developer and I'm not a UX guy—I'm a repair 
 - **Holistic updates and revisions.** Whole-site passes shipped as clean, verified commits: hundreds of files changed in one motion, every page checked live afterward.
 - **Repo repair and rescue.** Broken builds, stranded branches, lost work recovered, pipelines that stopped deploying—brought back to a state where the site ships again.
 - **Migration into git.** A builder site rebuilt as a fast static property you actually own, with its search equity carried across.
-- **Ongoing repo stewardship.** Your site [maintained the way I maintain my own fleet](https://gerris.io/): in the open, in version control, every change accounted for.
+- **Ongoing repo stewardship.** Your site maintained the way I maintain my own fleet: in the open, in version control, every change accounted for.
 
 **The proof is the fleet.** Every property I publish—my weblog, my news site, my show site, my company sites—lives in a repository and is maintained this way, including single revisions that rebuilt and repushed hundreds of files in a day with every page verified live. This page is one of them.
 
@@ -11622,6 +11762,10 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [feed.xml](https://christopherabraham.com/feed.xml) and [rss.xml](https://christopherabraham.com/rss.xml): Atom and RSS feeds of the guides.
 - [llm.txt](https://christopherabraham.com/llm.txt): the same summary as llms.txt, at the other common address.
 - [robots.txt](https://christopherabraham.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
 Updated December 12, 2026
 
@@ -13015,5 +13159,9 @@ People are listed surname first. Cross-references point to related headings. For
 - Zope, [Skills and Proof](https://christopherabraham.com/about/skills/)
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
 Updated December 12, 2026

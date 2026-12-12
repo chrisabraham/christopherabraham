@@ -35,4 +35,8 @@ Search engines and AI crawlers may read and cite the public pages, as described 
 
 Write to [cja@well.com](mailto:cja@well.com) with any privacy question, or to have me delete your past emails with me.
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated October 16, 2026

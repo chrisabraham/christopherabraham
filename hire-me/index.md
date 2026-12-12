@@ -48,4 +48,8 @@ I sell expertise, diagnosis, and hands-on work. Rankings, indexing decisions, AI
 
 Questions about time zones, access, and invoicing are answered in the [FAQ](https://christopherabraham.com/faq/). Ready to start? Head to [contact](https://christopherabraham.com/contact/).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated October 27, 2026

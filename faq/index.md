@@ -74,4 +74,8 @@ No. Google's documentation on AI features states that no special schema.org mark
 
 Something else? Email [cja@well.com](mailto:cja@well.com).
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated December 8, 2026
