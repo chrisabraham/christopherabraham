@@ -184,6 +184,7 @@ Updated: 2026-11-19
 Every service starts from the same place: find out what search engines and AI systems actually receive from your site, compare it with what you meant to publish, and close the gap. Pick the symptom closest to yours, or start with an [audit](https://christopherabraham.com/services/seo-audit/) if you aren't sure.
 
 ## Technical SEO
+- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, holistic updates, and repairs shipped as commits.
 - [Website inquiry audits](https://christopherabraham.com/services/inquiry-path-audit/): test contact buttons, form delivery, and the events counted as leads.
 - [Internal linking strategy](https://christopherabraham.com/services/internal-linking/): contextual text links, clear anchors, useful destinations, and a plan to stitch existing pages together.
 - [SEO release QA](https://christopherabraham.com/services/seo-release-qa/): independent checks of a named redesign, template update, or deployment, before and after it goes live.
@@ -221,6 +222,15 @@ Every service starts from the same place: find out what search engines and AI sy
 - [Squarespace, Wix, Webflow, and HubSpot SEO](https://christopherabraham.com/services/website-builder-seo/): page settings, headings, redirects, schema, and moves between hosted builders.
 - [SEO coaching and consultations](https://christopherabraham.com/services/seo-coaching/): one-to-one sessions in your own Search Console and site, with written notes after each call.
 - [Monthly SEO retainer](https://christopherabraham.com/services/seo-retainer/): steady monitoring, fixes, and reporting from a senior consultant.
+
+## The full menu
+- [AI visibility audit](https://christopherabraham.com/services/ai-visibility/): how ChatGPT, Perplexity, and Google's AI answers describe you today, and who they name instead. $750 flat.
+- [Answer-engine presence (AEO, GEO, AIO)](https://christopherabraham.com/services/ai-search/): the work that gets you named: claim sprints from $1,500, presence programs priced on inquiry.
+- **Online reputation management**: what search says about you, repaired at the source and defended over time. Programs priced on inquiry.
+- **Perception management**: the long game: how a person or a company is found, read, and believed. Priced on inquiry.
+- **Crisis management and response**: when the first page turns on you, speed and judgment are the product. Engagements priced on inquiry, retainers available.
+- **Influencer and blogger outreach**: hand-built outreach to the people whose audiences you need—researched, personal, and followed through. Priced per campaign.
+- **Handmade bespoke backlinks**: links earned and placed one at a time, vetted domain by domain—no packages, no networks, no PBNs. Vetting passes from $100 per 40 domains; production priced on inquiry.
 
 ## How each service is delivered
 
@@ -2028,9 +2038,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [Screaming Frog custom extraction recipes for sitewide SEO audits](https://christopherabraham.com/guides/custom-extraction/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
@@ -3695,9 +3705,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [Why your SEO should work in your Git repository, with AI at their side](https://christopherabraham.com/guides/seo-in-your-repository/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
@@ -4780,9 +4790,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [What a technical SEO audit should give you](https://christopherabraham.com/guides/seo-audit-deliverables/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
@@ -4871,9 +4881,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [Give your SEO access without handing over your passwords](https://christopherabraham.com/guides/give-seo-access/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
@@ -5059,9 +5069,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [How to hire an SEO on Upwork: the questions that reveal real skill](https://christopherabraham.com/guides/hiring-an-seo/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
@@ -8356,9 +8366,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [Is a Screaming Frog licence worth $279 a year? Mine was](https://christopherabraham.com/guides/screaming-frog-licence/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
@@ -10585,9 +10595,9 @@ More guides on audits, crawlers, and working with an SEO:
 - [How to choose the next SEO fix when developer time is scarce](https://christopherabraham.com/guides/prioritize-seo-work/)
 
 When you want it done for you:
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/)
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/)
 - [SEO report review](https://christopherabraham.com/services/seo-report-review/)
-- [SEO release QA: check the change before it reaches every page](https://christopherabraham.com/services/seo-release-qa/)
 
 ## Let me help you with this
 
@@ -11394,6 +11404,51 @@ Updated November 5, 2026
 
 ---
 
+Source: https://christopherabraham.com/services/git-based-websites/
+Updated: 2026-12-12
+
+# Git-based websites are my home turf
+
+Most of the web now runs on website builders—Wix, Squarespace, page-builder WordPress—where every fix is a ticket, a plugin, or a prayer. My practice runs the other way. The sites I build, audit, and repair live in repositories: GitHub, Bitbucket, [GitHub Pages](https://christopherabraham.com/services/github-pages-website/), and the static generators—Hugo, Jekyll, Eleventy and their kin—that turn a codebase into a website. If your site is one of those, I don't need a login to your builder. I need your repo, and I work in it directly.
+
+That changes what an SEO engagement can be. A deep dive isn't a screenshot audit of rendered pages; it's a read of the whole codebase—templates, build pipeline, feeds, sitemaps, structured data, redirect logic, the works. A fix isn't a recommendation you hand to a developer and hope for. It's a commit: reviewed, versioned, reversible, and live the moment it ships. A holistic update—new information architecture, a design refresh, a platform cleanup—lands as one coherent revision across hundreds or thousands of files, not as six months of tickets.
+
+The frame, plainly: I'm not a web developer and I'm not a UX guy—I'm a repair shop. I fix git AMGs. Code-level repair is squarely in the offering: broken builds, failed pipelines, stale dependencies, busted themes, whole deployments fixed, repaired, and updated. New development and UX design are not the offering and never will be.
+
+**The stacks I work in.** The generator shelf is home ground: Jekyll and Hugo, Eleventy and Astro, Next.js and Nuxt, Gatsby, Zola, Pelican, Middleman and Bridgetown, and the documentation builders—Docusaurus, MkDocs, VitePress—that so many company sites quietly are. The flat-file CMSs are the same trade with an editing screen: Grav, Kirby, Statamic, Bludit, and their kin. When a client's team edits through a git-based CMS—Decap or Sveltia, Tina, Keystatic, Pages CMS, Front Matter, CloudCannon—the work goes in underneath it without breaking their workflow, because those tools are just interfaces over the same commits. The repo can live on GitHub, GitLab, or Bitbucket, or on a self-hosted forge—Gitea, Forgejo, Codeberg, SourceHut—and the pipeline that ships it is part of the patient: GitHub Actions, GitLab CI, Bitbucket Pipelines, deploying to GitHub Pages, Vercel, Netlify, Cloudflare Pages, GitLab Pages, Render, or a plain S3-and-CloudFront origin. If your site is built from a repository by any combination of the above, it is in my line—and if your stack is an odd one, that is usually a reason the generalists passed, not a reason I will.
+
+## What I do in repos
+- **Deep-dive SEO audits in the code.** Templates, metadata generation, canonical and hreflang logic, feed and sitemap construction, internal linking at the source—where the problems actually live.
+- **Holistic updates and revisions.** Whole-site passes shipped as clean, verified commits: hundreds of files changed in one motion, every page checked live afterward.
+- **Repo repair and rescue.** Broken builds, stranded branches, lost work recovered, pipelines that stopped deploying—brought back to a state where the site ships again.
+- **Migration into git.** A builder site rebuilt as a fast static property you actually own, with its search equity carried across.
+- **Ongoing repo stewardship.** Your site maintained the way I maintain my own fleet: in the open, in version control, every change accounted for.
+
+**The proof is the fleet.** Every property I publish—my weblog, my news site, my show site, my company sites—lives in a repository and is maintained this way, including single revisions that rebuilt and repushed hundreds of files in a day with every page verified live. This page is one of them.
+
+**Pricing.** Deep-dive repo audits start at $750. Defined repairs are quoted flat before work begins—one problem, one price. Holistic revisions and migrations are scoped per repository and priced on inquiry; the bigger and older the repo, the more there is to win.
+
+## Guides on this work
+
+Free guides that cover the same ground, if you would rather start on your own:
+- [What a technical SEO audit should give you](https://christopherabraham.com/guides/seo-audit-deliverables/)
+- [How to hire an SEO on Upwork: the questions that reveal real skill](https://christopherabraham.com/guides/hiring-an-seo/)
+- [Give your SEO access without handing over your passwords](https://christopherabraham.com/guides/give-seo-access/)
+- [Is a Screaming Frog licence worth $279 a year? Mine was](https://christopherabraham.com/guides/screaming-frog-licence/)
+- [Screaming Frog custom extraction recipes for sitewide SEO audits](https://christopherabraham.com/guides/custom-extraction/)
+- [Why your SEO should work in your Git repository, with AI at their side](https://christopherabraham.com/guides/seo-in-your-repository/)
+
+## Talk it over
+
+Every engagement starts with a conversation about your site and what you need. Pick whichever route suits you.
+
+[Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
+
+Updated December 12, 2026
+
+
+---
+
 Source: https://christopherabraham.com/sitemap/
 Updated: 2026-12-12
 
@@ -11414,6 +11469,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Index](https://christopherabraham.com/site-index/): every person, tool, platform, and topic on the site, A to Z, with links to the pages that cover each one.
 
 ## Technical SEO
+- [Git-based websites are my home turf](https://christopherabraham.com/services/git-based-websites/): Your site lives in a GitHub or Bitbucket repo? I work in the repo: deep SEO audits in the code, holistic updates, and repairs shipped as commits.
 - [Sitewide technical SEO: crawl, trace, fix, recrawl](https://christopherabraham.com/services/sitewide-technical-seo/): I crawl every URL on your site, trace each problem to the template, component, or script behind it, fix the cause once, then crawl again to prove it held.
 - [Technical SEO audit](https://christopherabraham.com/services/seo-audit/): A technical SEO audit that answers one question with evidence: why traffic fell or stalled, the mechanism behind it, and which fixes should come first.
 - [Indexing repair](https://christopherabraham.com/services/indexing/): Fix Google indexing problems: pages crawled but not indexed, discovered but never crawled, soft 404s, canonical conflicts, and sitemaps that mislead.
@@ -11577,7 +11633,7 @@ Updated: 2026-12-12
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 685 headings across 143 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 685 headings across 144 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -12087,12 +12143,12 @@ People are listed surname first. Cross-references point to related headings. For
 - George Washington University, The, [About](https://christopherabraham.com/about/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - Georgetown University, [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [About](https://christopherabraham.com/about/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - German, [About](https://christopherabraham.com/about/)
-- Git repositories, [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), [Static Websites](https://christopherabraham.com/services/static-sites/), [Podcast Website SEO](https://christopherabraham.com/services/podcast-website/), [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), **[SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)**
+- Git repositories, [Sitewide Technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/), [Static Websites](https://christopherabraham.com/services/static-sites/), [Podcast Website SEO](https://christopherabraham.com/services/podcast-website/), [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), **[SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)**, [Git-Based Websites](https://christopherabraham.com/services/git-based-websites/)
   - history of Git, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
   - how Chris works in one, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
   - questions for an SEO, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
 
-- GitHub, [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/), [Card Price Index](https://christopherabraham.com/case-studies/card-price-index/)
+- GitHub, [SEO for AI-Built Websites](https://christopherabraham.com/guides/ai-built-websites/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/), [Card Price Index](https://christopherabraham.com/case-studies/card-price-index/), [Git-Based Websites](https://christopherabraham.com/services/git-based-websites/)
   - README as an AI source, [AI Visibility Baseline](https://christopherabraham.com/case-studies/ai-visibility-baseline/)
 
 - GitHub Actions, [Podcast Site](https://christopherabraham.com/case-studies/podcast-site/), [Skills and Proof](https://christopherabraham.com/about/skills/)
