@@ -84,4 +84,8 @@ For the technical inventory, every skill with the case study that proves it, see
 - [Guides](https://christopherabraham.com/guides/) that show how I think about indexing, audits, schema, and AI search.
 - [My GitHub](https://github.com/chrisabraham), where my open-source tools live, including [connectsaver](https://github.com/chrisabraham/connectsaver), a read-only Claude Code plugin that triages my Upwork feed and drafts pitches in my voice.
 
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
 Updated December 9, 2026

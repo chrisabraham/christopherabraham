@@ -47,4 +47,8 @@ If you find an error, email [cja@well.com](mailto:cja@well.com) with the page an
 
 This is a one-person practice. My background, credentials, and the third-party sources that confirm them are on the [About page](https://christopherabraham.com/about/), and the life behind the work is [off the clock](https://christopherabraham.com/about/off-the-clock/). You can also find me on [Upwork](https://www.upwork.com/freelancers/chrisjabraham) and [LinkedIn](https://www.linkedin.com/in/chrisabraham), or [get in touch directly](https://christopherabraham.com/contact/).
 
+## Suggested next
+
+If this page was useful, read this next: [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/).
+
 Updated October 15, 2026

@@ -26,6 +26,10 @@ The old host also ran the domain's DNS, so canceling hosting would have taken DN
 
 A small site gets the same discipline as a large one: count every URL first, keep the ones you can, and redirect the rest. The same approach carried a [medical clinic from WordPress to Next.js](https://christopherabraham.com/case-studies/clinic-migration/). See my [migration services](https://christopherabraham.com/services/migrations/).
 
+## Suggested next
+
+If this page was useful, read this next: [My own consultancy: an AI visibility baseline, with nothing redacted](https://christopherabraham.com/case-studies/ai-visibility-baseline/).
+
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 14, 2026

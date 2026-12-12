@@ -270,4 +270,8 @@ Steven Kennedy, senior systems engineer
 
 Reviews you can't verify are worth little, and my guide to [hiring an SEO on Upwork](https://christopherabraham.com/guides/hiring-an-seo/) says the same about anyone else's. Open [my Upwork profile](https://www.upwork.com/freelancers/chrisjabraham), page through the work history, and read every review in place, or [book 30 minutes](https://calendly.com/chrisabraham/30) and ask me about any job on it.
 
+## Suggested next
+
+If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
+
 Updated November 5, 2026

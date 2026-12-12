@@ -78,4 +78,8 @@ A polymath is a big word for a modest man, so I'll settle for generalist with a 
 
 Links to books and films on Amazon carry my Amazon Associates tag. As an Amazon Associate I earn from qualifying purchases.
 
+## Suggested next
+
+If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
+
 Updated October 6, 2026

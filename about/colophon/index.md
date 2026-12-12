@@ -33,4 +33,8 @@ The source is public at [github.com/chrisabraham/christopherabraham](https://git
 
 As an Amazon Associate I earn from qualifying purchases.
 
+## Suggested next
+
+If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
+
 Updated October 15, 2026

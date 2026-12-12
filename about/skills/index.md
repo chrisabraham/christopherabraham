@@ -117,4 +117,8 @@ Want this on your site? [Send me the URL and the problem](https://christopherabr
 
 I separate the pages already on a site from newly published pages when interpreting growth, record the filters behind a comparison, and distinguish a deployed fix from a later change in search performance. My guide to [Search Console comparisons](https://christopherabraham.com/guides/search-console-comparisons/) sets out that method so a client can question the conclusion and inspect the evidence.
 
+## Suggested next
+
+If this page was useful, read this next: [How these pages are written and checked](https://christopherabraham.com/about/editorial-policy/).
+
 Updated October 24, 2026
