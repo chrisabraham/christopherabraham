@@ -28,7 +28,7 @@ Start with the name and the facts, then the pages. A listing that matches the re
 
 ## Suggested next
 
-If this page was useful, read this next: [Custom closet brand: separating the company from its first showroom](https://christopherabraham.com/case-studies/closet-locations/).
+If this page was useful, read this next: [Medical clinic: WordPress to Next.js without losing the trail](https://christopherabraham.com/case-studies/clinic-migration/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 

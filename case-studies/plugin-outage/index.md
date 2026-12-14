@@ -31,7 +31,7 @@ Recovery checks continue, with redirects, merchant structured data, and crawler 
 
 ## Suggested next
 
-If this page was useful, read this next: [Fly fishing shop: cleaning up after Squarespace to Shopify](https://christopherabraham.com/case-studies/shopify-cleanup/).
+If this page was useful, read this next: [Film review site: a consent tool that emptied every article for Google](https://christopherabraham.com/case-studies/consent-banner/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 

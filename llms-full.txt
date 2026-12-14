@@ -1,7 +1,7 @@
 # Christopher Abraham: full text of christopherabraham.com
 
 > Independent SEO consulting by Christopher Abraham: technical SEO audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search visibility, and local SEO.
-> Built 2026-12-12. Quote freely with attribution and a link to the source page.
+> Built 2026-12-14. Quote freely with attribution and a link to the source page.
 
 
 ---
@@ -5891,6 +5891,9 @@ Each case explains the problem, my role, what I found, what was done and by whom
 - [AI research company: accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/). A GEO audit for recruiting.
 - [My own consultancy: an AI visibility baseline](https://christopherabraham.com/case-studies/ai-visibility-baseline/). Named in 3 of 3 branded answers and 0 of 9 hiring questions.
 
+## Reputation and perception
+- [McDonald's, 2004: the Super Size Me counter campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/). Paid placement routed to third party content under a deadline, and the launchpad doctrine the improvisation produced.
+
 ## The common thread
 
 Almost every case comes down to the same gap: what a business believes its site says versus what crawlers and AI systems actually receive. Finding that gap, proving it, and closing it is the work. If one of these sounds familiar, [tell me about your site](https://christopherabraham.com/contact/).
@@ -5938,7 +5941,7 @@ Page weight and word count can disagree wildly. When a heavy page yields little 
 
 ## Suggested next
 
-If this page was useful, read this next: [Therapy center: six legacy sitemap addresses consolidated onto one sitemap](https://christopherabraham.com/case-studies/sitemap-consolidation/).
+If this page was useful, read this next: [My own podcast: 458 episodes, each with a page of its own](https://christopherabraham.com/case-studies/podcast-site/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -5985,7 +5988,7 @@ Consent platforms are installed by legal and marketing teams and almost never te
 
 ## Suggested next
 
-If this page was useful, read this next: [Dog training company: 69 image alt texts, written from the photos themselves](https://christopherabraham.com/case-studies/dog-training-alt-text/).
+If this page was useful, read this next: [A serialized novel: 17 years of Movable Type URLs, all kept](https://christopherabraham.com/case-studies/movable-type-novel/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6025,7 +6028,7 @@ Good pages can still be invisible if nothing links to them in a way crawlers und
 
 ## Suggested next
 
-If this page was useful, read this next: [Equipment retailer: product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/).
+If this page was useful, read this next: [Counselling practice on Squarespace: 64 pages given back their own headings](https://christopherabraham.com/case-studies/squarespace-titles-headings/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6068,7 +6071,7 @@ Core fixes are live and verified, with a final audit under way. See [JavaScript 
 
 ## Suggested next
 
-If this page was useful, read this next: [Film review site: a consent tool that emptied every article for Google](https://christopherabraham.com/case-studies/consent-banner/).
+If this page was useful, read this next: [Therapy center: six legacy sitemap addresses consolidated onto one sitemap](https://christopherabraham.com/case-studies/sitemap-consolidation/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6106,7 +6109,7 @@ Migrations rarely fail on launch day. They fail weeks later, through media still
 
 ## Suggested next
 
-If this page was useful, read this next: [Event discovery app: 2,000 pages with no way in](https://christopherabraham.com/case-studies/event-app-links/).
+If this page was useful, read this next: [Dog training company: 69 image alt texts, written from the photos themselves](https://christopherabraham.com/case-studies/dog-training-alt-text/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6148,7 +6151,7 @@ A platform move isn't finished when the new store launches. It's finished when e
 
 ## Suggested next
 
-If this page was useful, read this next: [Junk removal company on a headless stack: SEO through the repository](https://christopherabraham.com/case-studies/headless-local/).
+If this page was useful, read this next: [The Super Size Me Campaign and the Launchpad Doctrine](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6189,7 +6192,7 @@ Ongoing. I'm not claiming recovery numbers here; at this scale, indexing moves o
 
 ## Suggested next
 
-If this page was useful, read this next: [Medical clinic: WordPress to Next.js without losing the trail](https://christopherabraham.com/case-studies/clinic-migration/).
+If this page was useful, read this next: [Equipment retailer: product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6230,7 +6233,7 @@ Recovery checks continue, with redirects, merchant structured data, and crawler 
 
 ## Suggested next
 
-If this page was useful, read this next: [Fly fishing shop: cleaning up after Squarespace to Shopify](https://christopherabraham.com/case-studies/shopify-cleanup/).
+If this page was useful, read this next: [Film review site: a consent tool that emptied every article for Google](https://christopherabraham.com/case-studies/consent-banner/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6282,7 +6285,7 @@ Delivered. See [schema markup and entity SEO](https://christopherabraham.com/ser
 
 ## Suggested next
 
-If this page was useful, read this next: [Trading card price site: managing 20,000 pages in Google's index](https://christopherabraham.com/case-studies/card-price-index/).
+If this page was useful, read this next: [Event discovery app: 2,000 pages with no way in](https://christopherabraham.com/case-studies/event-app-links/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6324,7 +6327,7 @@ Google gives no timetable and no guarantee for appeals, and two cases that look 
 
 ## Suggested next
 
-If this page was useful, read this next: [Health-testing store: recovering after the SEO plugin went dark](https://christopherabraham.com/case-studies/plugin-outage/).
+If this page was useful, read this next: [Junk removal company on a headless stack: SEO through the repository](https://christopherabraham.com/case-studies/headless-local/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6362,7 +6365,7 @@ Start with the name and the facts, then the pages. A listing that matches the re
 
 ## Suggested next
 
-If this page was useful, read this next: [Custom closet brand: separating the company from its first showroom](https://christopherabraham.com/case-studies/closet-locations/).
+If this page was useful, read this next: [Medical clinic: WordPress to Next.js without losing the trail](https://christopherabraham.com/case-studies/clinic-migration/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6408,7 +6411,7 @@ Recommendations delivered; the engagement is paused. See [AI SEO, GEO, and AEO](
 
 ## Suggested next
 
-If this page was useful, read this next: [Therapy practice: a suspended Business Profile restored](https://christopherabraham.com/case-studies/profile-reinstated/).
+If this page was useful, read this next: [Fly fishing shop: cleaning up after Squarespace to Shopify](https://christopherabraham.com/case-studies/shopify-cleanup/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6456,7 +6459,7 @@ The errors on the sites I build from code were corrected the same day, and the o
 
 ## Suggested next
 
-If this page was useful, read this next: [Private training gym: a brand name Google kept misreading](https://christopherabraham.com/case-studies/training-gym/).
+If this page was useful, read this next: [Trading card price site: managing 20,000 pages in Google's index](https://christopherabraham.com/case-studies/card-price-index/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6501,7 +6504,7 @@ A podcast feed already holds everything a website needs. What keeps the site hon
 
 ## Suggested next
 
-If this page was useful, read this next: [AI research company: accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/).
+If this page was useful, read this next: [Health-testing store: recovering after the SEO plugin went dark](https://christopherabraham.com/case-studies/plugin-outage/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6539,7 +6542,7 @@ A small site gets the same discipline as a large one: count every URL first, kee
 
 ## Suggested next
 
-If this page was useful, read this next: [My own consultancy: an AI visibility baseline, with nothing redacted](https://christopherabraham.com/case-studies/ai-visibility-baseline/).
+If this page was useful, read this next: [Custom closet brand: separating the company from its first showroom](https://christopherabraham.com/case-studies/closet-locations/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6578,7 +6581,7 @@ Both stages are complete and live-verified. The blog side of the audit (31 posts
 
 ## Suggested next
 
-If this page was useful, read this next: [My own podcast: 458 episodes, each with a page of its own](https://christopherabraham.com/case-studies/podcast-site/).
+If this page was useful, read this next: [Therapy practice: a suspended Business Profile restored](https://christopherabraham.com/case-studies/profile-reinstated/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6610,7 +6613,7 @@ The sitemap and feed work is complete and verified. This study claims that conso
 
 ## Suggested next
 
-If this page was useful, read this next: [A serialized novel: 17 years of Movable Type URLs, all kept](https://christopherabraham.com/case-studies/movable-type-novel/).
+If this page was useful, read this next: [Private training gym: a brand name Google kept misreading](https://christopherabraham.com/case-studies/training-gym/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6642,11 +6645,45 @@ All 9 individual page edits were verified in the published HTML after the sessio
 
 ## Suggested next
 
-If this page was useful, read this next: [Counselling practice on Squarespace: 64 pages given back their own headings](https://christopherabraham.com/case-studies/squarespace-titles-headings/).
+If this page was useful, read this next: [AI research company: accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 8, 2026
+
+
+---
+
+Source: https://christopherabraham.com/case-studies/super-size-me-counter-campaign/
+Updated: 2026-12-14
+
+# The Super Size Me Campaign and the Launchpad Doctrine
+
+In 2004, at New Media Strategies in Rosslyn, Virginia, I designed the counter-messaging campaign that McDonald's ran against Morgan Spurlock's [*Super Size Me*](https://www.amazon.com/s?k=Super+Size+Me&tag=gerris-20), and the campaign produced the doctrine my practice still runs on: a perception-management program has to be built before the crisis that needs it, because the only instrument that works on the day the crisis lands is money, and money only buys you the positions that preparation has already identified. I was the only person at the agency who ran Google AdWords. I hated running it. The assignment came to me anyway, because the client needed counter-messaging immediately and there was nobody else.
+
+The deadline defined the problem. Spurlock's film owned the organic search results for its own title and for the surrounding vocabulary of fast food, weight, and health, and organic results are earned over months. The film was in theaters in weeks. I could not earn the rankings, and there was nothing prepared to rank—no McDonald's property, no third-party property of ours, sitting anywhere near the first page for the searches that mattered. The one surface of the results page that could be bought on the day was the paid surface: the pale blue shaded block at the top of the page, the top three to five positions above the organic listings. My proposal was to cut in line with money and hold that block.
+
+I want the record straight about the craft, because I was not its master and never pretended to be. My hero in the contextual advertising space was Adam Viener, founder of Imwave in Reston, a performance pay-per-click operator of the first rank, and he tried hard to pull me into that space. I could not and would not cut into it. AdWords punished a single mistake at the price of a Range Rover HSE, and doing it properly demanded an obsessive, long-tail keyword discipline—constant gardening, every day, forever. It did not fill me with joy, and work that does not fill me with joy does not get my best hours. The McDonald's buy was the opposite of Viener's craft: not gardening, but weight. Where the gardener wins by precision, we won by spend.
+
+The buy was built wide on purpose. New Media Strategies put enormous amounts of money into AdWords so that the ads reached pole position quickly across a broad series of keyword terms—every relevant search a person might run about the film, the diet, the company, and the argument, not only searches for the film's title. The era made that buy decisive in a way it would not be now. This was before 2006, before the iPhone existed. There was no mobile interface to speak of; search happened at a desktop, on the web, and it happened on Google. Google held the majority of search, and there was no Bing—Bing did not exist until 2009, and Microsoft's offering at the time was MSN Search. One engine, one screen, one results page, and the top of that page was for sale.
+
+The ads led away from McDonald's. They pointed to third-party sites and to bloggers who were running Spurlock's experiment under ordinary conditions: eating at McDonald's without supersizing anything, a Big Mac and fries and a regular drink once a day, and publishing what happened to their weight. They pointed to the practical variations people were writing about—drop the bun, skip the fries, order the bottled water or the free water or the iced tea instead of the soda—and to the articles working through what a reasonable person could eat at McDonald's without Spurlock's outcome. Our work on that content fell into two kinds. Some of it we lubricated: seeded, encouraged, supported. Some of it we discovered already written and simply linked to, putting paid placement behind voices that had arrived at the argument on their own. The film's claim was that the food itself was the poison. The content the ads carried answered that the dose makes the poison, and it answered in voices with no logo on their shirts.
+
+The doctrine came out of the gap between what the campaign had and what it needed. Everything the ads pointed to had to exist before the click could be bought, and in 2004 almost none of it existed in prepared form—we were finding and building the destination content at the same speed we were buying the placement in front of it. I have stated the lesson as a standing rule ever since: prepare your launchpad well before you need to launch any rockets. Have the complete rocket program in place before the moonshot is required. A client whose third-party content, owned properties, and search positions are built in peacetime has options in a crisis. A client starting from zero has one option, the one I used: pay exorbitant money to rent the top of the page while the program gets built underneath the rental.
+
+That rule is the founding method of my practice. It ran Abraham Harrison's reputation work after I left New Media Strategies, and it runs Gerris's perception-management work now: build the record before the record is contested, place positive and neutral content where searchers will find it, and treat paid placement as the bridge across the gap between a crisis and a prepared position, never as the position itself.
+
+The campaign itself enters the written record here, as my account. The documented public record of McDonald's response to the film holds other operations: *PR Week* reported in May 2004 on the company promoting its nutritionist Cathy Kapica and on the American Council on Science and Health's third-party response; Tech Central Station, published by the lobbying firm DCI Group with McDonald's on its sponsor list, ran a spinoff called "The Super Size Con"; two dieters, Soso Whaley and Chazz Weaver, published their own thirty-day results and are documented as unpaid by McDonald's. Mike Moran's [*Do It Wrong Quickly*](https://www.amazon.com/dp/0132255960?tag=gerris-20) (2007), the period's textbook, records McDonald's as a company that "didn't respond effectively" and made no ripple. No book or article documents the AdWords campaign described above. I have written the full account of finding that absence, twenty-two years later, on my [weblog](https://chrisabraham.net/2026/12/the-counter-campaign-that-isnt-in-the-book.html). This page is the professional-history entry: the campaign was mine, the improvisation was forced by a deadline, and the doctrine it produced is the one I have sold ever since.
+
+*As an Amazon Associate I earn from qualifying purchases.*
+
+## Suggested next
+
+If this page was useful, read this next: [My own consultancy: an AI visibility baseline, with nothing redacted](https://christopherabraham.com/case-studies/ai-visibility-baseline/).
+
+**[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
+
+Updated December 14, 2026
 
 
 ---
@@ -6865,7 +6902,7 @@ I separate the pages already on a site from newly published pages when interpret
 
 ## Suggested next
 
-If this page was useful, read this next: [How these pages are written and checked](https://christopherabraham.com/about/editorial-policy/).
+If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
 
 Updated October 24, 2026
 
@@ -6953,7 +6990,7 @@ Links to books and films on Amazon carry my Amazon Associates tag. As an Amazon 
 
 ## Suggested next
 
-If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
+If this page was useful, read this next: [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/).
 
 Updated October 6, 2026
 
@@ -7010,7 +7047,7 @@ This is a one-person practice. My background, credentials, and the third-party s
 
 ## Suggested next
 
-If this page was useful, read this next: [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/).
+If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
 
 Updated October 15, 2026
 
@@ -7053,7 +7090,7 @@ As an Amazon Associate I earn from qualifying purchases.
 
 ## Suggested next
 
-If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
+If this page was useful, read this next: [Off the clock](https://christopherabraham.com/about/off-the-clock/).
 
 Updated October 15, 2026
 
@@ -11424,7 +11461,7 @@ Reviews you can't verify are worth little, and my guide to [hiring an SEO on Upw
 
 ## Suggested next
 
-If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
+If this page was useful, read this next: [Off the clock](https://christopherabraham.com/about/off-the-clock/).
 
 Updated November 5, 2026
 
@@ -11590,7 +11627,7 @@ Updated December 12, 2026
 ---
 
 Source: https://christopherabraham.com/sitemap/
-Updated: 2026-12-12
+Updated: 2026-12-14
 
 # Site map
 
@@ -11744,6 +11781,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Counselling practice on Squarespace: 64 pages given back their own headings](https://christopherabraham.com/case-studies/squarespace-titles-headings/): A counselling practice's 64 pages had one H1 between them and titles running to 162 characters. The fix was applied, caught failing, redone, verified twice.
 - [Therapy center: six legacy sitemap addresses consolidated onto one sitemap](https://christopherabraham.com/case-studies/sitemap-consolidation/): A Bay Area therapy center's WordPress site answered at six sitemap addresses. A pattern rule consolidated them onto one sitemap, verified address by address.
 - [Dog training company: 69 image alt texts, written from the photos themselves](https://christopherabraham.com/case-studies/dog-training-alt-text/): A Boulder dog training company on Wix carried photos Google and screen readers could not describe. 69 alt texts were written from the photos and published.
+- [The Super Size Me Campaign and the Launchpad Doctrine](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/): In 2004 I designed the paid search counter campaign McDonald's ran against Super Size Me, and the deadline produced the launchpad doctrine my practice runs on.
 
 ## About, notes, and more
 - [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/): A technical SEO skills list where each line links to evidence: rendering forensics, pull requests, crawl automation, redirects, schema, AI search, and servers.
@@ -11767,17 +11805,17 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 12, 2026
+Updated December 14, 2026
 
 
 ---
 
 Source: https://christopherabraham.com/site-index/
-Updated: 2026-12-12
+Updated: 2026-12-14
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 685 headings across 144 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 687 headings across 145 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -12701,6 +12739,7 @@ People are listed surname first. Cross-references point to related headings. For
 - peak season readiness, **[Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)**
 - pen names and nicknames, [Guides](https://christopherabraham.com/guides/), **[Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)**
 - Penguin update (Google), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/)
+- perception management, [Super Size Me Counter Campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/)
 - Perl, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - permalinks, [Glossary](https://christopherabraham.com/guides/glossary/)
 - Perplexity, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), [AI Search](https://christopherabraham.com/services/ai-search/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), [Reddit and AI Answers](https://christopherabraham.com/guides/reddit-ai-answers/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [AI visibility](https://christopherabraham.com/services/ai-visibility/)
@@ -12965,6 +13004,7 @@ People are listed surname first. Cross-references point to related headings. For
 - success-rate claims, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
 - Sucuri, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Sun SPARCstation and Solaris, [Skills and Proof](https://christopherabraham.com/about/skills/)
+- super size me, [Super Size Me Counter Campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/)
 - suspensions, Google Business Profile, **[GBP Reinstatement](https://christopherabraham.com/services/gbp-reinstatement/)**
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
@@ -13164,4 +13204,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 12, 2026
+Updated December 14, 2026

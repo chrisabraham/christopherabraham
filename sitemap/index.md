@@ -1,6 +1,6 @@
 > Every page on christopherabraham.com in one list: SEO services, guides, and anonymized case studies, grouped by section with a one line summary of each.
 >
-> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-12 · By Christopher Abraham
+> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-14 · By Christopher Abraham
 
 # Site map
 
@@ -154,6 +154,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Counselling practice on Squarespace: 64 pages given back their own headings](https://christopherabraham.com/case-studies/squarespace-titles-headings/): A counselling practice's 64 pages had one H1 between them and titles running to 162 characters. The fix was applied, caught failing, redone, verified twice.
 - [Therapy center: six legacy sitemap addresses consolidated onto one sitemap](https://christopherabraham.com/case-studies/sitemap-consolidation/): A Bay Area therapy center's WordPress site answered at six sitemap addresses. A pattern rule consolidated them onto one sitemap, verified address by address.
 - [Dog training company: 69 image alt texts, written from the photos themselves](https://christopherabraham.com/case-studies/dog-training-alt-text/): A Boulder dog training company on Wix carried photos Google and screen readers could not describe. 69 alt texts were written from the photos and published.
+- [The Super Size Me Campaign and the Launchpad Doctrine](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/): In 2004 I designed the paid search counter campaign McDonald's ran against Super Size Me, and the deadline produced the launchpad doctrine my practice runs on.
 
 ## About, notes, and more
 - [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/): A technical SEO skills list where each line links to evidence: rendering forensics, pull requests, crawl automation, redirects, schema, AI search, and servers.
@@ -177,4 +178,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 12, 2026
+Updated December 14, 2026

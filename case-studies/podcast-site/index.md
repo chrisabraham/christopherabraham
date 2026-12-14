@@ -35,7 +35,7 @@ A podcast feed already holds everything a website needs. What keeps the site hon
 
 ## Suggested next
 
-If this page was useful, read this next: [AI research company: accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/).
+If this page was useful, read this next: [Health-testing store: recovering after the SEO plugin went dark](https://christopherabraham.com/case-studies/plugin-outage/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 

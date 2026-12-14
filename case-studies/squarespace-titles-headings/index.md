@@ -29,7 +29,7 @@ Both stages are complete and live-verified. The blog side of the audit (31 posts
 
 ## Suggested next
 
-If this page was useful, read this next: [My own podcast: 458 episodes, each with a page of its own](https://christopherabraham.com/case-studies/podcast-site/).
+If this page was useful, read this next: [Therapy practice: a suspended Business Profile restored](https://christopherabraham.com/case-studies/profile-reinstated/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 

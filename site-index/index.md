@@ -1,10 +1,10 @@
 > A back of the book index to christopherabraham.com: every person, tool, platform, and SEO problem the pages cover, listed A to Z with links to each page.
 >
-> Source: https://christopherabraham.com/site-index/ · Updated 2026-12-12 · By Christopher Abraham
+> Source: https://christopherabraham.com/site-index/ · Updated 2026-12-14 · By Christopher Abraham
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 685 headings across 144 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 687 headings across 145 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -928,6 +928,7 @@ People are listed surname first. Cross-references point to related headings. For
 - peak season readiness, **[Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)**
 - pen names and nicknames, [Guides](https://christopherabraham.com/guides/), **[Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)**
 - Penguin update (Google), [Disavowing Links](https://christopherabraham.com/guides/disavow-links/)
+- perception management, [Super Size Me Counter Campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/)
 - Perl, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - permalinks, [Glossary](https://christopherabraham.com/guides/glossary/)
 - Perplexity, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), [AI Search](https://christopherabraham.com/services/ai-search/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), [Reddit and AI Answers](https://christopherabraham.com/guides/reddit-ai-answers/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), [AI visibility](https://christopherabraham.com/services/ai-visibility/)
@@ -1192,6 +1193,7 @@ People are listed surname first. Cross-references point to related headings. For
 - success-rate claims, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
 - Sucuri, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Sun SPARCstation and Solaris, [Skills and Proof](https://christopherabraham.com/about/skills/)
+- super size me, [Super Size Me Counter Campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/)
 - suspensions, Google Business Profile, **[GBP Reinstatement](https://christopherabraham.com/services/gbp-reinstatement/)**
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
@@ -1391,4 +1393,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 12, 2026
+Updated December 14, 2026

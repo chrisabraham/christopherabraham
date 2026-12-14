@@ -22,7 +22,7 @@ The sitemap and feed work is complete and verified. This study claims that conso
 
 ## Suggested next
 
-If this page was useful, read this next: [A serialized novel: 17 years of Movable Type URLs, all kept](https://christopherabraham.com/case-studies/movable-type-novel/).
+If this page was useful, read this next: [Private training gym: a brand name Google kept misreading](https://christopherabraham.com/case-studies/training-gym/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 

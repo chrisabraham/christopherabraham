@@ -36,7 +36,7 @@ Recommendations delivered; the engagement is paused. See [AI SEO, GEO, and AEO](
 
 ## Suggested next
 
-If this page was useful, read this next: [Therapy practice: a suspended Business Profile restored](https://christopherabraham.com/case-studies/profile-reinstated/).
+If this page was useful, read this next: [Fly fishing shop: cleaning up after Squarespace to Shopify](https://christopherabraham.com/case-studies/shopify-cleanup/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
