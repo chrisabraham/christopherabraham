@@ -9254,6 +9254,24 @@
    "main": [
     "guides/missing-from-ai-overviews"
    ]
+  },
+  "super size me": {
+   "kind": "topic",
+   "pages": [
+    "case-studies/super-size-me-counter-campaign"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
+  },
+  "perception management": {
+   "kind": "topic",
+   "pages": [
+    "case-studies/super-size-me-counter-campaign"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
   }
  },
  "reviewed": [
@@ -9400,6 +9418,7 @@
   "case-studies/squarespace-titles-headings",
   "case-studies/sitemap-consolidation",
   "case-studies/dog-training-alt-text",
-  "services/git-based-websites"
+  "services/git-based-websites",
+  "case-studies/super-size-me-counter-campaign"
  ]
 }

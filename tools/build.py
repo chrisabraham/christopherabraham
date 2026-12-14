@@ -61,7 +61,7 @@ FILES = ["index", "guides/seasonal-local-seo",
          "case-studies/index", "case-studies/scroll-gated-products", "case-studies/consent-banner",
          "case-studies/event-app-links", "case-studies/headless-local", "case-studies/clinic-migration",
          "case-studies/shopify-cleanup", "case-studies/card-price-index", "case-studies/plugin-outage",
-         "case-studies/closet-locations", "case-studies/profile-reinstated", "case-studies/training-gym", "case-studies/recruiting-answers", "case-studies/ai-visibility-baseline", "case-studies/podcast-site", "case-studies/movable-type-novel", "case-studies/squarespace-titles-headings", "case-studies/sitemap-consolidation", "case-studies/dog-training-alt-text",
+         "case-studies/closet-locations", "case-studies/profile-reinstated", "case-studies/training-gym", "case-studies/recruiting-answers", "case-studies/ai-visibility-baseline", "case-studies/podcast-site", "case-studies/movable-type-novel", "case-studies/squarespace-titles-headings", "case-studies/sitemap-consolidation", "case-studies/dog-training-alt-text", "case-studies/super-size-me-counter-campaign",
          "about", "about/skills", "about/off-the-clock", "about/editorial-policy", "about/colophon", "hire-me", "faq", "contact", "privacy"]
 SERVICE_GROUPS = [
     ("Technical SEO", ["services/sitewide-technical-seo/", "services/seo-audit/", "services/indexing/", "services/javascript-seo/", "services/site-speed/",
@@ -1142,8 +1142,12 @@ for p in pages:
     if re.search(r"\s—|—\s| – ", text_of(re.sub(r"<pre\b.*?</pre>|<code\b.*?</code>", "", p["body"], flags=re.S))): problems.append(f"{where}: spaced em or en dash in the copy (close it up: word—word)")
     if "Chris's" in b + t + d: problems.append(f"{where}: write Chris' not Chris's")
     plain = re.sub(r"<code>.*?</code>|<pre>.*?</pre>|<blockquote>.*?</blockquote>", "", p["body"], flags=re.S)  # quoted words aren't the site's voice
-    for m in re.finditer(r"\b(we|We|our|Our|us)\b", text_of(plain)):
-        problems.append(f"{where}: first person plural: {m.group(0)}")
+    # One-page exception to the first-person-singular rule, authorized by Chris (Dec 14, 2026):
+    # the Super Size Me case study recounts his years at New Media Strategies, where the work
+    # was genuinely collective, so its "we" is testimony, not the site's voice. This page only.
+    if p["path"] != "case-studies/super-size-me-counter-campaign/":
+        for m in re.finditer(r"\b(we|We|our|Our|us)\b", text_of(plain)):
+            problems.append(f"{where}: first person plural: {m.group(0)}")
     for target in re.findall(r'href="\{root\}([^"#]*)', p["body"]):
         if target and target not in by_path and not os.path.exists(target):
             problems.append(f"{where}: link to missing page {target}")
