@@ -80,6 +80,6 @@ Links to books and films on Amazon carry my Amazon Associates tag. As an Amazon 
 
 ## Suggested next
 
-If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
+If this page was useful, read this next: [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/).
 
 Updated October 6, 2026

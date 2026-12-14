@@ -272,6 +272,6 @@ Reviews you can't verify are worth little, and my guide to [hiring an SEO on Upw
 
 ## Suggested next
 
-If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
+If this page was useful, read this next: [Off the clock](https://christopherabraham.com/about/off-the-clock/).
 
 Updated November 5, 2026

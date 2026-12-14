@@ -49,6 +49,6 @@ This is a one-person practice. My background, credentials, and the third-party s
 
 ## Suggested next
 
-If this page was useful, read this next: [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/).
+If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
 
 Updated October 15, 2026

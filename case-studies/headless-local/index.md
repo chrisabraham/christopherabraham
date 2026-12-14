@@ -33,7 +33,7 @@ Core fixes are live and verified, with a final audit under way. See [JavaScript 
 
 ## Suggested next
 
-If this page was useful, read this next: [Film review site: a consent tool that emptied every article for Google](https://christopherabraham.com/case-studies/consent-banner/).
+If this page was useful, read this next: [Therapy center: six legacy sitemap addresses consolidated onto one sitemap](https://christopherabraham.com/case-studies/sitemap-consolidation/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 

@@ -38,7 +38,7 @@ The errors on the sites I build from code were corrected the same day, and the o
 
 ## Suggested next
 
-If this page was useful, read this next: [Private training gym: a brand name Google kept misreading](https://christopherabraham.com/case-studies/training-gym/).
+If this page was useful, read this next: [Trading card price site: managing 20,000 pages in Google's index](https://christopherabraham.com/case-studies/card-price-index/).
 
 **[Christopher Abraham](https://christopherabraham.com/about/)** is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. [How these pages are written](https://christopherabraham.com/about/editorial-policy/) · [LinkedIn](https://www.linkedin.com/in/chrisabraham) · [Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 

@@ -119,6 +119,6 @@ I separate the pages already on a site from newly published pages when interpret
 
 ## Suggested next
 
-If this page was useful, read this next: [How these pages are written and checked](https://christopherabraham.com/about/editorial-policy/).
+If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
 
 Updated October 24, 2026

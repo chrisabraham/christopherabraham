@@ -32,6 +32,9 @@ Each case explains the problem, my role, what I found, what was done and by whom
 - [AI research company: accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/). A GEO audit for recruiting.
 - [My own consultancy: an AI visibility baseline](https://christopherabraham.com/case-studies/ai-visibility-baseline/). Named in 3 of 3 branded answers and 0 of 9 hiring questions.
 
+## Reputation and perception
+- [McDonald's, 2004: the Super Size Me counter campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/). Paid placement routed to third party content under a deadline, and the launchpad doctrine the improvisation produced.
+
 ## The common thread
 
 Almost every case comes down to the same gap: what a business believes its site says versus what crawlers and AI systems actually receive. Finding that gap, proving it, and closing it is the work. If one of these sounds familiar, [tell me about your site](https://christopherabraham.com/contact/).

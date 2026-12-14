@@ -35,6 +35,6 @@ As an Amazon Associate I earn from qualifying purchases.
 
 ## Suggested next
 
-If this page was useful, read this next: [Technical SEO skills, and the proof for each one](https://christopherabraham.com/about/skills/).
+If this page was useful, read this next: [Off the clock](https://christopherabraham.com/about/off-the-clock/).
 
 Updated October 15, 2026
