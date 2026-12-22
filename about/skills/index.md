@@ -1,6 +1,6 @@
 > A technical SEO skills list where each line links to evidence: rendering forensics, pull requests, crawl automation, redirects, schema, AI search, and servers.
 >
-> Source: https://christopherabraham.com/about/skills/ · Updated 2026-10-24 · By Christopher Abraham
+> Source: https://christopherabraham.com/about/skills/ · Updated 2026-12-22 · By Christopher Abraham
 
 # Technical SEO skills, and the proof for each one
 
@@ -58,6 +58,8 @@
 - Got a suspended profile reinstated with a documented appeal. [Profile reinstated](https://christopherabraham.com/case-studies/profile-reinstated/).
 - Rescue profiles stuck in failed verification: reconcile the listing with the real business and its paperwork, then script the owner's one-take video so it shows every proof Google asks for. My [video verification checklist](https://christopherabraham.com/guides/gbp-video-verification/) is published.
 - Build appeals like a legal brief: the most authoritative document first, nothing that exposes private data, and no date claimed that the paperwork doesn't support.
+- Recover listings whose owner left the company, working through Google's access request process with the documents that prove control of the business.
+- Separate a parent brand from its first location across location pages, profiles, and town pages, so each record stands on its own facts. [Closet locations](https://christopherabraham.com/case-studies/closet-locations/).
 
 ## Data
 - Wrote Python pipelines that built an 88,900 contact master list, merged two 28,800 record exports at 94% email coverage, and caught an AI-built tracker inventing its data.
@@ -111,7 +113,7 @@ Screaming Frog SEO Spider, Google Search Console and its APIs, Bing Webmaster To
 
 Paid search and paid social. Everything here is organic.
 
-Want this on your site? [Send me the URL and the problem](https://christopherabraham.com/contact/), or see how I work on [Hire Me](https://christopherabraham.com/hire-me/). The longer story is on the [About page](https://christopherabraham.com/about/), and the full bio is at [chrisabraham.com/bio](https://chrisabraham.com/bio).
+Want this on your site? [Send me the URL and the problem](https://christopherabraham.com/contact/), or see how I work on [Hire Me](https://christopherabraham.com/hire-me/). The longer story is on the [About page](https://christopherabraham.com/about/), and the full bio is at [chrisabraham.com/bio](https://chrisabraham.com/bio). The same inventory, grouped as a statement of practice areas, is on the [capabilities page](https://christopherabraham.com/capabilities/).
 
 ## Reporting that survives a second reading
 
@@ -121,4 +123,4 @@ I separate the pages already on a site from newly published pages when interpret
 
 If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
 
-Updated October 24, 2026
+Updated December 22, 2026

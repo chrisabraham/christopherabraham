@@ -1,12 +1,14 @@
 > How I practice SEO: follow Google's published rules to the letter, refuse the shortcuts, build every page to stand on its own, and keep what I build.
 >
-> Source: https://christopherabraham.com/guides/complete-compliance/ · Updated 2026-11-28 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/complete-compliance/ · Updated 2026-12-22 · By Christopher Abraham
 
 # Complete compliance is the whole of my practice
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 28, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 28, 2026 · Updated December 22, 2026
 
 I am a complete compliance guy. When Google publishes a rule, I treat the rule as the spec for the job, and I do the work to the letter of it. That has been my practice since I started tailoring content for Google in the late 1990s, through every update since, and it is the practice a client is buying when they hire me. Do it classy, do it exactly, and what you build stays built.
+
+The five rule areas behind this creed, and the working guide I use for each one, are gathered on my [compliance page](https://christopherabraham.com/compliance/).
 
 ## What the letter of the law looks like on a job
 

@@ -1,13 +1,12 @@
 > SEO and website services: audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search, WordPress, ecommerce, local SEO, and retainers.
 >
-> Source: https://christopherabraham.com/services/ · Updated 2026-11-19 · By Christopher Abraham
+> Source: https://christopherabraham.com/services/ · Updated 2026-12-22 · By Christopher Abraham
 
 # SEO services
 
 Every service starts from the same place: find out what search engines and AI systems actually receive from your site, compare it with what you meant to publish, and close the gap. Pick the symptom closest to yours, or start with an [audit](https://christopherabraham.com/services/seo-audit/) if you aren't sure.
 
 ## Technical SEO
-- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, [holistic updates](https://gerris.io/services/), and repairs shipped as commits.
 - [Website inquiry audits](https://christopherabraham.com/services/inquiry-path-audit/): test contact buttons, form delivery, and the events counted as leads.
 - [Internal linking strategy](https://christopherabraham.com/services/internal-linking/): contextual text links, clear anchors, useful destinations, and a plan to stitch existing pages together.
 - [SEO release QA](https://christopherabraham.com/services/seo-release-qa/): independent checks of a named redesign, template update, or deployment, before and after it goes live.
@@ -19,28 +18,36 @@ Every service starts from the same place: find out what search engines and AI sy
 - [Core Web Vitals and Cloudflare](https://christopherabraham.com/services/site-speed/): faster pages measured by real visitors, with caching and CDN rules that don't break crawling.
 - [Search Console, Bing Webmaster Tools, and GA4](https://christopherabraham.com/services/search-console/): setup, cleanup, and reports you can trust.
 - [Site migrations and 301 redirects](https://christopherabraham.com/services/migrations/): platform moves, domain changes, and redesigns that keep their rankings.
+
+## Git based websites and repo work
+- [Git based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, [holistic updates](https://gerris.io/services/), and repairs shipped as commits.
+- [A website built for you on GitHub Pages](https://christopherabraham.com/services/github-pages-website/): designed from an example you pick, launched on your own domain and repository, with every file yours.
+- [Static websites built for search](https://christopherabraham.com/services/static-sites/): fast sites on GitHub Pages and Cloudflare with SEO checks on every build, and WordPress brochure sites moved off WordPress.
 - [Website archive recovery](https://christopherabraham.com/services/website-archive-recovery/): a lost or broken site rebuilt from the Wayback Machine and old backups, back at its original addresses.
+- The practice behind this group publishes at [gerris.io](https://gerris.io/), which documents the method, the stack, and the case record.
 
 ## AI search, schema, and content
 - [AI SEO, GEO, and AEO](https://christopherabraham.com/services/ai-search/): how ChatGPT, Perplexity, Gemini, Claude, Copilot, and AI Overviews describe you, and how to improve it.
 - [AI visibility](https://christopherabraham.com/services/ai-visibility/): audits of what the AI answers say about your business, the claim layer that fixes it, and monthly measurement.
+- The AI search practice publishes its method and its audit pricing at [Gerris AI](https://gerris.ai/), including the $750 AI Visibility Audit.
 - [Products with published prices](https://christopherabraham.com/products/): fixed scope reports and case work, from the AI Answer Baseline to profile reinstatement, each with its price printed and no proposal stage.
 - [Schema markup and entity SEO](https://christopherabraham.com/services/schema/): JSON-LD that validates, matches the page, and tells machines who you are.
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/): titles, descriptions, headings, internal links, and thin or duplicate pages.
 - [Fact-checked articles written with AI](https://christopherabraham.com/services/fact-checked-articles/): drafted from your own material in your voice, then checked claim by claim against sources.
 
+## Google Business Profile casework
+- [Google Business Profile reinstatement](https://christopherabraham.com/services/gbp-reinstatement/): suspended or disabled profiles, including appeals that already failed, priced in three tiers from $800 and scoped in writing first.
+- [Business Profile verification help](https://christopherabraham.com/services/gbp-verification/): failed video checks, locked listings, and owners who cannot be found.
+- [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/): location pages, categories, service lists, and the hard cases, suspensions included.
+- [Local competitor recon](https://christopherabraham.com/services/local-competitor-recon/): a dated evidence table of the rival listings Google shows, with your profile beside them.
+- The full profile practice, with its guide library, lives at [gerrisgbp.com](https://gerrisgbp.com/); when a video check keeps failing, start with the guide to [passing video verification](https://christopherabraham.com/guides/gbp-video-verification/).
+
 ## Platforms, local, and ongoing work
 - [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/): Yoast, Rank Math, themes, plugins, and the performance cleanup old installs need.
 - **Umbraco and Next.js development**: builds and rebuilds on Umbraco and Next.js, with the SEO, structured data, and speed work handled as part of the build.
-- [Static websites built for search](https://christopherabraham.com/services/static-sites/): fast sites on GitHub Pages and Cloudflare with SEO checks on every build, and WordPress brochure sites moved off WordPress.
-- [A website built for you on GitHub Pages](https://christopherabraham.com/services/github-pages-website/): designed from an example you pick, launched on your own domain and repository, with every file yours.
 - [Podcast website SEO](https://christopherabraham.com/services/podcast-website/): your feed turned into a site with a page, transcript, and share card for every episode, updated each morning.
 - [Launch websites](https://christopherabraham.com/services/launch-site/): a findable site for a book, album, film, or new service, live and submitted weeks before the date.
 - [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/): Shopify, WooCommerce, and Magento product, category, and faceted pages.
-- [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/): location pages, profiles, categories, and hard cases such as suspensions.
-- [Business Profile verification help](https://christopherabraham.com/services/gbp-verification/): failed video checks, locked listings, and missing owners.
-- [Google Business Profile reinstatement](https://christopherabraham.com/services/gbp-reinstatement/): suspended or disabled profiles, priced in three tiers from $800, scoped in writing first.
-- [Local competitor recon](https://christopherabraham.com/services/local-competitor-recon/): a dated evidence table of the rival listings Google shows, with your profile beside them.
 - [Peak season readiness](https://christopherabraham.com/services/peak-season-readiness/): listings, location pages, AI answers, and measurement finished before a short selling window opens.
 - [Squarespace, Wix, Webflow, and HubSpot SEO](https://christopherabraham.com/services/website-builder-seo/): page settings, headings, redirects, schema, and moves between hosted builders.
 - [SEO coaching and consultations](https://christopherabraham.com/services/seo-coaching/): one-to-one sessions in your own Search Console and site, with written notes after each call.
@@ -52,8 +59,12 @@ Every service starts from the same place: find out what search engines and AI sy
 - **Online reputation management**: what search says about you, repaired at the source and defended over time. Programs priced on inquiry.
 - **Perception management**: the long game: how a person or a company is found, read, and believed. Priced on inquiry.
 - **Crisis management and response**: when the first page turns on you, speed and judgment are the product. Engagements priced on inquiry, retainers available.
-- **Influencer and blogger outreach**: hand-built outreach to the people whose audiences you need—researched, personal, and followed through. Priced per campaign.
-- **Handmade bespoke backlinks**: links earned and placed one at a time, vetted domain by domain—no packages, no networks, no PBNs. Vetting passes from $100 per 40 domains; production priced on inquiry.
+- **Influencer and blogger outreach**: hand-built outreach to the people whose audiences you need: researched, personal, and followed through. Priced per campaign.
+- **Handmade bespoke backlinks**: every link placed by hand on a site I have read first and approved. No packages, no networks, no PBNs. Checking 40 candidate domains costs $100 flat; the link building that follows is quoted per campaign.
+
+## Capabilities, scenarios, and compliance
+
+Three pages frame the menu above. The [capabilities page](https://christopherabraham.com/capabilities/) states what I can do, area by area, with the proof attached to each claim. The [scenarios page](https://christopherabraham.com/scenarios/) starts from symptoms instead: pages Google will not index, a suspended profile, a rival named by ChatGPT. And the [compliance page](https://christopherabraham.com/compliance/) collects the rules the work runs on, from the FTC review rule to Business Profile policy.
 
 ## How each service is delivered
 
@@ -67,4 +78,4 @@ Some sites need a way out before they need SEO. When a site is trapped on a dead
 
 For measurement and checking I use Google Search Console, Bing Webmaster Tools, GA4, Google Tag Manager, PageSpeed Insights, the Rich Results Test, Screaming Frog, and Semrush, with Cloudflare in front of the sites I host. Projects run in Basecamp, and tasks in Todoist.
 
-Updated November 19, 2026
+Updated December 22, 2026

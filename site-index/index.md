@@ -1,10 +1,10 @@
 > A back of the book index to christopherabraham.com: every person, tool, platform, and SEO problem the pages cover, listed A to Z with links to each page.
 >
-> Source: https://christopherabraham.com/site-index/ · Updated 2026-12-14 · By Christopher Abraham
+> Source: https://christopherabraham.com/site-index/ · Updated 2026-12-22 · By Christopher Abraham
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 687 headings across 145 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 690 headings across 148 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -89,7 +89,7 @@ People are listed surname first. Cross-references point to related headings. For
   - offboarding, [Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)
   - shared passwords, risks of, [Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)
 
-- accessibility, [Static Websites](https://christopherabraham.com/services/static-sites/), **[Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)**, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/), [The Lynx Test](https://christopherabraham.com/guides/lynx-test/)
+- accessibility, [Static Websites](https://christopherabraham.com/services/static-sites/), **[Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)**, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/), [The Lynx Test](https://christopherabraham.com/guides/lynx-test/), [Compliance](https://christopherabraham.com/compliance/)
   - AI agents, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/)
   - captions and transcripts, [Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)
   - contrast, [Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)
@@ -275,6 +275,7 @@ People are listed surname first. Cross-references point to related headings. For
   - Google overruling, [Indexing](https://christopherabraham.com/services/indexing/)
   - pointing every section home, [Event App Links](https://christopherabraham.com/case-studies/event-app-links/)
 
+- capabilities, **[Capabilities](https://christopherabraham.com/capabilities/)**
 - careers pages, [Recruiting Answers](https://christopherabraham.com/case-studies/recruiting-answers/)
 - case studies, **[Case Studies](https://christopherabraham.com/case-studies/)**
 - Caucus (conferencing software), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
@@ -337,6 +338,7 @@ People are listed surname first. Cross-references point to related headings. For
 - comparison pages, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - compensation facts, [Recruiting Answers](https://christopherabraham.com/case-studies/recruiting-answers/)
 - competitors, local listings, **[Local Competitor Recon](https://christopherabraham.com/services/local-competitor-recon/)**
+- compliance, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), **[Compliance](https://christopherabraham.com/compliance/)**
 - confidence, stating, [SEO Audit Deliverables](https://christopherabraham.com/guides/seo-audit-deliverables/)
 - connectsaver, [About](https://christopherabraham.com/about/)
 - consent mode, [GA4 and PageSpeed](https://christopherabraham.com/guides/ga4-pagespeed/), [Privacy](https://christopherabraham.com/privacy/)
@@ -484,7 +486,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Freemasonry. *See* [Naval Lodge No. 4](https://christopherabraham.com/site-index/#ix-naval-lodge-no-4); [Scottish Rite](https://christopherabraham.com/site-index/#ix-scottish-rite)
 - French, [About](https://christopherabraham.com/about/)
 - FTC Endorsement Guides, [Reddit and AI Answers](https://christopherabraham.com/guides/reddit-ai-answers/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/)
-- FTC rule on fake reviews (2024), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), **[FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)**
+- FTC rule on fake reviews (2024), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), **[FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)**, [Compliance](https://christopherabraham.com/compliance/)
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
@@ -538,7 +540,7 @@ People are listed surname first. Cross-references point to related headings. For
   - brand search studies, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
 
 - Google Apps case study (Abraham Harrison), [About](https://christopherabraham.com/about/)
-- Google Business Profile, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), **[Local SEO](https://christopherabraham.com/services/local-seo/)**, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/), [Profile Reinstated](https://christopherabraham.com/case-studies/profile-reinstated/), [Training Gym](https://christopherabraham.com/case-studies/training-gym/), [Skills and Proof](https://christopherabraham.com/about/skills/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [GBP Performance Reports](https://christopherabraham.com/guides/gbp-performance-reports/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Business Profile Verification](https://christopherabraham.com/services/gbp-verification/), [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/), [Client Reviews](https://christopherabraham.com/about/reviews/). *See also* [local SEO](https://christopherabraham.com/site-index/#ix-local-seo)
+- Google Business Profile, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), **[Local SEO](https://christopherabraham.com/services/local-seo/)**, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/), [Profile Reinstated](https://christopherabraham.com/case-studies/profile-reinstated/), [Training Gym](https://christopherabraham.com/case-studies/training-gym/), [Skills and Proof](https://christopherabraham.com/about/skills/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [GBP Performance Reports](https://christopherabraham.com/guides/gbp-performance-reports/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Business Profile Verification](https://christopherabraham.com/services/gbp-verification/), [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/), [Client Reviews](https://christopherabraham.com/about/reviews/), [Capabilities](https://christopherabraham.com/capabilities/). *See also* [local SEO](https://christopherabraham.com/site-index/#ix-local-seo)
   - as a source for AI answers, [AI visibility](https://christopherabraham.com/services/ai-visibility/)
   - business name rules, [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/)
   - Chris’ own rating, [Home](https://christopherabraham.com/)
@@ -957,7 +959,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Potomac Boat Club, [About](https://christopherabraham.com/about/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - prerendering, [Glossary](https://christopherabraham.com/guides/glossary/), [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)
 - primary owner (Business Profile), **[Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)**. *See also* [Google Business Profile](https://christopherabraham.com/site-index/#ix-google-business-profile)
-- privacy, **[Privacy](https://christopherabraham.com/privacy/)**
+- privacy, **[Privacy](https://christopherabraham.com/privacy/)**, [Compliance](https://christopherabraham.com/compliance/)
 - product availability, **[Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/)**
 - product feeds, **[Merchant Center Free Listings](https://christopherabraham.com/guides/merchant-center-free-listings/)**, [Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [AI Shopping Readiness](https://christopherabraham.com/services/ai-shopping-readiness/)
 - Products, [Products](https://christopherabraham.com/products/)
@@ -1011,7 +1013,7 @@ People are listed surname first. Cross-references point to related headings. For
   - hours and billing, [SEO Retainer](https://christopherabraham.com/services/seo-retainer/)
 
 - review gating, **[FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)**
-- review management, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Review Management Without Gating](https://christopherabraham.com/guides/review-management-without-gating/)
+- review management, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Review Management Without Gating](https://christopherabraham.com/guides/review-management-without-gating/), [Compliance](https://christopherabraham.com/compliance/)
 - reviews, [Schema](https://christopherabraham.com/services/schema/), [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), [Local SEO](https://christopherabraham.com/services/local-seo/), [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Shopify Cleanup](https://christopherabraham.com/case-studies/shopify-cleanup/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Review Management Without Gating](https://christopherabraham.com/guides/review-management-without-gating/). *See also* [fake reviews](https://christopherabraham.com/site-index/#ix-fake-reviews); [self-serving reviews](https://christopherabraham.com/site-index/#ix-selfserving-reviews)
   - employee and family reviews, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)
   - incentives, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)
@@ -1039,6 +1041,7 @@ People are listed surname first. Cross-references point to related headings. For
 - sameAs links, [AI Search](https://christopherabraham.com/services/ai-search/), [Schema](https://christopherabraham.com/services/schema/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), **[Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)**, [Third-Party Proof](https://christopherabraham.com/guides/third-party-proof/), [Lapsed Domains](https://christopherabraham.com/guides/lapsed-domains/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/)
 - Sanity, [Services](https://christopherabraham.com/services/), [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), **[Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)**
 - scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Glossary](https://christopherabraham.com/guides/glossary/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
+- scenarios, **[Scenarios](https://christopherabraham.com/scenarios/)**
 - schema markup, [AI visibility](https://christopherabraham.com/services/ai-visibility/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [Client Reviews](https://christopherabraham.com/about/reviews/). *See also* [structured data](https://christopherabraham.com/site-index/#ix-structured-data)
 - Schema.org, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
 - Schema.org validator, [Schema](https://christopherabraham.com/services/schema/), [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
@@ -1194,7 +1197,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Sucuri, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Sun SPARCstation and Solaris, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - super size me, [Super Size Me Counter Campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/)
-- suspensions, Google Business Profile, **[GBP Reinstatement](https://christopherabraham.com/services/gbp-reinstatement/)**
+- suspensions, Google Business Profile, **[GBP Reinstatement](https://christopherabraham.com/services/gbp-reinstatement/)**, [Capabilities](https://christopherabraham.com/capabilities/), [Scenarios](https://christopherabraham.com/scenarios/)
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
@@ -1393,4 +1396,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 14, 2026
+Updated December 22, 2026

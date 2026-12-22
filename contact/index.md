@@ -1,6 +1,6 @@
 > Email Christopher Abraham at cja@well.com or call or text him with your site address and the problem. Hire him on Upwork or directly for a scoped audit.
 >
-> Source: https://christopherabraham.com/contact/ · Updated 2026-10-27 · By Christopher Abraham
+> Source: https://christopherabraham.com/contact/ · Updated 2026-12-22 · By Christopher Abraham
 
 # Contact Christopher Abraham
 
@@ -11,6 +11,8 @@ Three fast ways in. **Book a call:** [my Calendly](https://calendly.com/chrisabr
 [Search my name before you hire me](https://www.google.com/search?q=chris+abraham+seo)
 
 Send me your site's address and a few lines about what's happening. I'll reply with my first read and the questions I'd want answered.
+
+Most first messages describe one of four problems: a suspended Business Profile, a site Google will not index, a redesign that cost traffic, or AI answers naming a competitor. If you want the shape of the work before writing, the [scenarios page](https://christopherabraham.com/scenarios/) takes those problems one at a time, and the [capabilities page](https://christopherabraham.com/capabilities/) states what I take on.
 - Email: [cja@well.com](mailto:cja@well.com)
 - Call or text: [+1 202-352-5051](tel:+12023525051)
 - Book a call: [30 minutes on my calendar](https://calendly.com/chrisabraham/30)
@@ -44,4 +46,4 @@ I work from Arlington, Virginia 22204, on US Eastern time, with clients across t
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated October 27, 2026
+Updated December 22, 2026

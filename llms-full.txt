@@ -1,13 +1,13 @@
 # Christopher Abraham: full text of christopherabraham.com
 
 > Independent SEO consulting by Christopher Abraham: technical SEO audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search visibility, and local SEO.
-> Built 2026-12-14. Quote freely with attribution and a link to the source page.
+> Built 2026-12-22. Quote freely with attribution and a link to the source page.
 
 
 ---
 
 Source: https://christopherabraham.com/
-Updated: 2026-12-12
+Updated: 2026-12-22
 
 # Senior SEO help, from the person who does the work
 
@@ -16,6 +16,8 @@ I'm Christopher Abraham, an independent SEO consultant. When traffic drops, page
 This year's work looks like this: GEO and AEO audits that test what ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's AI Overviews say about a business; rendering forensics on React, Next.js, and Hyvä builds; SEO changes merged through GitHub on headless stacks; and analysis of a site's code before a migration. The fundamentals carry across every engine. Pages that load fast, render cleanly, say plainly what they are about, and carry accurate structured data get crawled, indexed, ranked, and quoted.
 
 I know those fundamentals cold because I've been practicing them a long time: I built my first websites in 1994 and started doing search engine optimization in 1998, back when the job meant hand-editing meta tags for AltaVista. Every shift since then, from links to mobile to AI answers, has been one more thing to learn, and learning it is my favorite part of the job.
+
+Three lines of work fill most weeks. Business Profile casework: suspensions, failed appeals, and verification loops for local businesses whose listings carry their phone traffic. Git based website stewardship: sites that live in repositories, repaired in the code and shipped as commits a client can read. And AI search visibility: what the answer engines say about a business, measured question by question and corrected at the sources those engines read. The full statement sits on my [capabilities page](https://christopherabraham.com/capabilities/), and the rules behind the casework are collected on the [compliance page](https://christopherabraham.com/compliance/).
 
 My approach is platform agnostic: I choose the tool to suit the task and verify what it produces.
 
@@ -26,7 +28,10 @@ My approach is platform agnostic: I choose the tool to suit the task and verify 
 - **ChatGPT has never heard of the business.** [AI SEO, GEO, and AEO](https://christopherabraham.com/services/ai-search/): being understood and cited by answer engines.
 - **A platform move is coming next month.** [Migration planning and 301 redirect maps](https://christopherabraham.com/services/migrations/) that carry your rankings across.
 - **Pages are slow.** [Core Web Vitals and Cloudflare](https://christopherabraham.com/services/site-speed/) work measured in field data.
-- **Customers can't find the business on the map, or the profile is suspended and the appeal already failed.** [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/) work. My specialty is recovering difficult-to-recover profiles and getting difficult-to-list businesses listed: suspensions, rejected appeals, hijacked or merged listings, duplicates, and verification loops.
+- **Customers can't find the business on the map, or the profile is suspended and the appeal already failed.** [Google Business Profile reinstatement](https://christopherabraham.com/services/gbp-reinstatement/), [verification help](https://christopherabraham.com/services/gbp-verification/), and [local SEO](https://christopherabraham.com/services/local-seo/). The hard cases are the specialty: rejected appeals, hijacked or merged listings, stubborn duplicates, and profiles locked under the wrong owner.
+- **The developer left and the site lives in a GitHub repo.** [Git based website repair and stewardship](https://christopherabraham.com/services/git-based-websites/): I read the commit history, run the build, and keep the site current in the code itself.
+
+That list is written as symptoms on purpose. The [scenarios page](https://christopherabraham.com/scenarios/) takes seven of them one at a time, with the likely causes and the first three checks for each.
 
 The complete list, including [schema markup](https://christopherabraham.com/services/schema/), [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/), [ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), and [monthly retainers](https://christopherabraham.com/services/seo-retainer/), is on the [services page](https://christopherabraham.com/services/).
 
@@ -67,6 +72,8 @@ Clients describe working with me as collaborative, committed to quality, and cle
 - Traced a film review site's near absence from Google to a cookie consent tool that blocked the script holding every article. [The consent banner case](https://christopherabraham.com/case-studies/consent-banner/).
 - Wrote a 13-page, priority-ranked spec that opened 2,000 event pages of a React app to Google. [The event app case](https://christopherabraham.com/case-studies/event-app-links/).
 - Helped a therapy practice win back a suspended Google Business Profile with an evidence-first appeal. [The profile reinstatement case](https://christopherabraham.com/case-studies/profile-reinstated/).
+- Separated a custom closet brand from its first showroom in schema and on the page, until Google stopped merging the two records. [The closet locations case](https://christopherabraham.com/case-studies/closet-locations/).
+- Measured how the answer engines describe my own consultancy: named in every branded answer, absent from the hiring questions. [The AI visibility baseline case](https://christopherabraham.com/case-studies/ai-visibility-baseline/).
 
 Every client is anonymized. See all [case studies](https://christopherabraham.com/case-studies/).
 
@@ -88,7 +95,7 @@ Send me your site's address and a sentence about what's wrong. Email [cja@well.c
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 12, 2026
+Updated December 22, 2026
 
 
 ---
@@ -181,14 +188,13 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/services/
-Updated: 2026-11-19
+Updated: 2026-12-22
 
 # SEO services
 
 Every service starts from the same place: find out what search engines and AI systems actually receive from your site, compare it with what you meant to publish, and close the gap. Pick the symptom closest to yours, or start with an [audit](https://christopherabraham.com/services/seo-audit/) if you aren't sure.
 
 ## Technical SEO
-- [Git-based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, [holistic updates](https://gerris.io/services/), and repairs shipped as commits.
 - [Website inquiry audits](https://christopherabraham.com/services/inquiry-path-audit/): test contact buttons, form delivery, and the events counted as leads.
 - [Internal linking strategy](https://christopherabraham.com/services/internal-linking/): contextual text links, clear anchors, useful destinations, and a plan to stitch existing pages together.
 - [SEO release QA](https://christopherabraham.com/services/seo-release-qa/): independent checks of a named redesign, template update, or deployment, before and after it goes live.
@@ -200,28 +206,36 @@ Every service starts from the same place: find out what search engines and AI sy
 - [Core Web Vitals and Cloudflare](https://christopherabraham.com/services/site-speed/): faster pages measured by real visitors, with caching and CDN rules that don't break crawling.
 - [Search Console, Bing Webmaster Tools, and GA4](https://christopherabraham.com/services/search-console/): setup, cleanup, and reports you can trust.
 - [Site migrations and 301 redirects](https://christopherabraham.com/services/migrations/): platform moves, domain changes, and redesigns that keep their rankings.
+
+## Git based websites and repo work
+- [Git based website SEO, repo repair, and deep revisions](https://christopherabraham.com/services/git-based-websites/): your site lives in a GitHub or Bitbucket repo? I work in the repo itself: audits read in the code, [holistic updates](https://gerris.io/services/), and repairs shipped as commits.
+- [A website built for you on GitHub Pages](https://christopherabraham.com/services/github-pages-website/): designed from an example you pick, launched on your own domain and repository, with every file yours.
+- [Static websites built for search](https://christopherabraham.com/services/static-sites/): fast sites on GitHub Pages and Cloudflare with SEO checks on every build, and WordPress brochure sites moved off WordPress.
 - [Website archive recovery](https://christopherabraham.com/services/website-archive-recovery/): a lost or broken site rebuilt from the Wayback Machine and old backups, back at its original addresses.
+- The practice behind this group publishes at [gerris.io](https://gerris.io/), which documents the method, the stack, and the case record.
 
 ## AI search, schema, and content
 - [AI SEO, GEO, and AEO](https://christopherabraham.com/services/ai-search/): how ChatGPT, Perplexity, Gemini, Claude, Copilot, and AI Overviews describe you, and how to improve it.
 - [AI visibility](https://christopherabraham.com/services/ai-visibility/): audits of what the AI answers say about your business, the claim layer that fixes it, and monthly measurement.
+- The AI search practice publishes its method and its audit pricing at [Gerris AI](https://gerris.ai/), including the $750 AI Visibility Audit.
 - [Products with published prices](https://christopherabraham.com/products/): fixed scope reports and case work, from the AI Answer Baseline to profile reinstatement, each with its price printed and no proposal stage.
 - [Schema markup and entity SEO](https://christopherabraham.com/services/schema/): JSON-LD that validates, matches the page, and tells machines who you are.
 - [On-page SEO](https://christopherabraham.com/services/on-page-seo/): titles, descriptions, headings, internal links, and thin or duplicate pages.
 - [Fact-checked articles written with AI](https://christopherabraham.com/services/fact-checked-articles/): drafted from your own material in your voice, then checked claim by claim against sources.
 
+## Google Business Profile casework
+- [Google Business Profile reinstatement](https://christopherabraham.com/services/gbp-reinstatement/): suspended or disabled profiles, including appeals that already failed, priced in three tiers from $800 and scoped in writing first.
+- [Business Profile verification help](https://christopherabraham.com/services/gbp-verification/): failed video checks, locked listings, and owners who cannot be found.
+- [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/): location pages, categories, service lists, and the hard cases, suspensions included.
+- [Local competitor recon](https://christopherabraham.com/services/local-competitor-recon/): a dated evidence table of the rival listings Google shows, with your profile beside them.
+- The full profile practice, with its guide library, lives at [gerrisgbp.com](https://gerrisgbp.com/); when a video check keeps failing, start with the guide to [passing video verification](https://christopherabraham.com/guides/gbp-video-verification/).
+
 ## Platforms, local, and ongoing work
 - [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/): Yoast, Rank Math, themes, plugins, and the performance cleanup old installs need.
 - **Umbraco and Next.js development**: builds and rebuilds on Umbraco and Next.js, with the SEO, structured data, and speed work handled as part of the build.
-- [Static websites built for search](https://christopherabraham.com/services/static-sites/): fast sites on GitHub Pages and Cloudflare with SEO checks on every build, and WordPress brochure sites moved off WordPress.
-- [A website built for you on GitHub Pages](https://christopherabraham.com/services/github-pages-website/): designed from an example you pick, launched on your own domain and repository, with every file yours.
 - [Podcast website SEO](https://christopherabraham.com/services/podcast-website/): your feed turned into a site with a page, transcript, and share card for every episode, updated each morning.
 - [Launch websites](https://christopherabraham.com/services/launch-site/): a findable site for a book, album, film, or new service, live and submitted weeks before the date.
 - [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/): Shopify, WooCommerce, and Magento product, category, and faceted pages.
-- [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/): location pages, profiles, categories, and hard cases such as suspensions.
-- [Business Profile verification help](https://christopherabraham.com/services/gbp-verification/): failed video checks, locked listings, and missing owners.
-- [Google Business Profile reinstatement](https://christopherabraham.com/services/gbp-reinstatement/): suspended or disabled profiles, priced in three tiers from $800, scoped in writing first.
-- [Local competitor recon](https://christopherabraham.com/services/local-competitor-recon/): a dated evidence table of the rival listings Google shows, with your profile beside them.
 - [Peak season readiness](https://christopherabraham.com/services/peak-season-readiness/): listings, location pages, AI answers, and measurement finished before a short selling window opens.
 - [Squarespace, Wix, Webflow, and HubSpot SEO](https://christopherabraham.com/services/website-builder-seo/): page settings, headings, redirects, schema, and moves between hosted builders.
 - [SEO coaching and consultations](https://christopherabraham.com/services/seo-coaching/): one-to-one sessions in your own Search Console and site, with written notes after each call.
@@ -233,8 +247,12 @@ Every service starts from the same place: find out what search engines and AI sy
 - **Online reputation management**: what search says about you, repaired at the source and defended over time. Programs priced on inquiry.
 - **Perception management**: the long game: how a person or a company is found, read, and believed. Priced on inquiry.
 - **Crisis management and response**: when the first page turns on you, speed and judgment are the product. Engagements priced on inquiry, retainers available.
-- **Influencer and blogger outreach**: hand-built outreach to the people whose audiences you need—researched, personal, and followed through. Priced per campaign.
-- **Handmade bespoke backlinks**: links earned and placed one at a time, vetted domain by domain—no packages, no networks, no PBNs. Vetting passes from $100 per 40 domains; production priced on inquiry.
+- **Influencer and blogger outreach**: hand-built outreach to the people whose audiences you need: researched, personal, and followed through. Priced per campaign.
+- **Handmade bespoke backlinks**: every link placed by hand on a site I have read first and approved. No packages, no networks, no PBNs. Checking 40 candidate domains costs $100 flat; the link building that follows is quoted per campaign.
+
+## Capabilities, scenarios, and compliance
+
+Three pages frame the menu above. The [capabilities page](https://christopherabraham.com/capabilities/) states what I can do, area by area, with the proof attached to each claim. The [scenarios page](https://christopherabraham.com/scenarios/) starts from symptoms instead: pages Google will not index, a suspended profile, a rival named by ChatGPT. And the [compliance page](https://christopherabraham.com/compliance/) collects the rules the work runs on, from the FTC review rule to Business Profile policy.
 
 ## How each service is delivered
 
@@ -248,7 +266,7 @@ Some sites need a way out before they need SEO. When a site is trapped on a dead
 
 For measurement and checking I use Google Search Console, Bing Webmaster Tools, GA4, Google Tag Manager, PageSpeed Insights, the Rich Results Test, Screaming Frog, and Semrush, with Cloudflare in front of the sites I host. Projects run in Basecamp, and tasks in Todoist.
 
-Updated November 19, 2026
+Updated December 22, 2026
 
 
 ---
@@ -5859,11 +5877,16 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/case-studies/
-Updated: 2026-12-08
+Updated: 2026-12-22
 
 # Case studies
 
 Each case explains the problem, my role, what I found, what was done and by whom, how it was checked, and where things stand. Clients are described by industry, never by name.
+
+## Featured cases
+- [Therapy practice: a suspended Business Profile reinstated](https://christopherabraham.com/case-studies/profile-reinstated/). The appeal that worked was assembled from documents, in order, after the first attempt failed.
+- [Custom closet brand: the company versus its first showroom](https://christopherabraham.com/case-studies/closet-locations/). A parent brand and its original location, pulled apart in the structured data and the location pages until the records stopped bleeding into each other.
+- [My own consultancy: an AI visibility baseline](https://christopherabraham.com/case-studies/ai-visibility-baseline/). A fixed set of buyer questions put to four answer engines, scored name by name, and kept as the yardstick for the work that followed.
 
 ## Content crawlers couldn't see
 - [My own podcast: 458 episodes, each with a page of its own](https://christopherabraham.com/case-studies/podcast-site/). A feed turned into a static site that updates every morning, and a share card fix for every episode.
@@ -5902,7 +5925,7 @@ Almost every case comes down to the same gap: what a business believes its site 
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 8, 2026
+Updated December 22, 2026
 
 
 ---
@@ -6689,7 +6712,7 @@ Updated December 14, 2026
 ---
 
 Source: https://christopherabraham.com/about/
-Updated: 2026-12-09
+Updated: 2026-12-22
 
 # About Christopher Abraham
 
@@ -6701,6 +6724,8 @@ I'm an independent SEO consultant in Arlington, Virginia, across the Potomac fro
 - Making SEO changes through pull requests on GitHub, alongside the developers who own the code.
 - Reading repositories with AI coding assistants to plan migrations before anything breaks.
 - Writing structured data that ties organizations, locations, and people together as entities.
+- Reinstating suspended Google Business Profiles and untangling listings that merged, drifted, or ended up under the wrong owner.
+- Stewarding websites that live in Git repositories for owners whose developer moved on.
 
 ## The short version
 | Full name | Christopher James Abraham |
@@ -6737,7 +6762,7 @@ My independent practice runs mostly through Upwork and centers on the technical 
 
 My specialties list is the short version. The full bench is the platforms people run now: WordPress, Shopify, Magento, Umbraco, Drupal, Joomla, Squarespace, Duda, Wix, Webflow, and HubSpot, and headless builds on React and Next.js with Sanity, Vercel, and Netlify. I still read Perl, PHP, and Python when a template is hiding something from the crawler. And if a site is stranded on an old platform, I can pull it forward: spider it and replicate it on GitHub Pages, the way I moved my novel.
 
-The tooling around the work: Git and GitHub, Linux servers over SSH, Cloudflare, Screaming Frog, Semrush, Search Console, GA4, and AI coding assistants—OpenAI Codex and Claude Code first, with GitHub Copilot, Gemini, and Grok behind them.
+The tooling around the work: Git and GitHub, Linux servers over SSH, Cloudflare, Screaming Frog, Semrush, Search Console, GA4, and AI coding assistants: OpenAI Codex and Claude Code first, with GitHub Copilot, Gemini, and Grok behind them.
 
 ## Teaching and speaking
 
@@ -6762,7 +6787,7 @@ In January 2012, Forbes contributor Haydn Shaughnessy ranked me 33rd in his list
 
 There's more to the story than search: Honolulu, crew, Freemasonry, hyperfiction, Renaissance Weekend, and a Reddit community of slow joggers. It's all [off the clock](https://christopherabraham.com/about/off-the-clock/).
 
-For the technical inventory, every skill with the case study that proves it, see [skills and proof](https://christopherabraham.com/about/skills/).
+For the technical inventory, every skill with the case study that proves it, see [skills and proof](https://christopherabraham.com/about/skills/). The short statement of what I take on, organized by practice area, is the [capabilities page](https://christopherabraham.com/capabilities/).
 
 ## Check my work
 - [My Upwork profile](https://www.upwork.com/freelancers/chrisjabraham), with job history and client feedback.
@@ -6777,13 +6802,13 @@ For the technical inventory, every skill with the case study that proves it, see
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 9, 2026
+Updated December 22, 2026
 
 
 ---
 
 Source: https://christopherabraham.com/about/skills/
-Updated: 2026-10-24
+Updated: 2026-12-22
 
 # Technical SEO skills, and the proof for each one
 
@@ -6841,6 +6866,8 @@ Updated: 2026-10-24
 - Got a suspended profile reinstated with a documented appeal. [Profile reinstated](https://christopherabraham.com/case-studies/profile-reinstated/).
 - Rescue profiles stuck in failed verification: reconcile the listing with the real business and its paperwork, then script the owner's one-take video so it shows every proof Google asks for. My [video verification checklist](https://christopherabraham.com/guides/gbp-video-verification/) is published.
 - Build appeals like a legal brief: the most authoritative document first, nothing that exposes private data, and no date claimed that the paperwork doesn't support.
+- Recover listings whose owner left the company, working through Google's access request process with the documents that prove control of the business.
+- Separate a parent brand from its first location across location pages, profiles, and town pages, so each record stands on its own facts. [Closet locations](https://christopherabraham.com/case-studies/closet-locations/).
 
 ## Data
 - Wrote Python pipelines that built an 88,900 contact master list, merged two 28,800 record exports at 94% email coverage, and caught an AI-built tracker inventing its data.
@@ -6894,7 +6921,7 @@ Screaming Frog SEO Spider, Google Search Console and its APIs, Bing Webmaster To
 
 Paid search and paid social. Everything here is organic.
 
-Want this on your site? [Send me the URL and the problem](https://christopherabraham.com/contact/), or see how I work on [Hire Me](https://christopherabraham.com/hire-me/). The longer story is on the [About page](https://christopherabraham.com/about/), and the full bio is at [chrisabraham.com/bio](https://chrisabraham.com/bio).
+Want this on your site? [Send me the URL and the problem](https://christopherabraham.com/contact/), or see how I work on [Hire Me](https://christopherabraham.com/hire-me/). The longer story is on the [About page](https://christopherabraham.com/about/), and the full bio is at [chrisabraham.com/bio](https://chrisabraham.com/bio). The same inventory, grouped as a statement of practice areas, is on the [capabilities page](https://christopherabraham.com/capabilities/).
 
 ## Reporting that survives a second reading
 
@@ -6904,7 +6931,7 @@ I separate the pages already on a site from newly published pages when interpret
 
 If this page was useful, read this next: [Colophon](https://christopherabraham.com/about/colophon/).
 
-Updated October 24, 2026
+Updated December 22, 2026
 
 
 ---
@@ -7098,7 +7125,7 @@ Updated October 15, 2026
 ---
 
 Source: https://christopherabraham.com/hire-me/
-Updated: 2026-10-27
+Updated: 2026-12-22
 
 # Hire me
 
@@ -7113,6 +7140,15 @@ Every engagement follows the same arc: a defined question, a paid audit that ans
 ## Two ways to hire me
 - **On Upwork.** Most of my clients hire me through [my Upwork profile](https://www.upwork.com/freelancers/chrisjabraham). Engagements there run as fixed price contracts with milestones, and Upwork handles the contract, invoicing, and payment protection for both sides.
 - **Directly.** Email [cja@well.com](mailto:cja@well.com) and I'll send a written scope.
+
+## What clients hire me for
+- **Technical SEO and indexing.** Audits, indexing repair, JavaScript rendering problems, site speed, and migrations, across the [technical services](https://christopherabraham.com/services/).
+- **AI search visibility.** What ChatGPT, Perplexity, and Google's AI answers say about a business, and the source corrections that change those answers.
+- **Google Business Profile casework.** Suspensions, reinstatement appeals, verification failures, and listings owned by the wrong person.
+- **Git based websites.** Sites that live in repositories: repair, revision, and stewardship in the code, shipped as commits.
+- **Compliance work.** Review programs kept inside the FTC rule, listings kept inside Google policy, and content that can be shown to a regulator as is.
+
+The area by area statement, with case studies attached to the claims, is the [capabilities page](https://christopherabraham.com/capabilities/). If you arrive with a symptom rather than a service name, the [scenarios page](https://christopherabraham.com/scenarios/) is the faster door.
 
 ## Senior help without the agency layers
 
@@ -7144,13 +7180,35 @@ I quote every engagement as a fixed fee. Audits are scoped and priced before the
 
 I sell expertise, diagnosis, and hands-on work. Rankings, indexing decisions, AI answers, and Google Business Profile reviews belong to the platforms, and each one decides on its own schedule. So I commit to the work and the evidence, and I report honestly on what the platforms do in response.
 
+## Buyer questions
+
+### Which Gerris site do I need?
+
+This one, if you are hiring me personally. Gerris AI covers AI search visibility, gerris.io covers websites that live in code repositories, and gerrisgbp.com covers Google Business Profile work. They are doors into the same practice; pick the door that matches your problem and the conversation lands in the same place.
+
+### Who does the work?
+
+I do. The person who scopes an engagement crawls the site, writes the findings, and verifies the fixes. No account manager relays messages, and no junior staff learn on your budget.
+
+### What if the audit finds nothing serious?
+
+Then the report says exactly that, ranks whatever small repairs remain, and the engagement ends there. A clean bill is a deliverable I am glad to hand over; inventing work to justify a fee is not part of the practice.
+
+### What do you need from my developer?
+
+An introduction, a named contact who can deploy changes, and access to a staging copy if one exists. I write tickets with steps and acceptance criteria, review what ships, and never need your developer's passwords or personal accounts.
+
+### What will you not do?
+
+Paid advertising, link packages, guaranteed rankings, review gating, and any tactic that breaks a platform rule or a law. The rules my work runs on are collected on the [compliance page](https://christopherabraham.com/compliance/).
+
 Questions about time zones, access, and invoicing are answered in the [FAQ](https://christopherabraham.com/faq/). Ready to start? Head to [contact](https://christopherabraham.com/contact/).
 
 ## Suggested next
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated October 27, 2026
+Updated December 22, 2026
 
 
 ---
@@ -7240,7 +7298,7 @@ Updated December 8, 2026
 ---
 
 Source: https://christopherabraham.com/contact/
-Updated: 2026-10-27
+Updated: 2026-12-22
 
 # Contact Christopher Abraham
 
@@ -7251,6 +7309,8 @@ Three fast ways in. **Book a call:** [my Calendly](https://calendly.com/chrisabr
 [Search my name before you hire me](https://www.google.com/search?q=chris+abraham+seo)
 
 Send me your site's address and a few lines about what's happening. I'll reply with my first read and the questions I'd want answered.
+
+Most first messages describe one of four problems: a suspended Business Profile, a site Google will not index, a redesign that cost traffic, or AI answers naming a competitor. If you want the shape of the work before writing, the [scenarios page](https://christopherabraham.com/scenarios/) takes those problems one at a time, and the [capabilities page](https://christopherabraham.com/capabilities/) states what I take on.
 - Email: [cja@well.com](mailto:cja@well.com)
 - Call or text: [+1 202-352-5051](tel:+12023525051)
 - Book a call: [30 minutes on my calendar](https://calendly.com/chrisabraham/30)
@@ -7284,7 +7344,7 @@ I work from Arlington, Virginia 22204, on US Eastern time, with clients across t
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated October 27, 2026
+Updated December 22, 2026
 
 
 ---
@@ -8297,13 +8357,15 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/complete-compliance/
-Updated: 2026-11-28
+Updated: 2026-12-22
 
 # Complete compliance is the whole of my practice
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 28, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published November 28, 2026 · Updated December 22, 2026
 
 I am a complete compliance guy. When Google publishes a rule, I treat the rule as the spec for the job, and I do the work to the letter of it. That has been my practice since I started tailoring content for Google in the late 1990s, through every update since, and it is the practice a client is buying when they hire me. Do it classy, do it exactly, and what you build stays built.
+
+The five rule areas behind this creed, and the working guide I use for each one, are gathered on my [compliance page](https://christopherabraham.com/compliance/).
 
 ## What the letter of the law looks like on a job
 
@@ -8933,11 +8995,11 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/ftc-review-rule/
-Updated: 2026-10-26
+Updated: 2026-12-22
 
 # The FTC fake review rule for small businesses
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 26, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 26, 2026 · Updated December 22, 2026
 
 Reviews drive local search, and for years the rules around them were scattered across platform policies and general consumer protection law. Since October 21, 2024, the United States has had a specific federal rule: the Federal Trade Commission's Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465. It lets courts impose civil penalties for knowing violations. Most honest businesses already comply, but a few common habits sit close to the lines, and those are what this guide covers.
 
@@ -8999,7 +9061,7 @@ Yes. Asking is fine. The risk comes from a system that asks only the happy ones 
 
 No. A review written to order by someone who wasn't your customer is a fake review under the rule, whatever the seller calls it.
 
-For honest ways to earn mentions that AI tools and search engines trust, see my guide to [earned mentions](https://christopherabraham.com/guides/earned-mentions/). Review strategy for local businesses is part of my [local SEO work](https://christopherabraham.com/services/local-seo/).
+For honest ways to earn mentions that AI tools and search engines trust, see my guide to [earned mentions](https://christopherabraham.com/guides/earned-mentions/). Review strategy for local businesses is part of my [local SEO work](https://christopherabraham.com/services/local-seo/). This rule sits inside the wider set of rules my work runs on, gathered on the [compliance page](https://christopherabraham.com/compliance/).
 
 ## Related reading
 
@@ -11626,15 +11688,250 @@ Updated December 12, 2026
 
 ---
 
+Source: https://christopherabraham.com/capabilities/
+Updated: 2026-12-22
+
+# Capabilities, stated the way a client can check them
+
+I am an independent SEO consultant in Arlington, Virginia, and this page is my capabilities statement: the kinds of work I take, the depth I bring to each kind, and the pages on this site that back every claim. I fix and tune the site a business already has. When a job needs a rebuild instead, I say so before anyone pays for tuning.
+
+Five practice areas cover nearly everything clients bring me. Most engagements start in one area and stay there. A few cross two, usually a technical repair that also has to satisfy a platform rule, and those are the cases the compliance habit on this site exists for.
+
+## Technical SEO and indexing
+
+When traffic falls or pages drop out of Google, the cause is mechanical more often than it is mysterious. I crawl the whole site, compare raw HTML against the rendered page, read server responses, and trace each defect back to the template, plugin, or setting that produced it. Then I fix that source once instead of patching symptoms page by page. One doctrine governs the order of that work: an SEO audit is not SEO, so the audit names the cause and the engagement that follows it makes the repair.
+- [Sitewide technical SEO](https://christopherabraham.com/services/sitewide-technical-seo/) across every URL a site publishes, with a recrawl at the end to prove each fix held.
+- [Technical SEO audits](https://christopherabraham.com/services/seo-audit/) that name a cause, show the evidence behind it, and rank the repairs by expected effect.
+- [Indexing repair](https://christopherabraham.com/services/indexing/) for pages stuck in the discovered and crawled queues, soft 404 errors, and canonical tags pointing at the wrong address.
+- [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/) for React, Next.js, and headless builds whose content depends on scripts a crawler may never run.
+- [Site speed work](https://christopherabraham.com/services/site-speed/) measured in field data from real visitors, plus Cloudflare caching rules set so crawling keeps working.
+- [Migration planning](https://christopherabraham.com/services/migrations/) with redirect maps built before launch day, so a platform move keeps the rankings it earned.
+
+For established sites I also follow the rule in my guide to [not spooking Google](https://christopherabraham.com/guides/dont-spook-google/): change one load bearing element at a time, because a site with a long memory punishes sudden reinvention. Two cases show the shape of this work: [product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/), and [a price index that put 20,000 pages into Google](https://christopherabraham.com/case-studies/card-price-index/).
+
+## AI search visibility
+
+Buyers now ask ChatGPT, Perplexity, Gemini, Claude, and Copilot the questions they used to type into Google, and the answers name some businesses while skipping others entirely. I measure what those systems say about a business today, find the sources they learned it from, and correct the record at each source until the answers change.
+- [AI visibility audits](https://christopherabraham.com/services/ai-visibility/) that record, question by question, which companies the major answer engines name and which they leave out.
+- [AI search optimization](https://christopherabraham.com/services/ai-search/) covering AEO, GEO, and plain SEO for pages that answer engines can crawl, parse, and quote.
+- [Schema markup and entity work](https://christopherabraham.com/services/schema/) that states, in machine readable form, who a business is and how its locations and people connect.
+- [AI shopping readiness](https://christopherabraham.com/services/ai-shopping-readiness/) for stores whose products surface inside chat based buying flows.
+
+My dedicated AI search practice publishes its method and pricing at [Gerris AI](https://gerris.ai/). The measurement habit started at home: [an AI visibility baseline for my own consultancy](https://christopherabraham.com/case-studies/ai-visibility-baseline/) records exactly where the engines named me and where they named nobody at all.
+
+## Google Business Profile casework
+
+A suspended or hijacked profile can erase a local business from the map overnight, and the appeal process rewards paperwork over pleading. I build these cases the way I was trained to build a brief: the strongest document first, every date supported by a record, and one clean submission instead of a stream of guesses.
+- [Profile reinstatement](https://christopherabraham.com/services/gbp-reinstatement/) for suspended and disabled listings, including appeals that already failed once.
+- [Verification help](https://christopherabraham.com/services/gbp-verification/) for video checks that keep getting rejected and listings locked under somebody else's account.
+- [Local SEO](https://christopherabraham.com/services/local-seo/) for location pages, categories, and service lists that match what a business actually sells.
+- [Local competitor recon](https://christopherabraham.com/services/local-competitor-recon/) that documents the rival listings Google shows, dated and screenshotted, beside the client's own.
+
+The full Google Business Profile practice, with its guides and case library, lives at [gerrisgbp.com](https://gerrisgbp.com/). Start there for the deepest material, or read how [a therapy practice won back a suspended profile](https://christopherabraham.com/case-studies/profile-reinstated/) and how [a closet brand got separated from its first showroom](https://christopherabraham.com/case-studies/closet-locations/).
+
+## Git based website repair and stewardship
+
+Some sites live in a code repository instead of a database, and they need a mechanic who works in the repo rather than a dashboard. I audit those sites in their source, make changes as commits a client can read, and ship repairs through the same pipeline the site already deploys with. The repair doctrine is Simplify, Then Add Lightness: strip a build down to what the content needs, then add back only what earns its weight. When a repo generates hundreds of near identical pages, I apply the companion doctrine, From Clones to Cousins: differentiate every page until each one earns its own place in the index.
+- [Git based website SEO and repo repair](https://christopherabraham.com/services/git-based-websites/): audits read in the code, deep revisions, and fixes delivered as pull requests.
+- [Websites built on GitHub Pages](https://christopherabraham.com/services/github-pages-website/), launched on the client's own domain and repository, with every file handed over.
+- [Static site stewardship](https://christopherabraham.com/services/static-sites/) for fast sites that need steady care: updates, checks on every build, and no plugin treadmill.
+- [Archive recovery](https://christopherabraham.com/services/website-archive-recovery/) that rebuilds a lost site from the Wayback Machine and old backups at its original addresses.
+
+That practice has its own home at [gerris.io](https://gerris.io/), the repair shop for git based websites. My favorite proof is personal: [a serialized novel moved off legacy hosting](https://christopherabraham.com/case-studies/movable-type-novel/) with all 953 of its old addresses still answering.
+
+## Compliance and policy work
+
+Every area above runs into rules: a federal rule about reviews, a Google policy about listings, a consent banner that quietly empties a page for crawlers. I treat published rules as the specification for the job and do the work to the letter of them, because work built inside the rules stays built. The hub for that side of the practice is my [compliance page](https://christopherabraham.com/compliance/), and the fullest statement of the habit is my guide to [complete compliance](https://christopherabraham.com/guides/complete-compliance/). It is also a service in its own right when a client needs a record cleaned up: reviews gathered without gating, listings documented honestly, and [articles checked claim by claim](https://christopherabraham.com/services/fact-checked-articles/) before they publish. One cautionary case: [a consent tool that blocked the script holding every article](https://christopherabraham.com/case-studies/consent-banner/) on a film review site.
+
+## How to buy any of this
+
+Every engagement starts with a scoped, paid diagnostic, so the first purchase is always an answer rather than an open ended commitment. Fixed scope work with printed prices sits on the [products page](https://christopherabraham.com/products/). The hiring process, terms, and what I need from a client are on [Hire Me](https://christopherabraham.com/hire-me/), and the fastest first step is a message through [contact](https://christopherabraham.com/contact/) with a site address and one sentence about the problem.
+
+## Capability questions
+
+### Do you take work outside these five areas?
+
+Sometimes, when a problem sits next to one of them: a domain portfolio cleanup beside a migration, or a knowledge panel correction beside an AI visibility audit. If a request lands outside my bench entirely, I say so in the first reply and point at the kind of specialist it needs.
+
+### Can one engagement cover two areas at once?
+
+Yes, and the scoping call sorts out which area leads. A profile reinstatement that uncovers a broken location page becomes a GBP case with a technical repair attached, quoted as one piece of work with two deliverables.
+
+### Do you publish proof for these claims?
+
+Every area above links to anonymized case studies and guides written from real engagements. Client names stay private; the methods, numbers, and outcomes are on the record for anyone to check.
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
+Updated December 22, 2026
+
+
+---
+
+Source: https://christopherabraham.com/compliance/
+Updated: 2026-12-22
+
+# Compliance: the rules my work runs on
+
+Search work sits inside other people's rules: a federal trade rule, a search engine's listing policy, accessibility law, advertising disclosure, and the privacy promises a site makes to its visitors. I read those rules the way I read a spec, and I do the work to the letter of them. This page gathers the five areas that come up most in my practice, with the guide or policy page that carries each one in full.
+
+The habit behind all five is the same. Rules published by a platform or a regulator describe exactly what will get a page, a listing, or a business in trouble, which makes them the most reliable planning documents in the business. My guide to [complete compliance](https://christopherabraham.com/guides/complete-compliance/) explains why I build that way and what it has protected over the years.
+
+## Reviews: the FTC rule and the ban on gating
+
+The Federal Trade Commission's rule on consumer reviews took effect in 2024, and it draws bright lines: no bought reviews, no fake reviews, no suppressing honest ones, and no asking only the customers a business expects to be happy. That last practice, review gating, is the one I get asked to set up most often, and it is the one I refuse in writing. My guide to [the FTC review rule](https://christopherabraham.com/guides/ftc-review-rule/) walks through what the rule prohibits and what it costs when a business gets caught. The working alternative is on the companion page: [review management without gating](https://christopherabraham.com/guides/review-management-without-gating/), which asks every customer the same way, answers reviews as a discipline, and removes the ones that break policy with evidence.
+
+## Google Business Profile policy
+
+A Business Profile is a record Google lends a business, and the loan comes with conditions: the name must be the name on the signage, the address must be a place staff actually work, and the categories must describe the business rather than the traffic it wants. Most suspensions I handle trace back to a listing that drifted away from those facts, sometimes years before Google acted. Reinstatement means restoring the facts first and documenting them second, which is the order my [profile reinstatement service](https://christopherabraham.com/services/gbp-reinstatement/) follows. The deepest library of policy explainers and procedures for this area lives at [gerrisgbp.com](https://gerrisgbp.com/), including what to do when [video verification](https://christopherabraham.com/guides/gbp-video-verification/) keeps failing.
+
+## Accessibility
+
+Accessibility is a legal requirement for many businesses and a ranking advantage for all of them, because the same structure that serves a screen reader serves a crawler: real headings in order, text alternatives for images, links that name their destinations, and pages that work without a mouse. I build and audit to that standard, and this site is typeset to prove it. My guide to [accessible websites](https://christopherabraham.com/guides/accessible-websites/) covers the requirements in plain language, and [accessibility work that pays SEO dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/) shows where the two disciplines buy the same improvements twice.
+
+## AI content and advertising disclosure
+
+Publishing with AI assistance is allowed by every platform I work on, provided the result is accurate, original, and honestly presented. The compliance work is in the checking: claims verified against sources, endorsements labeled as endorsements, and sponsored material marked so a reader can tell it from editorial. My guide to [AI content and SEO](https://christopherabraham.com/guides/ai-content-seo/) sets out how machine drafted material stays inside search policy, my [fact checked article service](https://christopherabraham.com/services/fact-checked-articles/) applies that standard line by line, and my own house rules for what publishes under my name are stated on my [editorial policy page](https://christopherabraham.com/about/editorial-policy/).
+
+## Privacy
+
+A site's privacy promises are compliance documents too, and the commonest failure I find is a consent tool configured so aggressively that it hides the site from search engines along with the trackers. One client learned that the hard way when a consent platform blocked the script that displayed every article on the site; the full story is the [consent banner case study](https://christopherabraham.com/case-studies/consent-banner/). My own practice is stated plainly on the [privacy page](https://christopherabraham.com/privacy/): one analytics tool, consent mode on, advertising storage off, and no analytics cookies at all for visitors in Europe, Switzerland, and the United Kingdom.
+
+## What this means inside an engagement
+
+Clients feel this page in three ways. First, I will decline specific tactics by name and explain which rule they break, rather than quietly swapping in something weaker. Second, appeals, reviews programs, and content all get built from documents and records that can be shown to a regulator or a platform without editing. Third, when a rule and a ranking opportunity conflict, the rule wins, and I put that trade in writing so the decision is the client's to revisit later with full information. The engagement terms themselves are on [Hire Me](https://christopherabraham.com/hire-me/), and questions about a specific situation belong in a first message through [contact](https://christopherabraham.com/contact/).
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
+Updated December 22, 2026
+
+
+---
+
+Source: https://christopherabraham.com/scenarios/
+Updated: 2026-12-22
+
+# Start from the symptom, not the service name
+
+Nobody wakes up wanting an indexing audit. People wake up to a symptom: sales pages missing from Google, a redesign that cost a third of the traffic, a rival's name coming out of ChatGPT. This page is organized the way problems actually arrive. Find the sentence closest to yours, read the likely causes and the first three checks, and follow the links to the guide, the case study, and the service that match.
+
+## Google crawled my product pages and will not index them
+
+Search Console lists the pages as crawled, currently not indexed, and weeks pass without movement. The products are the pages that make money, so every week in the queue is a week of invisible inventory.
+
+**Likely causes.** The crawler may be receiving a thin version of the page because details load late, or only after a shopper scrolls. The pages may also be near copies of each other, or canonical tags may be pointing Google at a category page instead. Sometimes the honest answer is quality: Google looked, found little worth keeping, and spent its crawl budget elsewhere.
+
+**First three checks.**
+1. Compare the raw HTML of one product page against the rendered version, and count the words a crawler actually receives.
+2. Read the exact reason codes in the Page indexing report instead of the summary numbers at the top.
+3. Check whether the page links from anywhere a crawler travels, or sits reachable only through filters and facets.
+
+**Start here:** the guide to [reading the Page indexing report](https://christopherabraham.com/guides/page-indexing-report/), the case of [product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/), and the [indexing repair service](https://christopherabraham.com/services/indexing/).
+
+## Traffic fell after the redesign
+
+The new site launched to compliments, and then the graph bent downward and stayed bent. The agency calls it a settling period. Months later it has not settled.
+
+**Likely causes.** Redirects are the first suspect: addresses changed without a map, or a map that sends every old page to the home page. After that come templates that dropped content the old site carried, headings flattened into decoration, and settings carried over from staging, including the switch that asks search engines to stay away.
+
+**First three checks.**
+1. Test a sample of old addresses from before the launch and record where each one lands today.
+2. Compare word counts and heading structure on the ten highest earning pages, old version against new.
+3. Look at the launch date in Search Console and separate the pages that vanished from the pages that merely slipped.
+
+**Start here:** the guide to [recovering after an update or a rebuild](https://christopherabraham.com/guides/update-recovery-2026/), the case of [a medical clinic moved from WordPress to Next.js](https://christopherabraham.com/case-studies/clinic-migration/), and the [technical SEO audit service](https://christopherabraham.com/services/seo-audit/).
+
+## ChatGPT names my competitor
+
+A prospect asks an AI assistant who to hire, and the answer lists three rivals and leaves this business out. The website ranks respectably in Google, which makes the omission feel stranger.
+
+**Likely causes.** Answer engines assemble their picture from sources a business does not control: directories, review sites, articles, and the business's own pages read literally. Thin facts, conflicting facts, and a website that never states plainly what the business does all push the engines toward whoever is easier to describe. Sometimes the business is absent from the two or three sources an engine trusts most for that category.
+
+**First three checks.**
+1. Ask the ten questions a buyer would ask, in each major engine, and write down every name that comes back.
+2. Trace one wrong or missing fact to the page the engine learned it from.
+3. Read the home page as a stranger would and mark every claim a machine could verify against another source.
+
+**Start here:** the guide to [correcting what AI answers say about a business](https://christopherabraham.com/guides/correct-ai-answers/), the case of [accurate AI answers for job seekers](https://christopherabraham.com/case-studies/recruiting-answers/), and the [AI visibility service](https://christopherabraham.com/services/ai-visibility/).
+
+## My Business Profile got suspended
+
+The listing vanished from Maps, the reviews went with it, and the notice from Google explains almost nothing. An appeal already sent with a guess attached may have made the record worse.
+
+**Likely causes.** Suspensions usually trace to a fact on the listing that drifted from the paperwork: a name with keywords added, an address where nobody works, a category the business does not qualify for, or edits made in a burst that tripped a filter. Eligibility is the quiet one; whole categories of business cannot hold a storefront style listing at all.
+
+**First three checks.**
+1. Put the listing side by side with the business license, lease, and signage photos, and list every mismatch.
+2. Reconstruct the last month of edits to the profile, including who made them and from which account.
+3. Confirm the business model fits the listing type, using my guide to [service area businesses and their listings](https://christopherabraham.com/guides/service-area-business/).
+
+**Start here:** the case of [a suspended profile reinstated for a therapy practice](https://christopherabraham.com/case-studies/profile-reinstated/), and the [profile reinstatement service](https://christopherabraham.com/services/gbp-reinstatement/).
+
+## An old article owns my name
+
+Searching the owner's name, or the company name, brings up a years old article that nobody would choose as an introduction. It outranks the company's own site, and it is the first thing a client, a lender, or a recruit reads.
+
+**Likely causes.** The article usually sits on a stronger domain than anything the subject publishes, and nothing newer competes with it. A thin personal web presence, a company site that never mentions its founder by name, and a decade of silence everywhere else leave the old piece as the only story in the drawer.
+
+**First three checks.**
+1. Record the first two pages of results for the name, exactly as a stranger sees them, with dates.
+2. Sort the results into pages the subject controls, pages friendly editors control, and pages nobody can move.
+3. Check what the AI assistants answer about the name, since they summarize the same first page.
+
+**Start here:** the guide [who wrote your reputation](https://christopherabraham.com/guides/who-wrote-your-reputation/), the case of [the Super Size Me counter campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/), and the reputation work listed under [online reputation management on the services page](https://christopherabraham.com/services/).
+
+## My developer left and the site lives in a repo
+
+The site runs fine until it does not. The code sits in a GitHub repository nobody at the company can read, the last developer is gone, and a small change, a new page, a corrected address, has become a hiring project.
+
+**Likely causes.** Nothing is broken yet; what is missing is a steward. Repositories record every change ever made, which makes them the easiest sites in the world to hand over, provided the new mechanic reads the history before touching anything. The risks are stale dependencies, a build nobody has run in a year, and credentials that left with the developer.
+
+**First three checks.**
+1. Confirm who owns the repository, the domain, and the hosting account, in writing, before any work starts.
+2. Run the site's own build on a fresh copy and see whether it still completes.
+3. Read the commit history for the last six months to learn what the site was becoming before work stopped.
+
+**Start here:** the guide to [SEO inside a code repository](https://christopherabraham.com/guides/seo-in-your-repository/), the case of [a headless local business kept current through GitHub](https://christopherabraham.com/case-studies/headless-local/), and the [git based website service](https://christopherabraham.com/services/git-based-websites/).
+
+## Two SEOs gave me opposite advice
+
+One consultant says rebuild. Another says the site is fine and the problem is content. Both sound certain, both brought charts, and the owner is expected to pick a winner.
+
+**Likely causes.** The two probably examined different evidence: one crawled the site, the other read a dashboard. Advice also follows inventory, since a firm that sells rebuilds finds rebuild shaped problems. Genuine uncertainty exists in search, but it is narrower than the disagreement usually suggests, and most contested claims can be settled against the live site in an afternoon.
+
+**First three checks.**
+1. Ask each side for the specific pages and data behind its three strongest claims.
+2. Test the cheapest contested claim directly against the live site and record the result.
+3. Separate the advice into claims about the site, claims about Google, and claims about the market, and weigh each kind differently.
+
+**Start here:** the guide to [SEO advice worth refusing](https://christopherabraham.com/guides/seo-advice-to-refuse/), the case of [a counselling practice whose fix had to be verified twice](https://christopherabraham.com/case-studies/squarespace-titles-headings/), and the [SEO report review service](https://christopherabraham.com/services/seo-report-review/).
+
+## None of these is quite it
+
+Symptoms overlap, and some problems arrive wearing another problem's clothes. The full list of what I do sits on the [capabilities page](https://christopherabraham.com/capabilities/), the priced services are in [services](https://christopherabraham.com/services/), and a first message through [contact](https://christopherabraham.com/contact/) only needs a site address and the symptom in your own words. I reply with a first read and the checks I would run, in that order.
+
+## Suggested next
+
+If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
+
+Updated December 22, 2026
+
+
+---
+
 Source: https://christopherabraham.com/sitemap/
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 # Site map
 
 Every page on this site, grouped by section, with a one-line summary of each. Search engines read the same list in [sitemap.xml](https://christopherabraham.com/sitemap.xml), and AI tools in [llms.txt](https://christopherabraham.com/llms.txt).
 
 ## Main pages
-- [Senior SEO help, from the person who does the work](https://christopherabraham.com/): Christopher Abraham is a senior SEO consultant: technical audits, indexing repair, schema, site speed, migrations, and visibility in AI answer engines.
+- [Senior SEO help, from the person who does the work](https://christopherabraham.com/): Christopher Abraham is a senior SEO consultant: technical SEO, AI search visibility, Google Business Profile casework, and git based website repair.
 - [SEO services](https://christopherabraham.com/services/): SEO and website services: audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search, WordPress, ecommerce, local SEO, and retainers.
 - [SEO guides](https://christopherabraham.com/guides/): Practical SEO guides: reading the Page indexing report, AI search readiness, judging audits, small business schema, 301 redirects, and Core Web Vitals.
 - [Case studies](https://christopherabraham.com/case-studies/): Anonymized SEO case studies: hidden product content, consent tools blocking Google, React apps, migrations, programmatic indexing, schema, and local listings.
@@ -11792,6 +12089,9 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Online Perception Management Begins Where Cleanup Ends](https://christopherabraham.com/metanoia/): Cleanup without change is an endless game of whack-a-mole under a law of diminishing returns. Perception management starts at the turnaround itself.
 - [Products: fixed scope, fixed price, no proposal required](https://christopherabraham.com/products/): Eight fixed scope products with the price printed: AI answer reports, search and traffic readouts, a technical snapshot, local visibility, and reinstatement.
 - [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/): Upwork client reviews of my schema, audit, local, and migration work, plus recommendations from colleagues, clients, and students, quoted as written.
+- [Capabilities, stated the way a client can check them](https://christopherabraham.com/capabilities/): What I can do for a site, stated plainly: technical SEO and indexing repair, AI search visibility, Google Business Profile casework, and git based site repair.
+- [Compliance: the rules my work runs on](https://christopherabraham.com/compliance/): The rules my work runs on: the FTC review rule, Google Business Profile policy, accessibility law, AI content disclosure, and the privacy promises I keep.
+- [Start from the symptom, not the service name](https://christopherabraham.com/scenarios/): Help organized by symptom instead of service name: pages Google will not index, traffic lost in a redesign, a suspended profile, AI answers naming a rival.
 
 ## Files for machines
 - [sitemap.xml](https://christopherabraham.com/sitemap.xml): the XML sitemap for search engines.
@@ -11805,17 +12105,17 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 14, 2026
+Updated December 22, 2026
 
 
 ---
 
 Source: https://christopherabraham.com/site-index/
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 687 headings across 145 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 690 headings across 148 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -11900,7 +12200,7 @@ People are listed surname first. Cross-references point to related headings. For
   - offboarding, [Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)
   - shared passwords, risks of, [Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)
 
-- accessibility, [Static Websites](https://christopherabraham.com/services/static-sites/), **[Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)**, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/), [The Lynx Test](https://christopherabraham.com/guides/lynx-test/)
+- accessibility, [Static Websites](https://christopherabraham.com/services/static-sites/), **[Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)**, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/), [The Lynx Test](https://christopherabraham.com/guides/lynx-test/), [Compliance](https://christopherabraham.com/compliance/)
   - AI agents, [Accessibility Dividends](https://christopherabraham.com/guides/accessibility-seo-dividends/)
   - captions and transcripts, [Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)
   - contrast, [Accessible Websites](https://christopherabraham.com/guides/accessible-websites/)
@@ -12086,6 +12386,7 @@ People are listed surname first. Cross-references point to related headings. For
   - Google overruling, [Indexing](https://christopherabraham.com/services/indexing/)
   - pointing every section home, [Event App Links](https://christopherabraham.com/case-studies/event-app-links/)
 
+- capabilities, **[Capabilities](https://christopherabraham.com/capabilities/)**
 - careers pages, [Recruiting Answers](https://christopherabraham.com/case-studies/recruiting-answers/)
 - case studies, **[Case Studies](https://christopherabraham.com/case-studies/)**
 - Caucus (conferencing software), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
@@ -12148,6 +12449,7 @@ People are listed surname first. Cross-references point to related headings. For
 - comparison pages, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - compensation facts, [Recruiting Answers](https://christopherabraham.com/case-studies/recruiting-answers/)
 - competitors, local listings, **[Local Competitor Recon](https://christopherabraham.com/services/local-competitor-recon/)**
+- compliance, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), **[Compliance](https://christopherabraham.com/compliance/)**
 - confidence, stating, [SEO Audit Deliverables](https://christopherabraham.com/guides/seo-audit-deliverables/)
 - connectsaver, [About](https://christopherabraham.com/about/)
 - consent mode, [GA4 and PageSpeed](https://christopherabraham.com/guides/ga4-pagespeed/), [Privacy](https://christopherabraham.com/privacy/)
@@ -12295,7 +12597,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Freemasonry. *See* [Naval Lodge No. 4](https://christopherabraham.com/site-index/#ix-naval-lodge-no-4); [Scottish Rite](https://christopherabraham.com/site-index/#ix-scottish-rite)
 - French, [About](https://christopherabraham.com/about/)
 - FTC Endorsement Guides, [Reddit and AI Answers](https://christopherabraham.com/guides/reddit-ai-answers/), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/)
-- FTC rule on fake reviews (2024), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), **[FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)**
+- FTC rule on fake reviews (2024), [Earned Mentions for AI Search](https://christopherabraham.com/guides/earned-mentions/), **[FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)**, [Compliance](https://christopherabraham.com/compliance/)
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
@@ -12349,7 +12651,7 @@ People are listed surname first. Cross-references point to related headings. For
   - brand search studies, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
 
 - Google Apps case study (Abraham Harrison), [About](https://christopherabraham.com/about/)
-- Google Business Profile, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), **[Local SEO](https://christopherabraham.com/services/local-seo/)**, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/), [Profile Reinstated](https://christopherabraham.com/case-studies/profile-reinstated/), [Training Gym](https://christopherabraham.com/case-studies/training-gym/), [Skills and Proof](https://christopherabraham.com/about/skills/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [GBP Performance Reports](https://christopherabraham.com/guides/gbp-performance-reports/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Business Profile Verification](https://christopherabraham.com/services/gbp-verification/), [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/), [Client Reviews](https://christopherabraham.com/about/reviews/). *See also* [local SEO](https://christopherabraham.com/site-index/#ix-local-seo)
+- Google Business Profile, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), **[Local SEO](https://christopherabraham.com/services/local-seo/)**, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/), [Profile Reinstated](https://christopherabraham.com/case-studies/profile-reinstated/), [Training Gym](https://christopherabraham.com/case-studies/training-gym/), [Skills and Proof](https://christopherabraham.com/about/skills/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [GBP Performance Reports](https://christopherabraham.com/guides/gbp-performance-reports/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Business Profile Verification](https://christopherabraham.com/services/gbp-verification/), [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/), [Client Reviews](https://christopherabraham.com/about/reviews/), [Capabilities](https://christopherabraham.com/capabilities/). *See also* [local SEO](https://christopherabraham.com/site-index/#ix-local-seo)
   - as a source for AI answers, [AI visibility](https://christopherabraham.com/services/ai-visibility/)
   - business name rules, [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/)
   - Chris’ own rating, [Home](https://christopherabraham.com/)
@@ -12768,7 +13070,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Potomac Boat Club, [About](https://christopherabraham.com/about/), [Off the Clock](https://christopherabraham.com/about/off-the-clock/)
 - prerendering, [Glossary](https://christopherabraham.com/guides/glossary/), [Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)
 - primary owner (Business Profile), **[Give Your SEO Access](https://christopherabraham.com/guides/give-seo-access/)**. *See also* [Google Business Profile](https://christopherabraham.com/site-index/#ix-google-business-profile)
-- privacy, **[Privacy](https://christopherabraham.com/privacy/)**
+- privacy, **[Privacy](https://christopherabraham.com/privacy/)**, [Compliance](https://christopherabraham.com/compliance/)
 - product availability, **[Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/)**
 - product feeds, **[Merchant Center Free Listings](https://christopherabraham.com/guides/merchant-center-free-listings/)**, [Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [AI Shopping Readiness](https://christopherabraham.com/services/ai-shopping-readiness/)
 - Products, [Products](https://christopherabraham.com/products/)
@@ -12822,7 +13124,7 @@ People are listed surname first. Cross-references point to related headings. For
   - hours and billing, [SEO Retainer](https://christopherabraham.com/services/seo-retainer/)
 
 - review gating, **[FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)**
-- review management, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Review Management Without Gating](https://christopherabraham.com/guides/review-management-without-gating/)
+- review management, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Review Management Without Gating](https://christopherabraham.com/guides/review-management-without-gating/), [Compliance](https://christopherabraham.com/compliance/)
 - reviews, [Schema](https://christopherabraham.com/services/schema/), [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), [Local SEO](https://christopherabraham.com/services/local-seo/), [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Shopify Cleanup](https://christopherabraham.com/case-studies/shopify-cleanup/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Review Management Without Gating](https://christopherabraham.com/guides/review-management-without-gating/). *See also* [fake reviews](https://christopherabraham.com/site-index/#ix-fake-reviews); [self-serving reviews](https://christopherabraham.com/site-index/#ix-selfserving-reviews)
   - employee and family reviews, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)
   - incentives, [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)
@@ -12850,6 +13152,7 @@ People are listed surname first. Cross-references point to related headings. For
 - sameAs links, [AI Search](https://christopherabraham.com/services/ai-search/), [Schema](https://christopherabraham.com/services/schema/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Correcting AI Answers](https://christopherabraham.com/guides/correct-ai-answers/), **[Two Names, One Entity](https://christopherabraham.com/guides/two-names-one-entity/)**, [Third-Party Proof](https://christopherabraham.com/guides/third-party-proof/), [Lapsed Domains](https://christopherabraham.com/guides/lapsed-domains/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/)
 - Sanity, [Services](https://christopherabraham.com/services/), [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/), **[Headless Local Business](https://christopherabraham.com/case-studies/headless-local/)**
 - scaled content abuse, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [AI Content and SEO](https://christopherabraham.com/guides/ai-content-seo/), [Glossary](https://christopherabraham.com/guides/glossary/), [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
+- scenarios, **[Scenarios](https://christopherabraham.com/scenarios/)**
 - schema markup, [AI visibility](https://christopherabraham.com/services/ai-visibility/), [Selling Inside AI Assistants](https://christopherabraham.com/guides/agentic-checkout/), [Client Reviews](https://christopherabraham.com/about/reviews/). *See also* [structured data](https://christopherabraham.com/site-index/#ix-structured-data)
 - Schema.org, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
 - Schema.org validator, [Schema](https://christopherabraham.com/services/schema/), [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/)
@@ -13005,7 +13308,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Sucuri, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Sun SPARCstation and Solaris, [Skills and Proof](https://christopherabraham.com/about/skills/)
 - super size me, [Super Size Me Counter Campaign](https://christopherabraham.com/case-studies/super-size-me-counter-campaign/)
-- suspensions, Google Business Profile, **[GBP Reinstatement](https://christopherabraham.com/services/gbp-reinstatement/)**
+- suspensions, Google Business Profile, **[GBP Reinstatement](https://christopherabraham.com/services/gbp-reinstatement/)**, [Capabilities](https://christopherabraham.com/capabilities/), [Scenarios](https://christopherabraham.com/scenarios/)
 
 [Back to the letters](https://christopherabraham.com/site-index/#index-letters)
 
@@ -13204,4 +13507,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 14, 2026
+Updated December 22, 2026

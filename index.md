@@ -1,6 +1,6 @@
-> Christopher Abraham is a senior SEO consultant: technical audits, indexing repair, schema, site speed, migrations, and visibility in AI answer engines.
+> Christopher Abraham is a senior SEO consultant: technical SEO, AI search visibility, Google Business Profile casework, and git based website repair.
 >
-> Source: https://christopherabraham.com/ · Updated 2026-12-12 · By Christopher Abraham
+> Source: https://christopherabraham.com/ · Updated 2026-12-22 · By Christopher Abraham
 
 # Senior SEO help, from the person who does the work
 
@@ -9,6 +9,8 @@ I'm Christopher Abraham, an independent SEO consultant. When traffic drops, page
 This year's work looks like this: GEO and AEO audits that test what ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google's AI Overviews say about a business; rendering forensics on React, Next.js, and Hyvä builds; SEO changes merged through GitHub on headless stacks; and analysis of a site's code before a migration. The fundamentals carry across every engine. Pages that load fast, render cleanly, say plainly what they are about, and carry accurate structured data get crawled, indexed, ranked, and quoted.
 
 I know those fundamentals cold because I've been practicing them a long time: I built my first websites in 1994 and started doing search engine optimization in 1998, back when the job meant hand-editing meta tags for AltaVista. Every shift since then, from links to mobile to AI answers, has been one more thing to learn, and learning it is my favorite part of the job.
+
+Three lines of work fill most weeks. Business Profile casework: suspensions, failed appeals, and verification loops for local businesses whose listings carry their phone traffic. Git based website stewardship: sites that live in repositories, repaired in the code and shipped as commits a client can read. And AI search visibility: what the answer engines say about a business, measured question by question and corrected at the sources those engines read. The full statement sits on my [capabilities page](https://christopherabraham.com/capabilities/), and the rules behind the casework are collected on the [compliance page](https://christopherabraham.com/compliance/).
 
 My approach is platform agnostic: I choose the tool to suit the task and verify what it produces.
 
@@ -19,7 +21,10 @@ My approach is platform agnostic: I choose the tool to suit the task and verify 
 - **ChatGPT has never heard of the business.** [AI SEO, GEO, and AEO](https://christopherabraham.com/services/ai-search/): being understood and cited by answer engines.
 - **A platform move is coming next month.** [Migration planning and 301 redirect maps](https://christopherabraham.com/services/migrations/) that carry your rankings across.
 - **Pages are slow.** [Core Web Vitals and Cloudflare](https://christopherabraham.com/services/site-speed/) work measured in field data.
-- **Customers can't find the business on the map, or the profile is suspended and the appeal already failed.** [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/) work. My specialty is recovering difficult-to-recover profiles and getting difficult-to-list businesses listed: suspensions, rejected appeals, hijacked or merged listings, duplicates, and verification loops.
+- **Customers can't find the business on the map, or the profile is suspended and the appeal already failed.** [Google Business Profile reinstatement](https://christopherabraham.com/services/gbp-reinstatement/), [verification help](https://christopherabraham.com/services/gbp-verification/), and [local SEO](https://christopherabraham.com/services/local-seo/). The hard cases are the specialty: rejected appeals, hijacked or merged listings, stubborn duplicates, and profiles locked under the wrong owner.
+- **The developer left and the site lives in a GitHub repo.** [Git based website repair and stewardship](https://christopherabraham.com/services/git-based-websites/): I read the commit history, run the build, and keep the site current in the code itself.
+
+That list is written as symptoms on purpose. The [scenarios page](https://christopherabraham.com/scenarios/) takes seven of them one at a time, with the likely causes and the first three checks for each.
 
 The complete list, including [schema markup](https://christopherabraham.com/services/schema/), [WordPress SEO](https://christopherabraham.com/services/wordpress-seo/), [ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), and [monthly retainers](https://christopherabraham.com/services/seo-retainer/), is on the [services page](https://christopherabraham.com/services/).
 
@@ -60,6 +65,8 @@ Clients describe working with me as collaborative, committed to quality, and cle
 - Traced a film review site's near absence from Google to a cookie consent tool that blocked the script holding every article. [The consent banner case](https://christopherabraham.com/case-studies/consent-banner/).
 - Wrote a 13-page, priority-ranked spec that opened 2,000 event pages of a React app to Google. [The event app case](https://christopherabraham.com/case-studies/event-app-links/).
 - Helped a therapy practice win back a suspended Google Business Profile with an evidence-first appeal. [The profile reinstatement case](https://christopherabraham.com/case-studies/profile-reinstated/).
+- Separated a custom closet brand from its first showroom in schema and on the page, until Google stopped merging the two records. [The closet locations case](https://christopherabraham.com/case-studies/closet-locations/).
+- Measured how the answer engines describe my own consultancy: named in every branded answer, absent from the hiring questions. [The AI visibility baseline case](https://christopherabraham.com/case-studies/ai-visibility-baseline/).
 
 Every client is anonymized. See all [case studies](https://christopherabraham.com/case-studies/).
 
@@ -81,4 +88,4 @@ Send me your site's address and a sentence about what's wrong. Email [cja@well.c
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 12, 2026
+Updated December 22, 2026

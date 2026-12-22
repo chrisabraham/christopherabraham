@@ -128,7 +128,7 @@ Every engagement starts with a scoped, paid audit or diagnostic. Contact: cja@we
 
 ## About and working together
 
-- [Senior SEO help, from the person who does the work](https://christopherabraham.com/index.md): Christopher Abraham is a senior SEO consultant: technical audits, indexing repair, schema, site speed, migrations, and visibility in AI answer engines.
+- [Senior SEO help, from the person who does the work](https://christopherabraham.com/index.md): Christopher Abraham is a senior SEO consultant: technical SEO, AI search visibility, Google Business Profile casework, and git based website repair.
 - [Case studies](https://christopherabraham.com/case-studies/index.md): Anonymized SEO case studies: hidden product content, consent tools blocking Google, React apps, migrations, programmatic indexing, schema, and local listings.
 - [Equipment retailer: product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/index.md): An equipment retailer on Magento and Hyvä lost organic traffic because Alpine.js loaded specs and reviews only on scroll. How the cause was isolated and proven.
 - [Film review site: a consent tool that emptied every article for Google](https://christopherabraham.com/case-studies/consent-banner/index.md): A bilingual film review site was indexed by Bing but nearly invisible in Google. A consent platform blocked the script that displayed every article to bots.
@@ -168,6 +168,9 @@ Every engagement starts with a scoped, paid audit or diagnostic. Contact: cja@we
 - [The Machine Answers First Now](https://christopherabraham.com/the-machine-answers-first/index.md): Google's AI answers now sit atop most commercial searches Semrush tracks. A field note on what the machine says about a business and making it name you.
 - [Online Perception Management Begins Where Cleanup Ends](https://christopherabraham.com/metanoia/index.md): Cleanup without change is an endless game of whack-a-mole under a law of diminishing returns. Perception management starts at the turnaround itself.
 - [Products: fixed scope, fixed price, no proposal required](https://christopherabraham.com/products/index.md): Eight fixed scope products with the price printed: AI answer reports, search and traffic readouts, a technical snapshot, local visibility, and reinstatement.
+- [Capabilities, stated the way a client can check them](https://christopherabraham.com/capabilities/index.md): What I can do for a site, stated plainly: technical SEO and indexing repair, AI search visibility, Google Business Profile casework, and git based site repair.
+- [Compliance: the rules my work runs on](https://christopherabraham.com/compliance/index.md): The rules my work runs on: the FTC review rule, Google Business Profile policy, accessibility law, AI content disclosure, and the privacy promises I keep.
+- [Start from the symptom, not the service name](https://christopherabraham.com/scenarios/index.md): Help organized by symptom instead of service name: pages Google will not index, traffic lost in a redesign, a suspended profile, AI answers naming a rival.
 
 ## Optional
 

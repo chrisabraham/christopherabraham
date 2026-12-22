@@ -1,6 +1,6 @@
 > Christopher Abraham is an SEO consultant in Arlington, VA, working on AI search, rendering forensics, and modern stacks, with SEO experience dating to 1998.
 >
-> Source: https://christopherabraham.com/about/ · Updated 2026-12-09 · By Christopher Abraham
+> Source: https://christopherabraham.com/about/ · Updated 2026-12-22 · By Christopher Abraham
 
 # About Christopher Abraham
 
@@ -12,6 +12,8 @@ I'm an independent SEO consultant in Arlington, Virginia, across the Potomac fro
 - Making SEO changes through pull requests on GitHub, alongside the developers who own the code.
 - Reading repositories with AI coding assistants to plan migrations before anything breaks.
 - Writing structured data that ties organizations, locations, and people together as entities.
+- Reinstating suspended Google Business Profiles and untangling listings that merged, drifted, or ended up under the wrong owner.
+- Stewarding websites that live in Git repositories for owners whose developer moved on.
 
 ## The short version
 | Full name | Christopher James Abraham |
@@ -48,7 +50,7 @@ My independent practice runs mostly through Upwork and centers on the technical 
 
 My specialties list is the short version. The full bench is the platforms people run now: WordPress, Shopify, Magento, Umbraco, Drupal, Joomla, Squarespace, Duda, Wix, Webflow, and HubSpot, and headless builds on React and Next.js with Sanity, Vercel, and Netlify. I still read Perl, PHP, and Python when a template is hiding something from the crawler. And if a site is stranded on an old platform, I can pull it forward: spider it and replicate it on GitHub Pages, the way I moved my novel.
 
-The tooling around the work: Git and GitHub, Linux servers over SSH, Cloudflare, Screaming Frog, Semrush, Search Console, GA4, and AI coding assistants—OpenAI Codex and Claude Code first, with GitHub Copilot, Gemini, and Grok behind them.
+The tooling around the work: Git and GitHub, Linux servers over SSH, Cloudflare, Screaming Frog, Semrush, Search Console, GA4, and AI coding assistants: OpenAI Codex and Claude Code first, with GitHub Copilot, Gemini, and Grok behind them.
 
 ## Teaching and speaking
 
@@ -73,7 +75,7 @@ In January 2012, Forbes contributor Haydn Shaughnessy ranked me 33rd in his list
 
 There's more to the story than search: Honolulu, crew, Freemasonry, hyperfiction, Renaissance Weekend, and a Reddit community of slow joggers. It's all [off the clock](https://christopherabraham.com/about/off-the-clock/).
 
-For the technical inventory, every skill with the case study that proves it, see [skills and proof](https://christopherabraham.com/about/skills/).
+For the technical inventory, every skill with the case study that proves it, see [skills and proof](https://christopherabraham.com/about/skills/). The short statement of what I take on, organized by practice area, is the [capabilities page](https://christopherabraham.com/capabilities/).
 
 ## Check my work
 - [My Upwork profile](https://www.upwork.com/freelancers/chrisjabraham), with job history and client feedback.
@@ -88,4 +90,4 @@ For the technical inventory, every skill with the case study that proves it, see
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 9, 2026
+Updated December 22, 2026

@@ -1,13 +1,13 @@
 > Every page on christopherabraham.com in one list: SEO services, guides, and anonymized case studies, grouped by section with a one line summary of each.
 >
-> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-14 · By Christopher Abraham
+> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-22 · By Christopher Abraham
 
 # Site map
 
 Every page on this site, grouped by section, with a one-line summary of each. Search engines read the same list in [sitemap.xml](https://christopherabraham.com/sitemap.xml), and AI tools in [llms.txt](https://christopherabraham.com/llms.txt).
 
 ## Main pages
-- [Senior SEO help, from the person who does the work](https://christopherabraham.com/): Christopher Abraham is a senior SEO consultant: technical audits, indexing repair, schema, site speed, migrations, and visibility in AI answer engines.
+- [Senior SEO help, from the person who does the work](https://christopherabraham.com/): Christopher Abraham is a senior SEO consultant: technical SEO, AI search visibility, Google Business Profile casework, and git based website repair.
 - [SEO services](https://christopherabraham.com/services/): SEO and website services: audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search, WordPress, ecommerce, local SEO, and retainers.
 - [SEO guides](https://christopherabraham.com/guides/): Practical SEO guides: reading the Page indexing report, AI search readiness, judging audits, small business schema, 301 redirects, and Core Web Vitals.
 - [Case studies](https://christopherabraham.com/case-studies/): Anonymized SEO case studies: hidden product content, consent tools blocking Google, React apps, migrations, programmatic indexing, schema, and local listings.
@@ -165,6 +165,9 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Online Perception Management Begins Where Cleanup Ends](https://christopherabraham.com/metanoia/): Cleanup without change is an endless game of whack-a-mole under a law of diminishing returns. Perception management starts at the turnaround itself.
 - [Products: fixed scope, fixed price, no proposal required](https://christopherabraham.com/products/): Eight fixed scope products with the price printed: AI answer reports, search and traffic readouts, a technical snapshot, local visibility, and reinstatement.
 - [What clients and colleagues say about my work](https://christopherabraham.com/about/reviews/): Upwork client reviews of my schema, audit, local, and migration work, plus recommendations from colleagues, clients, and students, quoted as written.
+- [Capabilities, stated the way a client can check them](https://christopherabraham.com/capabilities/): What I can do for a site, stated plainly: technical SEO and indexing repair, AI search visibility, Google Business Profile casework, and git based site repair.
+- [Compliance: the rules my work runs on](https://christopherabraham.com/compliance/): The rules my work runs on: the FTC review rule, Google Business Profile policy, accessibility law, AI content disclosure, and the privacy promises I keep.
+- [Start from the symptom, not the service name](https://christopherabraham.com/scenarios/): Help organized by symptom instead of service name: pages Google will not index, traffic lost in a redesign, a suspended profile, AI answers naming a rival.
 
 ## Files for machines
 - [sitemap.xml](https://christopherabraham.com/sitemap.xml): the XML sitemap for search engines.
@@ -178,4 +181,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 14, 2026
+Updated December 22, 2026

@@ -1,10 +1,15 @@
 > Anonymized SEO case studies: hidden product content, consent tools blocking Google, React apps, migrations, programmatic indexing, schema, and local listings.
 >
-> Source: https://christopherabraham.com/case-studies/ · Updated 2026-12-08 · By Christopher Abraham
+> Source: https://christopherabraham.com/case-studies/ · Updated 2026-12-22 · By Christopher Abraham
 
 # Case studies
 
 Each case explains the problem, my role, what I found, what was done and by whom, how it was checked, and where things stand. Clients are described by industry, never by name.
+
+## Featured cases
+- [Therapy practice: a suspended Business Profile reinstated](https://christopherabraham.com/case-studies/profile-reinstated/). The appeal that worked was assembled from documents, in order, after the first attempt failed.
+- [Custom closet brand: the company versus its first showroom](https://christopherabraham.com/case-studies/closet-locations/). A parent brand and its original location, pulled apart in the structured data and the location pages until the records stopped bleeding into each other.
+- [My own consultancy: an AI visibility baseline](https://christopherabraham.com/case-studies/ai-visibility-baseline/). A fixed set of buyer questions put to four answer engines, scored name by name, and kept as the yardstick for the work that followed.
 
 ## Content crawlers couldn't see
 - [My own podcast: 458 episodes, each with a page of its own](https://christopherabraham.com/case-studies/podcast-site/). A feed turned into a static site that updates every morning, and a share card fix for every episode.
@@ -43,4 +48,4 @@ Almost every case comes down to the same gap: what a business believes its site 
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 8, 2026
+Updated December 22, 2026

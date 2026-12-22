@@ -1,10 +1,10 @@
 > The FTC's rule on consumer reviews took effect October 21, 2024. What it bans, what it allows, and how to ask customers for reviews without risk to you.
 >
-> Source: https://christopherabraham.com/guides/ftc-review-rule/ · Updated 2026-10-26 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/ftc-review-rule/ · Updated 2026-12-22 · By Christopher Abraham
 
 # The FTC fake review rule for small businesses
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 26, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 26, 2026 · Updated December 22, 2026
 
 Reviews drive local search, and for years the rules around them were scattered across platform policies and general consumer protection law. Since October 21, 2024, the United States has had a specific federal rule: the Federal Trade Commission's Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465. It lets courts impose civil penalties for knowing violations. Most honest businesses already comply, but a few common habits sit close to the lines, and those are what this guide covers.
 
@@ -66,7 +66,7 @@ Yes. Asking is fine. The risk comes from a system that asks only the happy ones 
 
 No. A review written to order by someone who wasn't your customer is a fake review under the rule, whatever the seller calls it.
 
-For honest ways to earn mentions that AI tools and search engines trust, see my guide to [earned mentions](https://christopherabraham.com/guides/earned-mentions/). Review strategy for local businesses is part of my [local SEO work](https://christopherabraham.com/services/local-seo/).
+For honest ways to earn mentions that AI tools and search engines trust, see my guide to [earned mentions](https://christopherabraham.com/guides/earned-mentions/). Review strategy for local businesses is part of my [local SEO work](https://christopherabraham.com/services/local-seo/). This rule sits inside the wider set of rules my work runs on, gathered on the [compliance page](https://christopherabraham.com/compliance/).
 
 ## Related reading
 
