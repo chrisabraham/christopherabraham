@@ -213,6 +213,8 @@ FILES += ["guides/github-pages-website"]
 FILES += ["about/reviews", "services/seo-coaching", "services/website-builder-seo"]
 # The git-based websites flagship, December 12, 2026: the lead service, first in Technical SEO.
 FILES += ["services/git-based-websites"]
+# Capabilities, compliance, and scenarios hubs, December 22, 2026.
+FILES += ["capabilities", "compliance", "scenarios"]
 SERVICE_GROUPS[0][1].insert(0, "services/git-based-websites/")
 _g = next(g for g in SERVICE_GROUPS if "services/seo-retainer/" in g[1])[1]
 _g.insert(_g.index("services/wordpress-seo/") + 1, "services/website-builder-seo/")

@@ -17,7 +17,8 @@
    "pages": [
     "guides/review-management-without-gating",
     "guides/ftc-review-rule",
-    "services/reputation-management"
+    "services/reputation-management",
+    "compliance"
    ],
    "subs": {},
    "see": [],
@@ -384,7 +385,8 @@
     "services/static-sites",
     "guides/accessible-websites",
     "guides/accessibility-seo-dividends",
-    "guides/lynx-test"
+    "guides/lynx-test",
+    "compliance"
    ],
    "subs": {
     "overlays": [
@@ -3140,7 +3142,8 @@
    "kind": "topic",
    "pages": [
     "guides/earned-mentions",
-    "guides/ftc-review-rule"
+    "guides/ftc-review-rule",
+    "compliance"
    ],
    "subs": {},
    "see": [],
@@ -3498,7 +3501,8 @@
     "guides/apple-and-bing-listings",
     "guides/ftc-review-rule",
     "guides/ai-mode-bookings",
-    "about/reviews"
+    "about/reviews",
+    "capabilities"
    ],
    "subs": {
     "suspensions and appeals": [
@@ -6284,7 +6288,8 @@
   "privacy": {
    "kind": "topic",
    "pages": [
-    "privacy"
+    "privacy",
+    "compliance"
    ],
    "subs": {},
    "see": [],
@@ -8029,7 +8034,9 @@
   "suspensions, Google Business Profile": {
    "kind": "topic",
    "pages": [
-    "services/gbp-reinstatement"
+    "services/gbp-reinstatement",
+    "scenarios",
+    "capabilities"
    ],
    "subs": {},
    "see": [],
@@ -9272,6 +9279,40 @@
    "subs": {},
    "see": [],
    "main": []
+  },
+  "capabilities": {
+   "kind": "topic",
+   "pages": [
+    "capabilities"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "capabilities"
+   ]
+  },
+  "compliance": {
+   "kind": "topic",
+   "pages": [
+    "compliance",
+    "guides/complete-compliance"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "compliance"
+   ]
+  },
+  "scenarios": {
+   "kind": "topic",
+   "pages": [
+    "scenarios"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "scenarios"
+   ]
   }
  },
  "reviewed": [
@@ -9419,6 +9460,9 @@
   "case-studies/sitemap-consolidation",
   "case-studies/dog-training-alt-text",
   "services/git-based-websites",
-  "case-studies/super-size-me-counter-campaign"
+  "case-studies/super-size-me-counter-campaign",
+  "capabilities",
+  "compliance",
+  "scenarios"
  ]
 }
