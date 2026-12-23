@@ -1,6 +1,6 @@
 > A back of the book index to christopherabraham.com: every person, tool, platform, and SEO problem the pages cover, listed A to Z with links to each page.
 >
-> Source: https://christopherabraham.com/site-index/ · Updated 2026-12-22 · By Christopher Abraham
+> Source: https://christopherabraham.com/site-index/ · Updated 2026-12-23 · By Christopher Abraham
 
 # Index
 
@@ -1396,4 +1396,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 22, 2026
+Updated December 23, 2026

@@ -1,7 +1,7 @@
 # Christopher Abraham: full text of christopherabraham.com
 
 > Independent SEO consulting by Christopher Abraham: technical SEO audits, indexing repair, JavaScript SEO, site speed, migrations, schema, AI search visibility, and local SEO.
-> Built 2026-12-22. Quote freely with attribution and a link to the source page.
+> Built 2026-12-23. Quote freely with attribution and a link to the source page.
 
 
 ---
@@ -12109,7 +12109,7 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/sitemap/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Site map
 
@@ -12292,13 +12292,13 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 22, 2026
+Updated December 23, 2026
 
 
 ---
 
 Source: https://christopherabraham.com/site-index/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Index
 
@@ -13694,4 +13694,4 @@ People are listed surname first. Cross-references point to related headings. For
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 22, 2026
+Updated December 23, 2026

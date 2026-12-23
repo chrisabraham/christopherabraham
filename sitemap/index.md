@@ -1,6 +1,6 @@
 > Every page on christopherabraham.com in one list: SEO services, guides, and anonymized case studies, grouped by section with a one line summary of each.
 >
-> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-22 · By Christopher Abraham
+> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-23 · By Christopher Abraham
 
 # Site map
 
@@ -183,4 +183,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 22, 2026
+Updated December 23, 2026
