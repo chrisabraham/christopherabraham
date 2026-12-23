@@ -1427,7 +1427,8 @@
   "Black Friday pages": {
    "kind": "topic",
    "pages": [
-    "guides/black-friday-pages"
+    "guides/black-friday-pages",
+    "guides/seasonal-pages-done-right"
    ],
    "subs": {
     "one permanent URL": [
@@ -2754,7 +2755,8 @@
     "case-studies/scroll-gated-products",
     "case-studies/shopify-cleanup",
     "guides/black-friday-pages",
-    "guides/merchant-center-free-listings"
+    "guides/merchant-center-free-listings",
+    "guides/seasonal-pages-done-right"
    ],
    "subs": {
     "category pages": [
@@ -3502,7 +3504,8 @@
     "guides/ftc-review-rule",
     "guides/ai-mode-bookings",
     "about/reviews",
-    "capabilities"
+    "capabilities",
+    "guides/january-seo-reset"
    ],
    "subs": {
     "suspensions and appeals": [
@@ -4028,7 +4031,8 @@
    "kind": "topic",
    "pages": [
     "guides/holiday-hours",
-    "guides/ai-mode-bookings"
+    "guides/ai-mode-bookings",
+    "guides/january-seo-reset"
    ],
    "subs": {
     "special hours versus temporarily closed": [
@@ -7165,7 +7169,9 @@
    "pages": [
     "guides/update-recovery-2026",
     "guides/black-friday-pages",
-    "services/peak-season-readiness"
+    "services/peak-season-readiness",
+    "guides/january-seo-reset",
+    "guides/seasonal-pages-done-right"
    ],
    "subs": {},
    "see": [],
@@ -9463,6 +9469,8 @@
   "case-studies/super-size-me-counter-campaign",
   "capabilities",
   "compliance",
-  "scenarios"
+  "scenarios",
+  "guides/january-seo-reset",
+  "guides/seasonal-pages-done-right"
  ]
 }

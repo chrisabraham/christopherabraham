@@ -59,10 +59,10 @@ I help owners establish this baseline and connect it to practical website and li
 ## Related reading
 
 More guides on local listings and Business Profile:
+- [The January SEO reset I run after every holiday season](https://christopherabraham.com/guides/january-seo-reset/)
 - [Reading the new Google Business Profile performance reports](https://christopherabraham.com/guides/gbp-performance-reports/)
 - [Google Business Profile video verification: plan the take before you press record](https://christopherabraham.com/guides/gbp-video-verification/)
 - [How to change a business name without losing your Google reviews](https://christopherabraham.com/guides/business-name-change/)
-- [Holiday hours on Google: set them before you need them](https://christopherabraham.com/guides/holiday-hours/)
 
 When you want it done for you:
 - [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/)

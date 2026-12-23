@@ -63,6 +63,7 @@ For a store with more than a handful of seasonal pages, I map them, merge them, 
 More guides on online stores and the selling season:
 - [Google Merchant Center free listings for small shops](https://christopherabraham.com/guides/merchant-center-free-listings/)
 - [Selling inside AI assistants: the real state of play](https://christopherabraham.com/guides/agentic-checkout/)
+- [Seasonal pages done right by keeping one address forever](https://christopherabraham.com/guides/seasonal-pages-done-right/)
 - [Out-of-stock and discontinued product pages](https://christopherabraham.com/guides/out-of-stock-products/)
 
 When you want it done for you:

@@ -4,7 +4,7 @@
 
 # Index
 
-This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 690 headings across 148 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
+This is an index in the old sense, the kind at the back of a good book. I read every page on this site and listed the people, tools, platforms, problems, and ideas each one covers: 690 headings across 150 pages. Each locator is the short name of a page, and a bold one marks the page devoted to that subject. Hover over a name to see the full title.
 
 People are listed surname first. Cross-references point to related headings. For definitions, the [glossary](https://christopherabraham.com/guides/glossary/) is the place to start; for a plain list of pages, the [site map](https://christopherabraham.com/sitemap/).
 
@@ -241,7 +241,7 @@ People are listed surname first. Cross-references point to related headings. For
 - Bingbot, [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [Site Speed](https://christopherabraham.com/services/site-speed/), [AI Search](https://christopherabraham.com/services/ai-search/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Bitbucket, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)
 - Biznology, [About](https://christopherabraham.com/about/), [Client Reviews](https://christopherabraham.com/about/reviews/)
-- Black Friday pages, **[Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)**
+- Black Friday pages, **[Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)**, [Seasonal Pages Done Right](https://christopherabraham.com/guides/seasonal-pages-done-right/)
   - after the sale, [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
   - one permanent URL, [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/)
 
@@ -425,7 +425,7 @@ People are listed surname first. Cross-references point to related headings. For
 
 ## E
 - earned media, [Glossary](https://christopherabraham.com/guides/glossary/)
-- ecommerce SEO, [Services](https://christopherabraham.com/services/), **[Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/)**, [Scroll-Gated Products](https://christopherabraham.com/case-studies/scroll-gated-products/), [Shopify Cleanup](https://christopherabraham.com/case-studies/shopify-cleanup/), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/), [Merchant Center Free Listings](https://christopherabraham.com/guides/merchant-center-free-listings/)
+- ecommerce SEO, [Services](https://christopherabraham.com/services/), **[Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/)**, [Scroll-Gated Products](https://christopherabraham.com/case-studies/scroll-gated-products/), [Shopify Cleanup](https://christopherabraham.com/case-studies/shopify-cleanup/), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/), [Merchant Center Free Listings](https://christopherabraham.com/guides/merchant-center-free-listings/), [Seasonal Pages Done Right](https://christopherabraham.com/guides/seasonal-pages-done-right/)
   - category pages, [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/)
   - faceted navigation, [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/)
   - out-of-stock products, [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/), [Out-of-Stock Products](https://christopherabraham.com/guides/out-of-stock-products/)
@@ -540,7 +540,7 @@ People are listed surname first. Cross-references point to related headings. For
   - brand search studies, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/)
 
 - Google Apps case study (Abraham Harrison), [About](https://christopherabraham.com/about/)
-- Google Business Profile, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), **[Local SEO](https://christopherabraham.com/services/local-seo/)**, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/), [Profile Reinstated](https://christopherabraham.com/case-studies/profile-reinstated/), [Training Gym](https://christopherabraham.com/case-studies/training-gym/), [Skills and Proof](https://christopherabraham.com/about/skills/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [GBP Performance Reports](https://christopherabraham.com/guides/gbp-performance-reports/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Business Profile Verification](https://christopherabraham.com/services/gbp-verification/), [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/), [Client Reviews](https://christopherabraham.com/about/reviews/), [Capabilities](https://christopherabraham.com/capabilities/). *See also* [local SEO](https://christopherabraham.com/site-index/#ix-local-seo)
+- Google Business Profile, [Home](https://christopherabraham.com/), [Services](https://christopherabraham.com/services/), **[Local SEO](https://christopherabraham.com/services/local-seo/)**, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/), [Profile Reinstated](https://christopherabraham.com/case-studies/profile-reinstated/), [Training Gym](https://christopherabraham.com/case-studies/training-gym/), [Skills and Proof](https://christopherabraham.com/about/skills/), [AI visibility](https://christopherabraham.com/services/ai-visibility/), [The machine answers first](https://christopherabraham.com/the-machine-answers-first/), [GBP Performance Reports](https://christopherabraham.com/guides/gbp-performance-reports/), [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/), [Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/), [Business Profile Verification](https://christopherabraham.com/services/gbp-verification/), [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/), [Client Reviews](https://christopherabraham.com/about/reviews/), [Capabilities](https://christopherabraham.com/capabilities/), [January SEO Reset](https://christopherabraham.com/guides/january-seo-reset/). *See also* [local SEO](https://christopherabraham.com/site-index/#ix-local-seo)
   - as a source for AI answers, [AI visibility](https://christopherabraham.com/services/ai-visibility/)
   - business name rules, [Service-Area Businesses](https://christopherabraham.com/guides/service-area-business/)
   - Chris’ own rating, [Home](https://christopherabraham.com/)
@@ -632,7 +632,7 @@ People are listed surname first. Cross-references point to related headings. For
   - what happens next, [Contact](https://christopherabraham.com/contact/)
   - where the work lives, [Hire Me](https://christopherabraham.com/hire-me/)
 
-- holiday hours, **[Holiday Hours](https://christopherabraham.com/guides/holiday-hours/)**, [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/)
+- holiday hours, **[Holiday Hours](https://christopherabraham.com/guides/holiday-hours/)**, [AI Mode Bookings](https://christopherabraham.com/guides/ai-mode-bookings/), [January SEO Reset](https://christopherabraham.com/guides/january-seo-reset/)
   - additional hour types, [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/)
   - expiry, [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/)
   - multiple locations, [Holiday Hours](https://christopherabraham.com/guides/holiday-hours/)
@@ -1074,7 +1074,7 @@ People are listed surname first. Cross-references point to related headings. For
 - search tactics to refuse, [Complete Compliance](https://christopherabraham.com/guides/complete-compliance/), [SEO Advice to Refuse](https://christopherabraham.com/guides/seo-advice-to-refuse/)
 - Seasonal local SEO, **[Seasonal Local SEO](https://christopherabraham.com/guides/seasonal-local-seo/)**
 - seasonal retail, **[Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)**
-- seasonality, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/), [Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/)
+- seasonality, [Update Recovery 2026](https://christopherabraham.com/guides/update-recovery-2026/), [Black Friday Pages](https://christopherabraham.com/guides/black-friday-pages/), [Peak Season Readiness](https://christopherabraham.com/services/peak-season-readiness/), [January SEO Reset](https://christopherabraham.com/guides/january-seo-reset/), [Seasonal Pages Done Right](https://christopherabraham.com/guides/seasonal-pages-done-right/)
 - Seasonality, [Search Console Comparisons](https://christopherabraham.com/guides/search-console-comparisons/)
 - second opinions, [Skills and Proof](https://christopherabraham.com/about/skills/), [SEO Coaching](https://christopherabraham.com/services/seo-coaching/)
 - self-serving reviews, [Small Business Schema](https://christopherabraham.com/guides/small-business-schema/), [FTC Review Rule](https://christopherabraham.com/guides/ftc-review-rule/)

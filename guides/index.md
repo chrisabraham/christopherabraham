@@ -90,12 +90,14 @@ These guides cover the questions clients ask me most, written so you can act on 
 - [The FTC fake review rule for small businesses](https://christopherabraham.com/guides/ftc-review-rule/): what the 2024 rule bans, what it allows, review gating, and staff reviews.
 - [Review management without gating: staying inside the rule](https://christopherabraham.com/guides/review-management-without-gating/): asking everyone, answering everything, and building a review flow that never filters by sentiment.
 - [Measure seasonal local SEO before the busy weeks arrive](https://christopherabraham.com/guides/seasonal-local-seo/): a practical workflow with explicit decisions and verifiable evidence.
+- [The January SEO reset I run after every holiday season](https://christopherabraham.com/guides/january-seo-reset/): normal hours restored, seasonal pages judged, reviews answered, and Q4 indexing verified.
 
 ## Online stores and the selling season
 - [Out-of-stock and discontinued product pages](https://christopherabraham.com/guides/out-of-stock-products/): when to keep the page, when to redirect, when to let it go, and the availability values that tell Google and shoppers the truth.
 - [Black Friday sale pages that keep their rankings](https://christopherabraham.com/guides/black-friday-pages/): one permanent address reused every year, when to publish, and what to do with the page in January.
 - [Google Merchant Center free listings for small shops](https://christopherabraham.com/guides/merchant-center-free-listings/): the feed, required attributes, shipping and returns, and the errors to fix first.
 - [Selling inside AI assistants](https://christopherabraham.com/guides/agentic-checkout/): where buy buttons in ChatGPT and AI Mode stand for a small shop, and the product data work that pays off either way.
+- [Seasonal pages done right by keeping one address forever](https://christopherabraham.com/guides/seasonal-pages-done-right/): refresh recurring sale pages in place, consolidate cloned yearly copies, and hold search continuity into 2027.
 
 ## Accessibility and text-only reading
 - [Website accessibility without overlays](https://christopherabraham.com/guides/accessible-websites/): the WCAG essentials and how to test them yourself.

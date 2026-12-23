@@ -74,9 +74,9 @@ The FTC's rule states that officers and managers must not review their own compa
 
 More guides on local listings and Business Profile:
 - [Measure seasonal local SEO before the busy weeks arrive](https://christopherabraham.com/guides/seasonal-local-seo/)
+- [The January SEO reset I run after every holiday season](https://christopherabraham.com/guides/january-seo-reset/)
 - [Reading the new Google Business Profile performance reports](https://christopherabraham.com/guides/gbp-performance-reports/)
 - [Google Business Profile video verification: plan the take before you press record](https://christopherabraham.com/guides/gbp-video-verification/)
-- [How to change a business name without losing your Google reviews](https://christopherabraham.com/guides/business-name-change/)
 
 When you want it done for you:
 - [Local SEO and Google Business Profile](https://christopherabraham.com/services/local-seo/)

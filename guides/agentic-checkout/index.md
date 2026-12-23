@@ -56,6 +56,7 @@ If you want a second pair of eyes on your feed and product pages before you appl
 ## Related reading
 
 More guides on online stores and the selling season:
+- [Seasonal pages done right by keeping one address forever](https://christopherabraham.com/guides/seasonal-pages-done-right/)
 - [Out-of-stock and discontinued product pages](https://christopherabraham.com/guides/out-of-stock-products/)
 - [Black Friday sale pages that keep their rankings](https://christopherabraham.com/guides/black-friday-pages/)
 - [Google Merchant Center free listings for small shops](https://christopherabraham.com/guides/merchant-center-free-listings/)

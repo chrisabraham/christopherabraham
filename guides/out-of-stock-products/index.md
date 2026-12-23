@@ -71,6 +71,7 @@ More guides on online stores and the selling season:
 - [Black Friday sale pages that keep their rankings](https://christopherabraham.com/guides/black-friday-pages/)
 - [Google Merchant Center free listings for small shops](https://christopherabraham.com/guides/merchant-center-free-listings/)
 - [Selling inside AI assistants: the real state of play](https://christopherabraham.com/guides/agentic-checkout/)
+- [Seasonal pages done right by keeping one address forever](https://christopherabraham.com/guides/seasonal-pages-done-right/)
 
 When you want it done for you:
 - [Ecommerce SEO](https://christopherabraham.com/services/ecommerce-seo/)

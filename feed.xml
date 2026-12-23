@@ -8,6 +8,158 @@
   <updated>2026-12-22T12:00:00Z</updated>
   <author><name>Christopher Abraham</name><uri>https://christopherabraham.com/about/</uri></author>
   <entry>
+    <title>Seasonal pages done right by keeping one address forever</title>
+    <link href="https://christopherabraham.com/guides/seasonal-pages-done-right/"/>
+    <id>https://christopherabraham.com/guides/seasonal-pages-done-right/</id>
+    <published>2026-12-22T12:00:00Z</published>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary>Keep one address for Black Friday and Christmas pages, refresh the copy in place each year, and let search history build instead of starting over.</summary>
+    <content type="html">&lt;h1&gt;Seasonal pages done right by keeping one address forever&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-12-22"&gt;December 22, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;The 2026 Black Friday and Christmas windows have closed. Before they fade from memory, I want to argue for a discipline that should govern the 2027 season and every season after it: a recurring sale gets a single permanent address on a website, refreshed in place each cycle, never a fresh clone wearing a new year in its path.&lt;/p&gt;
+
+&lt;h2&gt;The cloning habit and what it costs&lt;/h2&gt;
+&lt;p&gt;Plenty of content systems make duplication effortless. An operator opens last autumn's sale page, presses a copy button, swaps the dates, and publishes a sibling at a new address. The work feels tidy. Search engines see a different story: a young page with no inbound links of its own, competing against an older twin that still holds the bookmarks, the press mentions, and the forum posts shoppers left behind.&lt;/p&gt;
+&lt;p&gt;Multiply that habit across five cycles and a business owns five weak pages where a single strong one could stand. Worse, the older copies keep surfacing in search results with expired prices and closed offers, so the brand's most visible seasonal footprint is a museum of finished sales. I have audited stores where the top ranking holiday page promoted a discount from two years earlier, simply because nothing newer had gathered enough weight to displace it.&lt;/p&gt;
+
+&lt;h2&gt;One address, chosen to outlast any calendar&lt;/h2&gt;
+&lt;p&gt;I pick an address containing the event and nothing perishable: a path naming Black Friday, a path naming the Christmas shop, a path naming the summer sale. The year belongs in the headline, the title, and the opening paragraph, where a shopper wants proof of freshness. It never belongs in the address itself, because an address is infrastructure, and infrastructure should not expire each December.&lt;/p&gt;
+&lt;p&gt;That single address accumulates everything valuable across cycles. Links earned from a gift roundup in 2024 still point at the page selling in 2027. Bookmarks resolve. Social shares resolve. Search Console history stacks into one readable line, letting me compare a season against its predecessors without stitching together fragments from a family of discarded twins.&lt;/p&gt;
+
+&lt;h2&gt;How a refresh in place actually works&lt;/h2&gt;
+&lt;p&gt;When the next cycle approaches, I open the existing page and rewrite it where it stands. Current dates replace old dates. Current offers replace finished ones. Delivery deadlines, returns terms for gifts, and stock notes all get verified against the present operation rather than copied forward on faith. Sections that performed well keep their structure; sections nobody read get cut without sentimentality.&lt;/p&gt;
+&lt;p&gt;Timing matters as much as wording. I refresh early enough for crawlers to visit, process the changes, and settle the page in the index before demand peaks. A page rewritten the night before a major sale may still show its previous incarnation in search results when the crowds arrive. Publishing the refresh weeks ahead, then confirming the new version through the URL Inspection tool, removes that gamble.&lt;/p&gt;
+&lt;p&gt;Between seasons, the page stays live. I strip the expired offers, state plainly that the event has ended, name the approximate return, and point readers toward whatever sells today. A dormant page holding its address and its links is an asset in storage. A deleted page is an asset shredded, and a redirect to the home page tells crawlers the topic itself has been abandoned.&lt;/p&gt;
+
+&lt;h2&gt;Rescuing a site that already cloned&lt;/h2&gt;
+&lt;p&gt;For 2027, a business carrying several yearly copies can still consolidate. I inventory every seasonal address the site has published, note which version attracted links and traffic, and select the cleanest year free address as the survivor. Content worth keeping moves into that survivor. Each retired copy then redirects permanently to it, so accumulated signals converge on one destination instead of scattering.&lt;/p&gt;
+&lt;p&gt;I take care with that surgery. Redirects go from each old address straight to the survivor, never chained through intermediate pages. Internal navigation, sitemap entries, and campaign links get updated to name the survivor directly. Afterward I watch the retired addresses in Search Console until crawling fades, confirming the consolidation registered as intended rather than assuming a tidy outcome.&lt;/p&gt;
+
+&lt;h2&gt;Distinct events still earn distinct pages&lt;/h2&gt;
+&lt;p&gt;Continuity does not mean cramming every promotion onto one generic sale page. Black Friday shoppers and Christmas gift hunters arrive with different intent, different deadlines, and different questions, so each event keeps a dedicated address of its own. The doctrine is one address per recurring event, held permanently, not one address for the whole calendar.&lt;/p&gt;
+&lt;p&gt;The same logic extends beyond retail. An annual conference, a yearly enrollment window, a tax season service, a summer camp registration: any offer returning on a predictable rhythm benefits from a stable home that ages in public. Predictability is the test. If customers will search for the same thing next year, the page answering them should be waiting at the address they already found.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Questions about keeping seasonal addresses&lt;/h2&gt;
+&lt;h3&gt;Will an old page look stale to shoppers?&lt;/h3&gt;
+&lt;p&gt;Only if the copy stays old. I rewrite the visible content each cycle, lead with the current year and dates, and remove every expired claim. Shoppers judge freshness from what a page says, not from the birthday of its address.&lt;/p&gt;
+&lt;h3&gt;What if a platform forces a new page each season?&lt;/h3&gt;
+&lt;p&gt;I keep the public facing address stable through a permanent redirect from the unchanging path to whatever the platform generates, then flip that redirect target each cycle. The address customers and search engines know never moves, even when the machinery behind it does.&lt;/p&gt;
+&lt;h3&gt;Should the retired yearly copies stay reachable?&lt;/h3&gt;
+&lt;p&gt;No. Reachable duplicates split attention and risk showing expired offers. I redirect each retired copy to the survivor so a visitor following an old bookmark lands on current information rather than a relic.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;p&gt;Consolidating a shelf of cloned sale pages into permanent addresses is work I handle inside &lt;a href="https://christopherabraham.com/services/ecommerce-seo/"&gt;ecommerce SEO&lt;/a&gt;, and site owners planning a broader tidy up can start with &lt;a href="https://christopherabraham.com/services/seo-audit/"&gt;an SEO audit&lt;/a&gt;. Tell me about the seasonal pages cluttering a site through &lt;a href="https://christopherabraham.com/contact/"&gt;the contact page&lt;/a&gt; and I will map the consolidation.&lt;/p&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on online stores and the selling season:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/out-of-stock-products/"&gt;Out-of-stock and discontinued product pages&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/black-friday-pages/"&gt;Black Friday sale pages that keep their rankings&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/merchant-center-free-listings/"&gt;Google Merchant Center free listings for small shops&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/agentic-checkout/"&gt;Selling inside AI assistants: the real state of play&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ecommerce-seo/"&gt;Ecommerce SEO&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/peak-season-readiness/"&gt;Peak season readiness&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/ai-shopping-readiness/"&gt;AI shopping readiness for small online shops&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/blog/2021/07/deals-best-practices"&gt;Google Search Central Blog: Engage shoppers with deal pages in Google Search&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects"&gt;Google Search Central: Redirects and Google Search&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content>
+  </entry>
+  <entry>
+    <title>The January SEO reset I run after every holiday season</title>
+    <link href="https://christopherabraham.com/guides/january-seo-reset/"/>
+    <id>https://christopherabraham.com/guides/january-seo-reset/</id>
+    <published>2026-12-22T12:00:00Z</published>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary>Revert seasonal hours everywhere, refresh or retire holiday pages, catch up on reviews and questions, and verify indexing for pages changed in Q4.</summary>
+    <content type="html">&lt;h1&gt;The January SEO reset I run after every holiday season&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-12-22"&gt;December 22, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;January is quiet, and quiet is useful. The rush that bent every schedule, page, and listing out of shape has ended, yet the traces linger in search results long after the decorations come down. I spend part of the first working week of the year putting each of those traces back, because a customer who finds December information in January learns to doubt everything else I publish.&lt;/p&gt;
+
+&lt;h2&gt;Put normal hours back everywhere they drifted&lt;/h2&gt;
+&lt;p&gt;I start with opening hours, since wrong hours produce angry visitors faster than any ranking slip. Extended shopping evenings, early closures, and one day shutdowns often got typed straight into the regular schedule instead of being handled as dated exceptions. I compare the live listing on Google Maps against the hours the business actually keeps now, then I do the same comparison on Apple Maps, Bing, the company website, and any directory profile a customer might plausibly open.&lt;/p&gt;
+&lt;p&gt;Each place gets checked on its own. A fix on Google does not travel to a listing elsewhere, and a website footer can carry an old schedule for months after the profile looks clean. I also look at department hours, delivery cutoffs, and support availability, since those secondary schedules are exactly the ones nobody remembers touching. When I find a mismatch, I correct the source record first and note the date, so a later argument about accuracy has evidence behind it.&lt;/p&gt;
+
+&lt;h2&gt;Decide the fate of every seasonal page&lt;/h2&gt;
+&lt;p&gt;Next I list each page created or heavily edited for the selling season: gift guides, event announcements, sale announcements, holiday landing pages, and temporary category collections. Every entry on that list receives one of three verdicts. Keep and refresh, fold into an evergreen page, or retire with a redirect to the closest useful destination.&lt;/p&gt;
+&lt;p&gt;A gift guide with genuine advice can lose its dated headline and become a buying guide that earns visits all year. A page built around a single past event, with nothing on it worth reading in February, should point at the relevant category or service instead of lingering as a thin relic. What I refuse to do is leave expired offers sitting live and untouched. A stale price, a dead coupon, or a countdown aimed at a date already gone tells search engines the site is neglected, and tells shoppers the same thing louder.&lt;/p&gt;
+
+&lt;h2&gt;Clear the review and question backlog&lt;/h2&gt;
+&lt;p&gt;Busy weeks bury conversation. Reviews written in late December sit unanswered, questions pile up on the listing, and messages sent through the website wait in an inbox nobody opened. I read the lot, newest grievance first, and I answer in a plain voice that thanks the writer and addresses the specific point raised. A shopper judging a business in January reads those exchanges closely, because replies written under no time pressure show the character of the place.&lt;/p&gt;
+&lt;p&gt;Questions deserve the same attention. An unanswered query about parking, returns, or accessibility leaves the field open to a stranger guessing in public, and I have seen wrong guesses stand for years. I answer from the record, correct any reply that the season made inaccurate, and note recurring questions as candidates for a permanent answer on the website itself. That backlog, handled honestly, becomes a small research project into what customers failed to find during the busiest weeks.&lt;/p&gt;
+
+&lt;h2&gt;Check indexing on anything changed in Q4&lt;/h2&gt;
+&lt;p&gt;Pages edited in a hurry during October, November, and December sometimes never made it into the index, or landed there in an older form. I open the Page indexing report in Search Console and filter my attention to the addresses touched in that quarter: the refreshed product pages, the rewritten category copy, the new location content, the seasonal pages that survived the cull described above.&lt;/p&gt;
+&lt;p&gt;For a page that matters and still shows as excluded, I inspect the address, confirm the canonical choice matches my intent, confirm the page is reachable from live navigation or a hub, and only then request indexing. Asking Google to recrawl a page that blocks crawlers or points its canonical elsewhere wastes the request. I keep a short log of what I submitted and when, and I recheck that log a fortnight later instead of trusting that submission equals inclusion.&lt;/p&gt;
+
+&lt;h2&gt;Sweep the small seasonal litter&lt;/h2&gt;
+&lt;p&gt;After the big items, I hunt the scraps. Holiday banners still pinned to a home page. Announcement bars promising shipping deadlines that passed weeks ago. Popups advertising a contest that closed. Social profiles still wearing festive artwork and a bio line about extended hours. Schema carrying special opening dates from December. Each scrap takes a minute to remove, and each one left behind makes a careful business look careless.&lt;/p&gt;
+&lt;p&gt;I also test the contact routes the season stressed hardest: the phone number on the listing, the website form, the chat widget, and the directions link from Google Maps. A form that silently broke during a December plugin update can cost a month of inquiries before anyone notices the silence. January is when I would rather discover that silence myself.&lt;/p&gt;
+
+&lt;h2&gt;Write down what the season taught&lt;/h2&gt;
+&lt;p&gt;Finally, I record the lessons while memory holds. Which pages earned traffic, which offers drew questions instead of orders, which hours confused people, which listings fell behind. That note, dated and filed with the site records, becomes the starting brief for the next busy season rather than a vague feeling that something went wrong around Thanksgiving.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Questions about the January reset&lt;/h2&gt;
+&lt;h3&gt;How long does a reset like this take?&lt;/h3&gt;
+&lt;p&gt;For a single location business with a modest website, I finish the core pass in a morning. Multi location firms and large stores should expect a few days, mostly spent comparing listings and reading the conversation backlog.&lt;/p&gt;
+&lt;h3&gt;Should every holiday page be deleted in January?&lt;/h3&gt;
+&lt;p&gt;No. I keep any page that can serve a reader all year, refreshed and undated, and I retire only the pages tied to a moment already gone. Deleting an address that earned links wastes value a redirect can preserve.&lt;/p&gt;
+&lt;h3&gt;What comes first if time is short?&lt;/h3&gt;
+&lt;p&gt;Hours, always. A wrong closing time sends a real person to a locked door today, while an unindexed page merely costs visits that might arrive later. Fix the fact a customer can act on this afternoon before polishing anything else.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;p&gt;January housekeeping of this kind sits inside the ongoing care I provide through &lt;a href="https://christopherabraham.com/services/seo-retainer/"&gt;an SEO retainer&lt;/a&gt;, and the listing side of the work connects to &lt;a href="https://christopherabraham.com/services/local-seo/"&gt;local SEO and Google Business Profile&lt;/a&gt; help. Send me the site address through &lt;a href="https://christopherabraham.com/contact/"&gt;the contact page&lt;/a&gt; and I will tell you plainly what a reset would cover.&lt;/p&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on local listings and Business Profile:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Google Business Profile video verification: plan the take before you press record&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/business-name-change/"&gt;How to change a business name without losing your Google reviews&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/holiday-hours/"&gt;Holiday hours on Google: set them before you need them&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/local-seo/"&gt;Local SEO and Google Business Profile&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/gbp-verification/"&gt;Google Business Profile verification help&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/gbp-reinstatement/"&gt;Google Business Profile reinstatement and repair&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://support.google.com/business/answer/6303076"&gt;Google Business Profile Help: How to set special hours&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl"&gt;Google Search Central: Ask Google to recrawl your URLs&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content>
+  </entry>
+  <entry>
     <title>Complete compliance is the whole of my practice</title>
     <link href="https://christopherabraham.com/guides/complete-compliance/"/>
     <id>https://christopherabraham.com/guides/complete-compliance/</id>
@@ -138,8 +290,8 @@
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/review-management-without-gating/"&gt;Review management without review gating&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/january-seo-reset/"&gt;The January SEO reset I run after every holiday season&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Google Business Profile video verification: plan the take before you press record&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -822,9 +974,9 @@
   &lt;p&gt;More guides on local listings and Business Profile:&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/january-seo-reset/"&gt;The January SEO reset I run after every holiday season&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Google Business Profile video verification: plan the take before you press record&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/business-name-change/"&gt;How to change a business name without losing your Google reviews&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1037,6 +1189,7 @@
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/black-friday-pages/"&gt;Black Friday sale pages that keep their rankings&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/merchant-center-free-listings/"&gt;Google Merchant Center free listings for small shops&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/agentic-checkout/"&gt;Selling inside AI assistants: the real state of play&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-pages-done-right/"&gt;Seasonal pages done right by keeping one address forever&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -1780,6 +1933,7 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;h2&gt;Related reading&lt;/h2&gt;
   &lt;p&gt;More guides on online stores and the selling season:&lt;/p&gt;
   &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-pages-done-right/"&gt;Seasonal pages done right by keeping one address forever&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/out-of-stock-products/"&gt;Out-of-stock and discontinued product pages&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/black-friday-pages/"&gt;Black Friday sale pages that keep their rankings&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/merchant-center-free-listings/"&gt;Google Merchant Center free listings for small shops&lt;/a&gt;&lt;/li&gt;
@@ -2114,6 +2268,7 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;p&gt;More guides on online stores and the selling season:&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/agentic-checkout/"&gt;Selling inside AI assistants: the real state of play&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-pages-done-right/"&gt;Seasonal pages done right by keeping one address forever&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/out-of-stock-products/"&gt;Out-of-stock and discontinued product pages&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/black-friday-pages/"&gt;Black Friday sale pages that keep their rankings&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
@@ -2191,6 +2346,7 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/merchant-center-free-listings/"&gt;Google Merchant Center free listings for small shops&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/agentic-checkout/"&gt;Selling inside AI assistants: the real state of play&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-pages-done-right/"&gt;Seasonal pages done right by keeping one address forever&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/out-of-stock-products/"&gt;Out-of-stock and discontinued product pages&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
@@ -2280,7 +2436,7 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/ftc-review-rule/"&gt;The FTC fake review rule for small businesses&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/review-management-without-gating/"&gt;Review management without review gating&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/seasonal-local-seo/"&gt;Measure seasonal local SEO before the busy weeks arrive&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/january-seo-reset/"&gt;The January SEO reset I run after every holiday season&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -2523,10 +2679,10 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;h2&gt;Related reading&lt;/h2&gt;
   &lt;p&gt;More guides on local listings and Business Profile:&lt;/p&gt;
   &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/january-seo-reset/"&gt;The January SEO reset I run after every holiday season&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-performance-reports/"&gt;Reading the new Google Business Profile performance reports&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/gbp-video-verification/"&gt;Google Business Profile video verification: plan the take before you press record&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/business-name-change/"&gt;How to change a business name without losing your Google reviews&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/holiday-hours/"&gt;Holiday hours on Google: set them before you need them&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;

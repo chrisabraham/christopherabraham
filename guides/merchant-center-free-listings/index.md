@@ -71,6 +71,7 @@ Feeds and product page structured data are part of my [ecommerce SEO](https://ch
 
 More guides on online stores and the selling season:
 - [Selling inside AI assistants: the real state of play](https://christopherabraham.com/guides/agentic-checkout/)
+- [Seasonal pages done right by keeping one address forever](https://christopherabraham.com/guides/seasonal-pages-done-right/)
 - [Out-of-stock and discontinued product pages](https://christopherabraham.com/guides/out-of-stock-products/)
 - [Black Friday sale pages that keep their rankings](https://christopherabraham.com/guides/black-friday-pages/)
 

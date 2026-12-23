@@ -47,6 +47,7 @@ Free guides that cover the same ground, if you would rather start on your own:
 - [Black Friday sale pages that keep their rankings](https://christopherabraham.com/guides/black-friday-pages/)
 - [Google Merchant Center free listings for small shops](https://christopherabraham.com/guides/merchant-center-free-listings/)
 - [Selling inside AI assistants: the real state of play](https://christopherabraham.com/guides/agentic-checkout/)
+- [Seasonal pages done right by keeping one address forever](https://christopherabraham.com/guides/seasonal-pages-done-right/)
 
 ## Talk it over
 
