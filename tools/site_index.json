@@ -1380,12 +1380,16 @@
     "services/seo-audit",
     "guides/xml-sitemaps",
     "services/indexing-audit",
-    "guides/why-google-wont-index-your-site"
+    "guides/why-google-wont-index-your-site",
+    "guides/is-your-site-in-bing"
    ],
    "subs": {
     "AI Performance report": [
      "guides/seo-news-sources",
      "guides/ai-share-of-voice"
+    ],
+    "checking whether a site is indexed": [
+     "guides/is-your-site-in-bing"
     ]
    },
    "see": [],
@@ -9471,6 +9475,7 @@
   "compliance",
   "scenarios",
   "guides/january-seo-reset",
-  "guides/seasonal-pages-done-right"
+  "guides/seasonal-pages-done-right",
+  "guides/is-your-site-in-bing"
  ]
 }
