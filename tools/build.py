@@ -147,7 +147,7 @@ TEL = "+12023525051"
 UPWORK = "https://www.upwork.com/freelancers/chrisjabraham"
 CALENDLY = "https://calendly.com/chrisabraham/30"
 LINKEDIN = "https://www.linkedin.com/in/chrisabraham"
-YOUTUBE = "https://www.youtube.com/@ChrisAbrahamShow"  # The Chris Abraham Show on YouTube
+YOUTUBE = "https://www.youtube.com/chrisabraham"  # Chris Abraham on YouTube
 GBP = "https://share.google/xZ98ksFq3nhO2OvuF"  # Google Business Profile "Chris Abraham" (verified)
 # Profiles and bylines published as Chris Abraham: the same person, for search engines and AI.
 # One sameAs list for Chris Abraham on every site in the fleet (Kay, Dec 29, 2026: "Unify and fix everything").
@@ -159,13 +159,11 @@ PROFILES = ["https://chrisabraham.com/",
             "https://gerris.io/",
             "https://gerrisgbp.com/",
             "https://chrisabraham.net/",
-            "https://thechrisabrahamshow.com/",
             "https://objectivedailynews.com/",
             "https://www.linkedin.com/in/chrisabraham",
             "https://x.com/chrisabraham",
             "https://github.com/chrisabraham",
             "https://www.upwork.com/freelancers/chrisjabraham",
-            "https://www.youtube.com/@ChrisAbrahamShow",
             "https://www.youtube.com/chrisabraham",
             "https://mastodon.social/@chrisa",
             "https://www.reddit.com/user/chrisabraham/",
@@ -867,7 +865,7 @@ def render(p):
 <footer class="site-footer">
   <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="{CALENDLY}">Book a call</a>&nbsp;· <a href="{UPWORK}">Hire me on Upwork</a>&nbsp;· <a href="{LINKEDIN}">LinkedIn</a>&nbsp;· <a href="{YOUTUBE}">YouTube</a></p>
   <p>© {TODAY[:4]} Christopher Abraham, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}about/editorial-policy/">How I write</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}about/colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a></p>
-  <p>My other sites: <a href="https://gerriscorp.com/">Gerris</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://gerris.io/">Gerris.io</a>, repo-native website operations&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
+  <p>My other sites: <a href="https://gerriscorp.com/">Gerris</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://gerris.io/">Gerris.io</a>, repo-native website operations&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
   <p>Unless a page says otherwise, everything I wrote or made here is free to reuse under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit me and link&nbsp;back.</p>
   <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
@@ -1134,7 +1132,7 @@ llms = f"""# Christopher Abraham, SEO consultant
 
 > {ORG["description"]} Based in Arlington, Virginia. Building websites since 1994 and doing SEO since 1998.
 
-Every engagement starts with a scoped, paid audit or diagnostic. Contact: {EMAIL}, {PHONE}, {CALENDLY} (book a 30 minute call), or {UPWORK}. Also published as Chris Abraham: {LINKEDIN}, https://biznology.com/author/chrisabraham/, and https://www.huffpost.com/author/chris-abraham. His other sites: https://gerris.ai/ (AI search visibility), https://gerris.io/ (repo-native website operations), https://gerriscorp.com/ (the consultancy), https://thechrisabrahamshow.com/ (the show), and https://objectivedailynews.com/ (the news site). Each link below goes to the Markdown version of a page; the HTML version is the same URL without index.md.
+Every engagement starts with a scoped, paid audit or diagnostic. Contact: {EMAIL}, {PHONE}, {CALENDLY} (book a 30 minute call), or {UPWORK}. Also published as Chris Abraham: {LINKEDIN}, https://biznology.com/author/chrisabraham/, and https://www.huffpost.com/author/chris-abraham. His other sites: https://gerris.ai/ (AI search visibility), https://gerris.io/ (repo-native website operations), https://gerriscorp.com/ (the consultancy), and https://objectivedailynews.com/ (the news site). Each link below goes to the Markdown version of a page; the HTML version is the same URL without index.md.
 """ + "".join(f"\n## {title}\n\n" + "".join(f"- [{p['h1']}]({p['url']}index.md): {p['description']}\n" for p in group)
               for title, group in sections) + f"""
 ## Optional
