@@ -217,6 +217,7 @@ FILES += ["services/git-based-websites"]
 FILES += ["capabilities", "compliance", "scenarios"]
 # Two seasonal guides, December 22, 2026.
 FILES += ["guides/january-seo-reset", "guides/seasonal-pages-done-right"]
+FILES += ["guides/is-your-site-in-bing"]
 SERVICE_GROUPS[0][1].insert(0, "services/git-based-websites/")
 _g = next(g for g in SERVICE_GROUPS if "services/seo-retainer/" in g[1])[1]
 _g.insert(_g.index("services/wordpress-seo/") + 1, "services/website-builder-seo/")

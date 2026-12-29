@@ -1,6 +1,6 @@
 > Every page on christopherabraham.com in one list: SEO services, guides, and anonymized case studies, grouped by section with a one line summary of each.
 >
-> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-23 · By Christopher Abraham
+> Source: https://christopherabraham.com/sitemap/ · Updated 2026-12-29 · By Christopher Abraham
 
 # Site map
 
@@ -136,6 +136,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Own Your Website Outright and Never Pay Platform Rent](https://christopherabraham.com/guides/github-pages-website/): A step by step build: a Cloudflare domain at wholesale, a free GitHub Pages site, DNS records pasted in, and an AI doing the typing. About $10 a year.
 - [The January SEO reset I run after every holiday season](https://christopherabraham.com/guides/january-seo-reset/): Revert seasonal hours everywhere, refresh or retire holiday pages, catch up on reviews and questions, and verify indexing for pages changed in Q4.
 - [Seasonal pages done right by keeping one address forever](https://christopherabraham.com/guides/seasonal-pages-done-right/): Keep one address for Black Friday and Christmas pages, refresh the copy in place each year, and let search history build instead of starting over.
+- [Is your website in Bing? The ten minute check I run first](https://christopherabraham.com/guides/is-your-site-in-bing/): How I check whether Bing has a business website indexed, the three settings that quietly turn Bing away, and the shortest way to get a missing site in.
 
 ## Case studies
 - [Equipment retailer: product details that loaded only on scroll](https://christopherabraham.com/case-studies/scroll-gated-products/): An equipment retailer on Magento and Hyvä lost organic traffic because Alpine.js loaded specs and reviews only on scroll. How the cause was isolated and proven.
@@ -183,4 +184,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 23, 2026
+Updated December 29, 2026

@@ -5,8 +5,100 @@
   <link>https://christopherabraham.com/guides/</link>
   <description>Guides to indexing, audits, schema, redirects, site speed, and AI search</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
   <atom:link href="https://christopherabraham.com/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Is your website in Bing? The ten minute check I run first</title>
+    <link>https://christopherabraham.com/guides/is-your-site-in-bing/</link>
+    <guid isPermaLink="true">https://christopherabraham.com/guides/is-your-site-in-bing/</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+    <description>How I check whether Bing has a business website indexed, the three settings that quietly turn Bing away, and the shortest way to get a missing site in.</description>
+    <content:encoded>&lt;h1&gt;Is your website in Bing? The ten minute check I run first&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt; · Published &lt;time datetime="2026-12-29"&gt;December 29, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;When a business owner tells me Copilot or ChatGPT never mentions them, the first thing I check is Bing. Microsoft documents that Copilot fetches information from the Bing search service when it searches the web, and DuckDuckGo says it sources most of its traditional links from Bing. A website that Bing can't see is missing from all of those answers before anyone weighs its content. Here is the check I run, in order, and what each result means.&lt;/p&gt;
+
+&lt;h2&gt;Step one: ask Bing directly&lt;/h2&gt;
+&lt;p&gt;Go to bing.com and search for &lt;code&gt;site:&lt;/code&gt; followed by your domain, for example &lt;code&gt;site:example.com&lt;/code&gt;. Then search for your business name, and for your main service with your town.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Nothing comes back for the site search.&lt;/strong&gt; Bing has not indexed the site at all. Skip to step four.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A handful of pages come back, but not the ones that sell.&lt;/strong&gt; Bing knows the site exists and has not taken the important pages. Steps two and three usually explain why.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The pages come back, with an old title or an old price.&lt;/strong&gt; Bing has the site and is reading a stale copy. Freshness is the problem, which step five fixes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The operator is a rough instrument and the counts it shows are estimates. It still answers the yes or no question in thirty seconds.&lt;/p&gt;
+
+&lt;h2&gt;Step two: look for the settings that turn Bing away&lt;/h2&gt;
+&lt;p&gt;Three settings account for most of the cases I find where a healthy site is missing from Bing.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;robots.txt.&lt;/strong&gt; Open yourdomain.com/robots.txt and read it. A rule that disallows Bingbot, or a blanket disallow left from a staging site, ends the conversation. While you're there, make sure OAI-SearchBot isn't blocked either; OpenAI says summaries and snippets in ChatGPT search depend on it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The firewall.&lt;/strong&gt; Bot protection on a CDN or hosting plan can challenge any crawler it doesn't recognize. The page opens fine in your browser and fails for Bingbot. Your host's security log will show the blocked requests if you know to look.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The NOARCHIVE tag.&lt;/strong&gt; View the page source and search for noarchive. Bing gave that tag a specific meaning for its AI answers in 2023: content tagged NOARCHIVE is left out of its chat answers. Many themes and old caching plugins add it to every page. Unless you have a reason to keep a page out of AI answers, remove it.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;Step three: inspect one page the way Bing sees it&lt;/h2&gt;
+&lt;p&gt;If the site is already verified in Bing Webmaster Tools, open URL Inspection, paste your homepage address, and run the live test. Then do the same for your most important service page.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;If the live test fails and the page loads in your browser, the cause is almost always step two: the firewall or robots.txt.&lt;/li&gt;
+&lt;li&gt;If the live test passes and the page still isn't indexed, request indexing from the same screen and check the page for a stray noindex tag or a canonical tag pointing somewhere else.&lt;/li&gt;
+&lt;li&gt;If the page is indexed and the content is old, the fix is a fresh crawl, not a new page.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Step four: get a missing site in&lt;/h2&gt;
+&lt;p&gt;A site that isn't verified in Bing Webmaster Tools gets set up first. If you already use Google Search Console, the shortest route is the import Bing built for exactly this. Sign in to Bing Webmaster Tools, add a site, choose the import from Search Console, and authorize it. Bing's announcement of the feature says the imported sites arrive verified and bring their submitted sitemaps with them, up to 100 sites per pass.&lt;/p&gt;
+&lt;p&gt;Then open the Sitemaps page for the site and confirm the sitemap shows a status and a count of URLs. If the import arrived with no sitemap, submit it by hand. For a site that matters to you, add the msvalidate.01 meta tag or the BingSiteAuth.xml file as well, so verification survives if the connection to Search Console ever lapses.&lt;/p&gt;
+
+&lt;h2&gt;Step five: tell Bing when a page changes&lt;/h2&gt;
+&lt;p&gt;Bing takes change notices through IndexNow, an open protocol that shares each notice with the other engines that take part. The setup is a key, a small text file at the site root that holds the key, and a notice sent when a page is published or edited. Most website builders and SEO plugins can send it for you once it's switched on. After a fix from step two or three, an IndexNow notice for the corrected page is the fastest way I know to have Bing come back for it.&lt;/p&gt;
+
+&lt;h2&gt;What I write down for the owner&lt;/h2&gt;
+&lt;p&gt;At the end of the check, I give the owner four lines: whether Bing has the site, which pages it's missing, what was blocking it, and what changed. Then I repeat the site search a week later. A business that can answer yes to all three questions in this guide (Bing can reach it, Bing has indexed it, and Bing hears about changes) has done what it can to be found by the answers that read Bing.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Questions about checking Bing&lt;/h2&gt;
+&lt;h3&gt;Why does Bing matter if my customers use Google?&lt;/h3&gt;
+&lt;p&gt;Because the people asking assistants are your customers too. Copilot looks things up through Bing, DuckDuckGo builds most of its links from Bing, and OpenAI says ChatGPT search works with outside search providers. Google's tools don't report on any of those answers.&lt;/p&gt;
+&lt;h3&gt;Does Bing Webmaster Tools cost anything?&lt;/h3&gt;
+&lt;p&gt;No. It's free, and so are URL Inspection, sitemap submission, and the import from Search Console.&lt;/p&gt;
+&lt;h3&gt;How long until a fixed page shows up in Bing?&lt;/h3&gt;
+&lt;p&gt;There's no published timetable. Sending an IndexNow notice and requesting indexing in URL Inspection both ask Bing to come back sooner; Bing still decides when.&lt;/p&gt;
+&lt;h3&gt;Can I keep a page in Bing search but out of its AI answers?&lt;/h3&gt;
+&lt;p&gt;Yes. Bing said in 2023 that NOARCHIVE keeps content out of its chat answers and NOCACHE limits what they show to the URL, title, and snippet, while both kinds of page stay in ordinary search results.&lt;/p&gt;
+&lt;/section&gt;
+&lt;aside class="related" aria-label="Related reading"&gt;
+  &lt;h2&gt;Related reading&lt;/h2&gt;
+  &lt;p&gt;More guides on indexing and crawling:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/near-duplicates-and-h1s/"&gt;How to find near-duplicate pages and multiple H1s across a whole site&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/internal-linking/"&gt;Internal linking: stitching your pages into a useful website&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/disavow-links/"&gt;Spam link spikes and the disavow file: when to act at all&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/why-google-wont-index-your-site/"&gt;Why Google will not index your site: a diagnosis guide&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;When you want it done for you:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/indexing-audit/"&gt;Indexing audit&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/indexing/"&gt;Indexing repair&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/services/internal-linking/"&gt;Internal linking strategy: stitch your website together&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Let me help you with this&lt;/h2&gt;
+  &lt;p&gt;If you'd rather have this done than do it yourself, it's exactly the work I do for clients. Tell me about your site and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:cja@well.com"&gt;Email cja@well.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Prefer to hire through Upwork? I'm &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Top Rated there too&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"&gt;Microsoft Learn: Web search in Microsoft Copilot and Copilot Chat&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://duckduckgo.com/duckduckgo-help-pages/results/sources"&gt;DuckDuckGo Help Pages: Where results come from&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://help.openai.com/en/articles/12627856"&gt;OpenAI Help Center: Publishers and developers FAQ&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://blogs.bing.com/webmaster/september-2023/Announcing-new-options-for-webmasters-to-control-usage-of-their-content-in-Bing-Chat"&gt;Bing Webmaster Blog: New options to control usage of content in Bing Chat (September 22, 2023)&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://blogs.bing.com/webmaster/september-2019/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools"&gt;Bing Webmaster Blog: Import sites from Search Console to Bing Webmaster Tools (2019)&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.indexnow.org/documentation"&gt;IndexNow documentation&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://christopherabraham.com/christopher-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;a href="https://christopherabraham.com/about/"&gt;Christopher Abraham&lt;/a&gt;&lt;/strong&gt; is an independent SEO consultant in Arlington, Virginia, Top Rated on Upwork with 100% Job Success, who writes from his own client work and checks every claim against primary sources. He has built websites since 1994 and practiced SEO since 1998. &lt;a href="https://christopherabraham.com/about/editorial-policy/"&gt;How these pages are written&lt;/a&gt; · &lt;a href="https://www.linkedin.com/in/chrisabraham"&gt;LinkedIn&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content:encoded>
+  </item>
   <item>
     <title>Seasonal pages done right by keeping one address forever</title>
     <link>https://christopherabraham.com/guides/seasonal-pages-done-right/</link>
@@ -1521,8 +1613,8 @@
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/page-indexing-report/"&gt;How to read the Page indexing report in Search Console&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/xml-sitemaps/"&gt;XML sitemaps that tell the truth&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/is-your-site-in-bing/"&gt;Is your website in Bing? The ten minute check I run first&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/near-duplicates-and-h1s/"&gt;How to find near-duplicate pages and multiple H1s across a whole site&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/internal-linking/"&gt;Internal linking: stitching your pages into a useful website&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -2518,10 +2610,10 @@ nano ~/.zshrc&lt;/code&gt;&lt;/pre&gt;
   &lt;h2&gt;Related reading&lt;/h2&gt;
   &lt;p&gt;More guides on indexing and crawling:&lt;/p&gt;
   &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/is-your-site-in-bing/"&gt;Is your website in Bing? The ten minute check I run first&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/near-duplicates-and-h1s/"&gt;How to find near-duplicate pages and multiple H1s across a whole site&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/internal-linking/"&gt;Internal linking: stitching your pages into a useful website&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/disavow-links/"&gt;Spam link spikes and the disavow file: when to act at all&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/why-google-wont-index-your-site/"&gt;Why Google will not index your site: a diagnosis guide&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -3049,7 +3141,7 @@ https://news.example/sponsored/old-placement.html&lt;/code&gt;&lt;/pre&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/why-google-wont-index-your-site/"&gt;Why Google will not index your site: a diagnosis guide&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/page-indexing-report/"&gt;How to read the Page indexing report in Search Console&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/xml-sitemaps/"&gt;XML sitemaps that tell the truth&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/near-duplicates-and-h1s/"&gt;How to find near-duplicate pages and multiple H1s across a whole site&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/is-your-site-in-bing/"&gt;Is your website in Bing? The ten minute check I run first&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;
@@ -5884,9 +5976,9 @@ https://news.example/sponsored/old-placement.html&lt;/code&gt;&lt;/pre&gt;
   &lt;p&gt;More guides on indexing and crawling:&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/xml-sitemaps/"&gt;XML sitemaps that tell the truth&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/is-your-site-in-bing/"&gt;Is your website in Bing? The ten minute check I run first&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/near-duplicates-and-h1s/"&gt;How to find near-duplicate pages and multiple H1s across a whole site&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/internal-linking/"&gt;Internal linking: stitching your pages into a useful website&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="https://christopherabraham.com/guides/disavow-links/"&gt;Spam link spikes and the disavow file: when to act at all&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
   &lt;p&gt;When you want it done for you:&lt;/p&gt;
   &lt;ul&gt;

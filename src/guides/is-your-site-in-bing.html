@@ -1,0 +1,58 @@
+name: Is Your Site in Bing
+title: Is your website in Bing? A ten minute check that matters
+description: How I check whether Bing has a business website indexed, the three settings that quietly turn Bing away, and the shortest way to get a missing site in.
+keywords: Bing index check, Bing URL Inspection, Bingbot blocked, NOARCHIVE meta tag
+type: guide
+published: 2026-12-29
+sources: Microsoft Learn: Web search in Microsoft Copilot and Copilot Chat | https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access ;; DuckDuckGo Help Pages: Where results come from | https://duckduckgo.com/duckduckgo-help-pages/results/sources ;; OpenAI Help Center: Publishers and developers FAQ | https://help.openai.com/en/articles/12627856 ;; Bing Webmaster Blog: New options to control usage of content in Bing Chat (September 22, 2023) | https://blogs.bing.com/webmaster/september-2023/Announcing-new-options-for-webmasters-to-control-usage-of-their-content-in-Bing-Chat ;; Bing Webmaster Blog: Import sites from Search Console to Bing Webmaster Tools (2019) | https://blogs.bing.com/webmaster/september-2019/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools ;; IndexNow documentation | https://www.indexnow.org/documentation
+updated: 2026-12-29
+---
+<h1>Is your website in Bing? The ten minute check I run first</h1>
+<p class="lead">When a business owner tells me Copilot or ChatGPT never mentions them, the first thing I check is Bing. Microsoft documents that Copilot fetches information from the Bing search service when it searches the web, and DuckDuckGo says it sources most of its traditional links from Bing. A website that Bing can't see is missing from all of those answers before anyone weighs its content. Here is the check I run, in order, and what each result means.</p>
+
+<h2>Step one: ask Bing directly</h2>
+<p>Go to bing.com and search for <code>site:</code> followed by your domain, for example <code>site:example.com</code>. Then search for your business name, and for your main service with your town.</p>
+<ul>
+<li><strong>Nothing comes back for the site search.</strong> Bing has not indexed the site at all. Skip to step four.</li>
+<li><strong>A handful of pages come back, but not the ones that sell.</strong> Bing knows the site exists and has not taken the important pages. Steps two and three usually explain why.</li>
+<li><strong>The pages come back, with an old title or an old price.</strong> Bing has the site and is reading a stale copy. Freshness is the problem, which step five fixes.</li>
+</ul>
+<p>The operator is a rough instrument and the counts it shows are estimates. It still answers the yes or no question in thirty seconds.</p>
+
+<h2>Step two: look for the settings that turn Bing away</h2>
+<p>Three settings account for most of the cases I find where a healthy site is missing from Bing.</p>
+<ol>
+<li><strong>robots.txt.</strong> Open yourdomain.com/robots.txt and read it. A rule that disallows Bingbot, or a blanket disallow left from a staging site, ends the conversation. While you're there, make sure OAI-SearchBot isn't blocked either; OpenAI says summaries and snippets in ChatGPT search depend on it.</li>
+<li><strong>The firewall.</strong> Bot protection on a CDN or hosting plan can challenge any crawler it doesn't recognize. The page opens fine in your browser and fails for Bingbot. Your host's security log will show the blocked requests if you know to look.</li>
+<li><strong>The NOARCHIVE tag.</strong> View the page source and search for noarchive. Bing gave that tag a specific meaning for its AI answers in 2023: content tagged NOARCHIVE is left out of its chat answers. Many themes and old caching plugins add it to every page. Unless you have a reason to keep a page out of AI answers, remove it.</li>
+</ol>
+
+<h2>Step three: inspect one page the way Bing sees it</h2>
+<p>If the site is already verified in Bing Webmaster Tools, open URL Inspection, paste your homepage address, and run the live test. Then do the same for your most important service page.</p>
+<ul>
+<li>If the live test fails and the page loads in your browser, the cause is almost always step two: the firewall or robots.txt.</li>
+<li>If the live test passes and the page still isn't indexed, request indexing from the same screen and check the page for a stray noindex tag or a canonical tag pointing somewhere else.</li>
+<li>If the page is indexed and the content is old, the fix is a fresh crawl, not a new page.</li>
+</ul>
+
+<h2>Step four: get a missing site in</h2>
+<p>A site that isn't verified in Bing Webmaster Tools gets set up first. If you already use Google Search Console, the shortest route is the import Bing built for exactly this. Sign in to Bing Webmaster Tools, add a site, choose the import from Search Console, and authorize it. Bing's announcement of the feature says the imported sites arrive verified and bring their submitted sitemaps with them, up to 100 sites per pass.</p>
+<p>Then open the Sitemaps page for the site and confirm the sitemap shows a status and a count of URLs. If the import arrived with no sitemap, submit it by hand. For a site that matters to you, add the msvalidate.01 meta tag or the BingSiteAuth.xml file as well, so verification survives if the connection to Search Console ever lapses.</p>
+
+<h2>Step five: tell Bing when a page changes</h2>
+<p>Bing takes change notices through IndexNow, an open protocol that shares each notice with the other engines that take part. The setup is a key, a small text file at the site root that holds the key, and a notice sent when a page is published or edited. Most website builders and SEO plugins can send it for you once it's switched on. After a fix from step two or three, an IndexNow notice for the corrected page is the fastest way I know to have Bing come back for it.</p>
+
+<h2>What I write down for the owner</h2>
+<p>At the end of the check, I give the owner four lines: whether Bing has the site, which pages it's missing, what was blocking it, and what changed. Then I repeat the site search a week later. A business that can answer yes to all three questions in this guide (Bing can reach it, Bing has indexed it, and Bing hears about changes) has done what it can to be found by the answers that read Bing.</p>
+
+<section class="faq">
+<h2>Questions about checking Bing</h2>
+<h3>Why does Bing matter if my customers use Google?</h3>
+<p>Because the people asking assistants are your customers too. Copilot looks things up through Bing, DuckDuckGo builds most of its links from Bing, and OpenAI says ChatGPT search works with outside search providers. Google's tools don't report on any of those answers.</p>
+<h3>Does Bing Webmaster Tools cost anything?</h3>
+<p>No. It's free, and so are URL Inspection, sitemap submission, and the import from Search Console.</p>
+<h3>How long until a fixed page shows up in Bing?</h3>
+<p>There's no published timetable. Sending an IndexNow notice and requesting indexing in URL Inspection both ask Bing to come back sooner; Bing still decides when.</p>
+<h3>Can I keep a page in Bing search but out of its AI answers?</h3>
+<p>Yes. Bing said in 2023 that NOARCHIVE keeps content out of its chat answers and NOCACHE limits what they show to the URL, title, and snippet, while both kinds of page stay in ordinary search results.</p>
+</section>

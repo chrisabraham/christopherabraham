@@ -63,9 +63,9 @@ If the cause isn't obvious after a few inspections, or if important pages keep f
 
 More guides on indexing and crawling:
 - [XML sitemaps that tell the truth](https://christopherabraham.com/guides/xml-sitemaps/)
+- [Is your website in Bing? The ten minute check I run first](https://christopherabraham.com/guides/is-your-site-in-bing/)
 - [How to find near-duplicate pages and multiple H1s across a whole site](https://christopherabraham.com/guides/near-duplicates-and-h1s/)
 - [Internal linking: stitching your pages into a useful website](https://christopherabraham.com/guides/internal-linking/)
-- [Spam link spikes and the disavow file: when to act at all](https://christopherabraham.com/guides/disavow-links/)
 
 When you want it done for you:
 - [Indexing audit](https://christopherabraham.com/services/indexing-audit/)

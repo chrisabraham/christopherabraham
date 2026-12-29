@@ -70,9 +70,9 @@ Free guides that cover the same ground, if you would rather start on your own:
 - [Why Google will not index your site: a diagnosis guide](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
 - [How to read the Page indexing report in Search Console](https://christopherabraham.com/guides/page-indexing-report/)
 - [XML sitemaps that tell the truth](https://christopherabraham.com/guides/xml-sitemaps/)
+- [Is your website in Bing? The ten minute check I run first](https://christopherabraham.com/guides/is-your-site-in-bing/)
 - [How to find near-duplicate pages and multiple H1s across a whole site](https://christopherabraham.com/guides/near-duplicates-and-h1s/)
 - [Internal linking: stitching your pages into a useful website](https://christopherabraham.com/guides/internal-linking/)
-- [Spam link spikes and the disavow file: when to act at all](https://christopherabraham.com/guides/disavow-links/)
 
 ## Talk it over
 

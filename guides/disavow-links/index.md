@@ -68,7 +68,7 @@ More guides on indexing and crawling:
 - [Why Google will not index your site: a diagnosis guide](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
 - [How to read the Page indexing report in Search Console](https://christopherabraham.com/guides/page-indexing-report/)
 - [XML sitemaps that tell the truth](https://christopherabraham.com/guides/xml-sitemaps/)
-- [How to find near-duplicate pages and multiple H1s across a whole site](https://christopherabraham.com/guides/near-duplicates-and-h1s/)
+- [Is your website in Bing? The ten minute check I run first](https://christopherabraham.com/guides/is-your-site-in-bing/)
 
 When you want it done for you:
 - [Indexing audit](https://christopherabraham.com/services/indexing-audit/)

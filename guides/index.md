@@ -9,6 +9,7 @@ These guides cover the questions clients ask me most, written so you can act on 
 ## Indexing and crawling
 - [Why Google will not index your site](https://christopherabraham.com/guides/why-google-wont-index-your-site/): how to tell a blocked page from a declined one, the six step diagnosis order, and why programmatic sites get declined at scale.
 - [How to read the Page indexing report in Search Console](https://christopherabraham.com/guides/page-indexing-report/): what each exclusion reason means, which ones matter, and how to trace a count back to the template behind it.
+- [Is your website in Bing?](https://christopherabraham.com/guides/is-your-site-in-bing/): the ten minute check for whether Bing has indexed a site, the settings that turn it away, and the quickest way in.
 - [XML sitemaps that tell the truth](https://christopherabraham.com/guides/xml-sitemaps/): the four tests every listed URL must pass, honest lastmod dates, the tags to drop, and how to audit a sitemap against a crawl.
 - [How to find near-duplicate pages and multiple H1s across a whole site](https://christopherabraham.com/guides/near-duplicates-and-h1s/): Screaming Frog settings that catch both, what heading problems really cost, and how to settle each duplicate cluster.
 - [Internal linking: stitching your pages together](https://christopherabraham.com/guides/internal-linking/): choose useful destinations, write natural anchors, check section targets, and plan the additions in a downloadable worksheet.
