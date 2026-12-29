@@ -1,6 +1,6 @@
 > Set up and clean up Google Search Console, Bing Webmaster Tools, and GA4 so every report is verified, accurate, owned by you, and useful for decisions.
 >
-> Source: https://christopherabraham.com/services/search-console/ · Updated 2026-10-06 · By Christopher Abraham
+> Source: https://christopherabraham.com/services/search-console/ · Updated 2026-12-29 · By Christopher Abraham
 
 # Search Console, Bing Webmaster Tools, and GA4
 
@@ -12,6 +12,10 @@ Every SEO decision rests on three sets of reports. If they're misconfigured, unv
 - **Reports that matter.** Performance filtered by page groups and query patterns, Page indexing by reason, [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) by template, and enhancement reports for [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
 - **Manual actions and security issues.** Checked, explained, and resolved when they appear.
 - **Change of address** and other migration tools, used at the right moment.
+
+## Measurement of generative AI features
+
+Google now reports AI Search exposure directly rather than leaving the analyst to infer it from conversational query patterns. I check the property for the dedicated report, its Search generative AI inclusion setting and the availability of its December 2026 query-group insights. I compare AI clicks, impressions and click-through rate with the complete Search totals. Where a reporting integration needs it, the December API release supports exporting the AI subset by page, date, country or device. Verified video and social properties may contribute further observations. I flag unavailable data, keep separate counts separate, and explain what the numbers do not establish. [Google's API announcement](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms) documents the new scope.
 
 ## Bing Webmaster Tools
 
@@ -56,4 +60,4 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 6, 2026
+Updated December 29, 2026

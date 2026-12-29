@@ -66,7 +66,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="How to measure your share of voice in AI answers">
 <meta property="article:published_time" content="2026-10-14">
-<meta property="article:modified_time" content="2026-10-14">
+<meta property="article:modified_time" content="2026-12-29">
 <meta property="article:author" content="https://christopherabraham.com/about/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to measure your brand&#x27;s share of voice in AI answers">
@@ -906,7 +906,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    ],
    "primaryImageOfPage": "https://christopherabraham.com/cards/guides-ai-share-of-voice.png",
    "inLanguage": "en-US",
-   "dateModified": "2026-10-14",
+   "dateModified": "2026-12-29",
    "author": {
     "@id": "https://christopherabraham.com/#person"
    },
@@ -966,15 +966,25 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     "@id": "https://christopherabraham.com/#service-business"
    },
    "datePublished": "2026-10-14",
-   "dateModified": "2026-10-14",
+   "dateModified": "2026-12-29",
    "image": "https://christopherabraham.com/cards/guides-ai-share-of-voice.png",
    "inLanguage": "en-US",
-   "wordCount": 979,
+   "wordCount": 1075,
    "citation": [
     {
      "@type": "CreativeWork",
-     "name": "Google Search Central: AI features and your website (updated December 10, 2025)",
-     "url": "https://developers.google.com/search/docs/appearance/ai-features"
+     "name": "Google Search Central: Generative AI features optimization",
+     "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Google Search Console reporting December 2026",
+     "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Google Search Console API December 2026",
+     "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
     },
     {
      "@type": "CreativeWork",
@@ -1051,7 +1061,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">AI Share of Voice</li></ol></nav>
 <main id="main">
 <h1>How to measure your share of voice in AI answers</h1>
-<p class="byline">By <a href="../../about/">Christopher Abraham</a> · Published <time datetime="2026-10-14">October 14, 2026</time></p>
+<p class="byline">By <a href="../../about/">Christopher Abraham</a> · Published <time datetime="2026-10-14">October 14, 2026</time> · Updated <time datetime="2026-12-29">December 29, 2026</time></p>
 <p class="lead">Share of voice in AI answers is the share of relevant questions where an assistant names you, measured against the competitors it names instead. You get a number you can track by asking the same set of buyer questions every month, with web search turned on, and recording four things from every answer: who it names, where you rank among them, the tone toward you, and the sources it cites. I run this on my own name, and the first run told me more than a year of guessing would have.</p>
 
 <details class="guide-contents">
@@ -1094,7 +1104,8 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 
 <h2 id="section-know-the-limits-before-you-report-the-number" tabindex="-1">Know the limits before you report the number</h2>
 <p>An API call with web search is close to what a person sees in the assistant's app, and the two are not identical. The app adds memory, personalization, and the user's location. Google says <a href="https://christopherabraham.com/guides/missing-from-ai-overviews/">AI Overviews</a> and AI Mode use different models and techniques, so their answers and links vary between the two features as well. Report the trend across runs, name the engine and the date on every figure, and keep the raw answers so anyone can check a number against the words behind it.</p>
-<p>Bing Webmaster Tools now reports citations of your pages in Copilot answers, and Search Console includes AI features in its performance data. Use both beside the question set: they count what actually happened on those platforms, and the question set shows what you would see if you asked.</p>
+<p>By December 2026 the owner of a verified Google property can examine impressions, clicks and click-through rate in its generative AI reports. The observations cover AI Overviews and AI Mode together on Search, with separate Discover reporting. The ordinary Performance report still contains that activity, so adding the AI numbers to the ordinary ones would overcount it.</p>
+<p>Where the new Insights card is available, AI question groups have their own impression-share bands. The Search Analytics API can also return the AI portion with <code>scope</code> set to <code>generativeAi</code>. Individual query rows and average positions are not available for that scope. Bing's AI Performance dashboard supplies its own citation and retrieval-query observations. Keep each measure in the unit its provider defines. Neither vendor describes how individual assistants spell your name, characterize the work, or choose between your business and an alternative. The repeated question panel does.</p>
 
 <h2 id="section-where-i-fit" tabindex="-1">Where I fit</h2>
 <p>I build and run these question sets for companies and agencies, and I use the results to decide what to fix first. If you want a baseline for your brand, <a href="../../contact/">tell me who you compete with and who your buyers are</a>. When the answers about you are wrong, my guide to <a href="../../guides/correct-ai-answers/">correcting AI answers</a> walks through tracing each error to its source.</p>
@@ -1121,7 +1132,9 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 </aside>
 <h2>Sources</h2>
 <ul class="sources">
-  <li><a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central: AI features and your website (updated December 10, 2025)</a></li>
+  <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google Search Central: Generative AI features optimization</a></li>
+  <li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">Google Search Console reporting December 2026</a></li>
+  <li><a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms">Google Search Console API December 2026</a></li>
   <li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic: Claude API pricing, web search tool</a></li>
   <li><a href="https://developers.openai.com/api/docs/guides/tools-web-search">OpenAI: Web search tool guide</a></li>
   <li><a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/">Microsoft Bing: AI visibility insights in Bing Webmaster Tools</a></li>

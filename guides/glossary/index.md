@@ -1,10 +1,10 @@
 > Plain-English definitions of SEO and AI search terms: AEO, GEO, canonical tags, crawl budget, entities, INP, IndexNow, llms.txt, soft 404s, and many more.
 >
-> Source: https://christopherabraham.com/guides/glossary/ · Updated 2026-12-08 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/glossary/ · Updated 2026-12-29 · By Christopher Abraham
 
 # Glossary of SEO and AI search terms
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 29, 2026
 
 The vocabulary of search and AI visibility, one or two sentences per term. Every entry carries an anchor, so a link can point straight at the definition you need. To find every page that discusses a term, use the [index](https://christopherabraham.com/site-index/).
 
@@ -257,11 +257,17 @@ Google's spam policy against publishing many pages mainly to manipulate rankings
 **Schema markup**
 Structured data written in the Schema.org vocabulary to spell out the people, organizations, places, and products on a page.
 
+**Search AI impression share**
+The fraction of Google-generated Search responses for a semantically related group of queries that contain a link to your property. Google displays ranges for eligible groups rather than exact percentages. See [AI visibility measurement](https://christopherabraham.com/guides/ai-share-of-voice/).
+
+**Search Analytics generative AI scope**
+A selectable request scope in the Search Console API for clicks, impressions and CTR attributed to supported AI features, with page and other supported dimensions but no individual query rows or average position.
+
 **Search Console**
 Google's free owner dashboard: clicks and impressions, index status, Core Web Vitals, and alerts about problems it detects.
 
 **Search Generative AI**
-A Search Console setting that decides whether a property's data appears in Google's reporting for generative AI features. Owners choose Include or Exclude per property; the setting governs reporting, not whether the site can be cited.
+The property-level inclusion control for use of a site's links and content in Google's supported Search generative AI experiences. Exclusion also prevents grounding from the property's content, but does not alter eligibility for ordinary Search results.
 
 **Search intent**
 What a searcher is trying to get done: learn something, reach a known site, compare sellers, or buy. A page that answers a different intent than the query carries rarely ranks for it, however well it is built.

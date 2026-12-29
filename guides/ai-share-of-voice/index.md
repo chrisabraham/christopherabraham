@@ -1,10 +1,10 @@
 > Track how often ChatGPT, Claude, and Google's AI name you beside competitors, in what tone, and from which sources, with a fixed question set and a monthly run.
 >
-> Source: https://christopherabraham.com/guides/ai-share-of-voice/ · Updated 2026-10-14 · By Christopher Abraham
+> Source: https://christopherabraham.com/guides/ai-share-of-voice/ · Updated 2026-12-29 · By Christopher Abraham
 
 # How to measure your share of voice in AI answers
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 14, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 14, 2026 · Updated December 29, 2026
 
 Share of voice in AI answers is the share of relevant questions where an assistant names you, measured against the competitors it names instead. You get a number you can track by asking the same set of buyer questions every month, with web search turned on, and recording four things from every answer: who it names, where you rank among them, the tone toward you, and the sources it cites. I run this on my own name, and the first run told me more than a year of guessing would have.
 
@@ -45,7 +45,9 @@ The names that appear when you are absent tell you what the assistants are worki
 
 An API call with web search is close to what a person sees in the assistant's app, and the two are not identical. The app adds memory, personalization, and the user's location. Google says [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode use different models and techniques, so their answers and links vary between the two features as well. Report the trend across runs, name the engine and the date on every figure, and keep the raw answers so anyone can check a number against the words behind it.
 
-Bing Webmaster Tools now reports citations of your pages in Copilot answers, and Search Console includes AI features in its performance data. Use both beside the question set: they count what actually happened on those platforms, and the question set shows what you would see if you asked.
+By December 2026 the owner of a verified Google property can examine impressions, clicks and click-through rate in its generative AI reports. The observations cover AI Overviews and AI Mode together on Search, with separate Discover reporting. The ordinary Performance report still contains that activity, so adding the AI numbers to the ordinary ones would overcount it.
+
+Where the new Insights card is available, AI question groups have their own impression-share bands. The Search Analytics API can also return the AI portion with `scope` set to `generativeAi`. Individual query rows and average positions are not available for that scope. Bing's AI Performance dashboard supplies its own citation and retrieval-query observations. Keep each measure in the unit its provider defines. Neither vendor describes how individual assistants spell your name, characterize the work, or choose between your business and an alternative. The repeated question panel does.
 
 ## Where I fit
 
@@ -72,7 +74,9 @@ If you'd rather have this done than do it yourself, it's exactly the work I do f
 Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/freelancers/chrisjabraham).
 
 ## Sources
-- [Google Search Central: AI features and your website (updated December 10, 2025)](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central: Generative AI features optimization](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- [Google Search Console reporting December 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+- [Google Search Console API December 2026](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
 - [Anthropic: Claude API pricing, web search tool](https://platform.claude.com/docs/en/about-claude/pricing)
 - [OpenAI: Web search tool guide](https://developers.openai.com/api/docs/guides/tools-web-search)
 - [Microsoft Bing: AI visibility insights in Bing Webmaster Tools](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)

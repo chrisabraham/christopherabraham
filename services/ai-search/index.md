@@ -1,6 +1,6 @@
 > Improve how ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google AI Overviews describe and cite your business, with prompt testing, entities, and content.
 >
-> Source: https://christopherabraham.com/services/ai-search/ · Updated 2026-12-08 · By Christopher Abraham
+> Source: https://christopherabraham.com/services/ai-search/ · Updated 2026-12-29 · By Christopher Abraham
 
 # AEO and GEO consulting for companies and agencies
 
@@ -41,13 +41,13 @@ An llms.txt file that summarizes your site and links to clean Markdown versions 
 
 ## The first month
 
-The first month produces a baseline and a ranked list of fixes. I start with access: the site or its repository, Google [Search Console](https://gerriscorp.com/services/search-console/) as an owner, Google Analytics, and Bing Webmaster Tools. I crawl the whole site with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), including a JavaScript rendering pass, and check redirects, broken pages, sitemaps, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and what crawlers receive in the first HTML response. Search Console and Bing show which AI-related queries and referrals already exist.
+The first month produces a baseline and a ranked list of fixes. I start with access: the site or its repository, Google [Search Console](https://gerriscorp.com/services/search-console/) as an owner, Google Analytics, and Bing Webmaster Tools. I crawl the whole site with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), including a JavaScript rendering pass, and check redirects, broken pages, sitemaps, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and what crawlers receive in the first HTML response. I export eligible AI-specific Google observations and read Bing citation reports to establish what the providers themselves disclose. Referrals are a different metric, checked in analytics.
 
 At the same time I run the question set across the assistants and record who gets named, who gets cited, and what each answer says about you. By the end of the month you have the baseline, the gaps between what the assistants say and what is true, and the fixes in order of payoff, written so a developer can act on them.
 
 ## Measuring it
 
-I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. One run proves little on its own, for the reason given in my [FAQ](https://christopherabraham.com/faq/): repeated panels disagree with themselves too often for a single reading to count as evidence. Alongside that: AI assistant referrals in GA4 and Bing's AI performance reporting.
+I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. One run proves little on its own, for the reason given in my [FAQ](https://christopherabraham.com/faq/): repeated panels disagree with themselves too often for a single reading to count as evidence. I supplement the saved answers with identifiable assistant referrals and platform-owned reporting: Google's dedicated AI clicks and impressions, its query-group impression-share ranges where offered, and Microsoft's AI citations and topic opportunities. One report does not stand in for another.
 
 My own baseline from October 2026: named in every answer that asked about me by name, and in none of the open hiring questions. That is the gap I am closing, and I report it the same way to clients.
 
@@ -71,4 +71,4 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated December 8, 2026
+Updated December 29, 2026

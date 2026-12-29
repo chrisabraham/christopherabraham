@@ -631,7 +631,7 @@ Updated October 6, 2026
 ---
 
 Source: https://christopherabraham.com/services/search-console/
-Updated: 2026-10-06
+Updated: 2026-12-29
 
 # Search Console, Bing Webmaster Tools, and GA4
 
@@ -643,6 +643,10 @@ Every SEO decision rests on three sets of reports. If they're misconfigured, unv
 - **Reports that matter.** Performance filtered by page groups and query patterns, Page indexing by reason, [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) by template, and enhancement reports for [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
 - **Manual actions and security issues.** Checked, explained, and resolved when they appear.
 - **Change of address** and other migration tools, used at the right moment.
+
+## Measurement of generative AI features
+
+Google now reports AI Search exposure directly rather than leaving the analyst to infer it from conversational query patterns. I check the property for the dedicated report, its Search generative AI inclusion setting and the availability of its December 2026 query-group insights. I compare AI clicks, impressions and click-through rate with the complete Search totals. Where a reporting integration needs it, the December API release supports exporting the AI subset by page, date, country or device. Verified video and social properties may contribute further observations. I flag unavailable data, keep separate counts separate, and explain what the numbers do not establish. [Google's API announcement](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms) documents the new scope.
 
 ## Bing Webmaster Tools
 
@@ -687,7 +691,7 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 6, 2026
+Updated December 29, 2026
 
 
 ---
@@ -754,7 +758,7 @@ Updated October 6, 2026
 ---
 
 Source: https://christopherabraham.com/services/ai-search/
-Updated: 2026-12-08
+Updated: 2026-12-29
 
 # AEO and GEO consulting for companies and agencies
 
@@ -795,13 +799,13 @@ An llms.txt file that summarizes your site and links to clean Markdown versions 
 
 ## The first month
 
-The first month produces a baseline and a ranked list of fixes. I start with access: the site or its repository, Google [Search Console](https://gerriscorp.com/services/search-console/) as an owner, Google Analytics, and Bing Webmaster Tools. I crawl the whole site with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), including a JavaScript rendering pass, and check redirects, broken pages, sitemaps, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and what crawlers receive in the first HTML response. Search Console and Bing show which AI-related queries and referrals already exist.
+The first month produces a baseline and a ranked list of fixes. I start with access: the site or its repository, Google [Search Console](https://gerriscorp.com/services/search-console/) as an owner, Google Analytics, and Bing Webmaster Tools. I crawl the whole site with [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), including a JavaScript rendering pass, and check redirects, broken pages, sitemaps, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and what crawlers receive in the first HTML response. I export eligible AI-specific Google observations and read Bing citation reports to establish what the providers themselves disclose. Referrals are a different metric, checked in analytics.
 
 At the same time I run the question set across the assistants and record who gets named, who gets cited, and what each answer says about you. By the end of the month you have the baseline, the gaps between what the assistants say and what is true, and the fixes in order of payoff, written so a developer can act on them.
 
 ## Measuring it
 
-I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. One run proves little on its own, for the reason given in my [FAQ](https://christopherabraham.com/faq/): repeated panels disagree with themselves too often for a single reading to count as evidence. Alongside that: AI assistant referrals in GA4 and Bing's AI performance reporting.
+I measure AI visibility with a fixed set of questions your buyers ask, run every month on the same assistants. Each run records share of voice (the share of answers that name you), your position among the names, the tone of what is said, the sources each answer cites, and every factual claim made about you, checked against the truth. The citation gaps, meaning sources that cite your competitors and leave you out, become the outreach list. One run proves little on its own, for the reason given in my [FAQ](https://christopherabraham.com/faq/): repeated panels disagree with themselves too often for a single reading to count as evidence. I supplement the saved answers with identifiable assistant referrals and platform-owned reporting: Google's dedicated AI clicks and impressions, its query-group impression-share ranges where offered, and Microsoft's AI citations and topic opportunities. One report does not stand in for another.
 
 My own baseline from October 2026: named in every answer that asked about me by name, and in none of the open hiring questions. That is the gap I am closing, and I report it the same way to clients.
 
@@ -825,7 +829,7 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated December 8, 2026
+Updated December 29, 2026
 
 
 ---
@@ -5209,11 +5213,11 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/ai-share-of-voice/
-Updated: 2026-10-14
+Updated: 2026-12-29
 
 # How to measure your share of voice in AI answers
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 14, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 14, 2026 · Updated December 29, 2026
 
 Share of voice in AI answers is the share of relevant questions where an assistant names you, measured against the competitors it names instead. You get a number you can track by asking the same set of buyer questions every month, with web search turned on, and recording four things from every answer: who it names, where you rank among them, the tone toward you, and the sources it cites. I run this on my own name, and the first run told me more than a year of guessing would have.
 
@@ -5254,7 +5258,9 @@ The names that appear when you are absent tell you what the assistants are worki
 
 An API call with web search is close to what a person sees in the assistant's app, and the two are not identical. The app adds memory, personalization, and the user's location. Google says [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode use different models and techniques, so their answers and links vary between the two features as well. Report the trend across runs, name the engine and the date on every figure, and keep the raw answers so anyone can check a number against the words behind it.
 
-Bing Webmaster Tools now reports citations of your pages in Copilot answers, and Search Console includes AI features in its performance data. Use both beside the question set: they count what actually happened on those platforms, and the question set shows what you would see if you asked.
+By December 2026 the owner of a verified Google property can examine impressions, clicks and click-through rate in its generative AI reports. The observations cover AI Overviews and AI Mode together on Search, with separate Discover reporting. The ordinary Performance report still contains that activity, so adding the AI numbers to the ordinary ones would overcount it.
+
+Where the new Insights card is available, AI question groups have their own impression-share bands. The Search Analytics API can also return the AI portion with `scope` set to `generativeAi`. Individual query rows and average positions are not available for that scope. Bing's AI Performance dashboard supplies its own citation and retrieval-query observations. Keep each measure in the unit its provider defines. Neither vendor describes how individual assistants spell your name, characterize the work, or choose between your business and an alternative. The repeated question panel does.
 
 ## Where I fit
 
@@ -5281,7 +5287,9 @@ If you'd rather have this done than do it yourself, it's exactly the work I do f
 Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/freelancers/chrisjabraham).
 
 ## Sources
-- [Google Search Central: AI features and your website (updated December 10, 2025)](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central: Generative AI features optimization](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- [Google Search Console reporting December 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+- [Google Search Console API December 2026](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
 - [Anthropic: Claude API pricing, web search tool](https://platform.claude.com/docs/en/about-claude/pricing)
 - [OpenAI: Web search tool guide](https://developers.openai.com/api/docs/guides/tools-web-search)
 - [Microsoft Bing: AI visibility insights in Bing Webmaster Tools](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)
@@ -5465,11 +5473,11 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/guides/glossary/
-Updated: 2026-12-08
+Updated: 2026-12-29
 
 # Glossary of SEO and AI search terms
 
-By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 8, 2026
+By [Christopher Abraham](https://christopherabraham.com/about/) · Published October 6, 2026 · Updated December 29, 2026
 
 The vocabulary of search and AI visibility, one or two sentences per term. Every entry carries an anchor, so a link can point straight at the definition you need. To find every page that discusses a term, use the [index](https://christopherabraham.com/site-index/).
 
@@ -5722,11 +5730,17 @@ Google's spam policy against publishing many pages mainly to manipulate rankings
 **Schema markup**
 Structured data written in the Schema.org vocabulary to spell out the people, organizations, places, and products on a page.
 
+**Search AI impression share**
+The fraction of Google-generated Search responses for a semantically related group of queries that contain a link to your property. Google displays ranges for eligible groups rather than exact percentages. See [AI visibility measurement](https://christopherabraham.com/guides/ai-share-of-voice/).
+
+**Search Analytics generative AI scope**
+A selectable request scope in the Search Console API for clicks, impressions and CTR attributed to supported AI features, with page and other supported dimensions but no individual query rows or average position.
+
 **Search Console**
 Google's free owner dashboard: clicks and impressions, index status, Core Web Vitals, and alerts about problems it detects.
 
 **Search Generative AI**
-A Search Console setting that decides whether a property's data appears in Google's reporting for generative AI features. Owners choose Include or Exclude per property; the setting governs reporting, not whether the site can be cited.
+The property-level inclusion control for use of a site's links and content in Google's supported Search generative AI experiences. Exclusion also prevents grounding from the property's content, but does not alter eligibility for ordinary Search results.
 
 **Search intent**
 What a searcher is trying to get done: learn something, reach a known site, compare sellers, or buy. A page that answers a different intent than the query carries rarely ranks for it, however well it is built.
@@ -7985,7 +7999,7 @@ Prefer to hire through Upwork? I'm [Top Rated there too](https://www.upwork.com/
 ---
 
 Source: https://christopherabraham.com/services/ai-visibility/
-Updated: 2026-12-08
+Updated: 2026-12-29
 
 # AI visibility: what the answer engines say about your business, and how to change it
 
@@ -8012,6 +8026,8 @@ Changes I can make directly, I make. Anything inside your developer's codebase r
 ### 3. AI Presence, Measured
 
 Answers move. A competitor publishes, a directory updates, and the assistant that recommended you in March names somebody else by June. Each month I rerun your search set across ChatGPT, Perplexity, and Google AI Overviews and send a short written report: what moved, what the answers say now, and the next fix. Measurement is arranged in conversation, once I know your search set: [book a thirty minute call](https://calendly.com/chrisabraham/30) to set it up.
+
+For accounts with sufficient data and verified access, the monthly record now also includes Google's dedicated Search generative AI metrics, Bing's page citation and grounding-query data, and topic opportunities. I keep those separate from recommendation frequency in the repeated prompt series and from actual business inquiries. That makes an increase in one measure meaningful without disguising a decline in another.
 
 ## Where it's already running
 - A fireworks retailer with several locations: a baseline, then monthly measurement across ChatGPT, Perplexity, Google Search, and Maps.
@@ -8043,7 +8059,7 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated December 8, 2026
+Updated December 29, 2026
 
 
 ---
@@ -12665,8 +12681,9 @@ People are listed surname first. Cross-references point to related headings. For
 - Bing Places, [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/), [Business Name Change](https://christopherabraham.com/guides/business-name-change/), **[Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/)**
   - import from Google, [Apple and Bing Listings](https://christopherabraham.com/guides/apple-and-bing-listings/)
 
-- Bing Webmaster Tools, [Services](https://christopherabraham.com/services/), [SEO Audit](https://christopherabraham.com/services/seo-audit/), [Indexing](https://christopherabraham.com/services/indexing/), **[Search Console](https://christopherabraham.com/services/search-console/)**, [Migrations](https://christopherabraham.com/services/migrations/), [AI Search](https://christopherabraham.com/services/ai-search/), [Podcast Website SEO](https://christopherabraham.com/services/podcast-website/), [SEO Retainer](https://christopherabraham.com/services/seo-retainer/), [XML Sitemaps](https://christopherabraham.com/guides/xml-sitemaps/), [Indexing Audit](https://christopherabraham.com/services/indexing-audit/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/)
+- Bing Webmaster Tools, [Services](https://christopherabraham.com/services/), [SEO Audit](https://christopherabraham.com/services/seo-audit/), [Indexing](https://christopherabraham.com/services/indexing/), **[Search Console](https://christopherabraham.com/services/search-console/)**, [Migrations](https://christopherabraham.com/services/migrations/), [AI Search](https://christopherabraham.com/services/ai-search/), [Podcast Website SEO](https://christopherabraham.com/services/podcast-website/), [SEO Retainer](https://christopherabraham.com/services/seo-retainer/), [XML Sitemaps](https://christopherabraham.com/guides/xml-sitemaps/), [Indexing Audit](https://christopherabraham.com/services/indexing-audit/), [Why Google Won't Index Your Site](https://christopherabraham.com/guides/why-google-wont-index-your-site/), [Is Your Site in Bing](https://christopherabraham.com/guides/is-your-site-in-bing/)
   - AI Performance report, [SEO News Sources](https://christopherabraham.com/guides/seo-news-sources/), [AI Share of Voice](https://christopherabraham.com/guides/ai-share-of-voice/)
+  - checking whether a site is indexed, [Is Your Site in Bing](https://christopherabraham.com/guides/is-your-site-in-bing/)
 
 - Bingbot, [JavaScript SEO](https://christopherabraham.com/services/javascript-seo/), [Site Speed](https://christopherabraham.com/services/site-speed/), [AI Search](https://christopherabraham.com/services/ai-search/), [AI Search Checklist](https://christopherabraham.com/guides/ai-search-checklist/)
 - Bitbucket, [SEO in Your Repository](https://christopherabraham.com/guides/seo-in-your-repository/)

@@ -1,6 +1,6 @@
 > A fixed-price audit of what Google AI Overviews, ChatGPT, Perplexity, and Gemini say about your business, a sprint to fix the sources, and monthly checks.
 >
-> Source: https://christopherabraham.com/services/ai-visibility/ · Updated 2026-12-08 · By Christopher Abraham
+> Source: https://christopherabraham.com/services/ai-visibility/ · Updated 2026-12-29 · By Christopher Abraham
 
 # AI visibility: what the answer engines say about your business, and how to change it
 
@@ -27,6 +27,8 @@ Changes I can make directly, I make. Anything inside your developer's codebase r
 ### 3. AI Presence, Measured
 
 Answers move. A competitor publishes, a directory updates, and the assistant that recommended you in March names somebody else by June. Each month I rerun your search set across ChatGPT, Perplexity, and Google AI Overviews and send a short written report: what moved, what the answers say now, and the next fix. Measurement is arranged in conversation, once I know your search set: [book a thirty minute call](https://calendly.com/chrisabraham/30) to set it up.
+
+For accounts with sufficient data and verified access, the monthly record now also includes Google's dedicated Search generative AI metrics, Bing's page citation and grounding-query data, and topic opportunities. I keep those separate from recommendation frequency in the repeated prompt series and from actual business inquiries. That makes an increase in one measure meaningful without disguising a decline in another.
 
 ## Where it's already running
 - A fireworks retailer with several locations: a baseline, then monthly measurement across ChatGPT, Perplexity, Google Search, and Maps.
@@ -58,4 +60,4 @@ Every engagement starts with a conversation about your site and what you need. P
 
 [Book a 30 minute call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated December 8, 2026
+Updated December 29, 2026
