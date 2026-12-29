@@ -492,7 +492,7 @@ PERSON = {
     "image": {"@type": "ImageObject", "url": SITE + "christopher-abraham.jpg", "width": 225, "height": 225,
               "caption": "Christopher Abraham, SEO consultant"},
     "url": SITE, "jobTitle": "SEO consultant", "worksFor": {"@id": SITE + "#service-business"},
-    "description": "Christopher Abraham is an independent SEO consultant in South Arlington, Virginia, building websites since 1994 and doing SEO since 1998.",
+    "description": "Chris Abraham, also published as Christopher Abraham, is a technical SEO and AI search consultant in South Arlington, Virginia, and the founder of Gerris. He has built websites since 1994 and practiced SEO since 1998. His master record is christopherabraham.com/about/.",
     "alumniOf": [{"@type": "CollegeOrUniversity", "name": "The George Washington University",
                   "sameAs": "https://en.wikipedia.org/wiki/George_Washington_University"},
                  {"@type": "CollegeOrUniversity", "name": "University of East Anglia",
@@ -555,6 +555,8 @@ def schema(p):
             "keywords": p["keywords"], "about": [{"@type": "Thing", "name": k} for k in p["kw"]],
             "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lead"]},
             "potentialAction": {"@type": "ReadAction", "target": p["url"]}}
+    if p["path"] == "about/":  # the master record: every site in the fleet points its Person @id here
+        page["mainEntity"] = {"@id": AUTHOR}
     graph = [WEBSITE, ORG, PERSON, HOME, page]
     if p["path"]:
         page["breadcrumb"] = {"@id": p["url"] + "#breadcrumb"}
