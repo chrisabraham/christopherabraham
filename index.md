@@ -1,6 +1,6 @@
 > Christopher Abraham is a senior SEO consultant: technical SEO, AI search visibility, Google Business Profile casework, and git based website repair.
 >
-> Source: https://christopherabraham.com/ · Updated 2026-12-22 · By Christopher Abraham
+> Source: https://christopherabraham.com/ · Updated 2026-12-29 · By Christopher Abraham
 
 # Senior SEO help, from the person who does the work
 
@@ -13,6 +13,8 @@ I know those fundamentals cold because I've been practicing them a long time: I 
 Three lines of work fill most weeks. Business Profile casework: suspensions, failed appeals, and verification loops for local businesses whose listings carry their phone traffic. Git based website stewardship: sites that live in repositories, repaired in the code and shipped as commits a client can read. And AI search visibility: what the answer engines say about a business, measured question by question and corrected at the sources those engines read. The full statement sits on my [capabilities page](https://christopherabraham.com/capabilities/), and the rules behind the casework are collected on the [compliance page](https://christopherabraham.com/compliance/).
 
 My approach is platform agnostic: I choose the tool to suit the task and verify what it produces.
+
+This site is where you hire me as an individual consultant. My firm, [Gerris](https://gerriscorp.com/), runs two specialist practices of its own: [Gerris AI](https://gerris.ai/) for visibility in AI search, and [Gerris.io](https://gerris.io/) for repairing websites that live in a Git repository.
 
 ## Problems I solve
 - **Traffic dropped and nobody knows why.** A [technical SEO audit](https://christopherabraham.com/services/seo-audit/) that ends with a cause, evidence, and a ranked list of fixes.
@@ -36,12 +38,11 @@ The complete list, including [schema markup](https://christopherabraham.com/serv
 
 ## My Upwork record
 
-Most clients find me as [Christopher A. on Upwork](https://www.upwork.com/freelancers/chrisjabraham), where every job, hour, and rating is on the record. Figures as of November 2026:
+Most clients find me as [Christopher A. on Upwork](https://www.upwork.com/freelancers/chrisjabraham), where every job, hour, and rating is on the record. Figures as of December 2026:
 | Job Success | 100% |
 | Badge | Top Rated |
-| Total earnings | $200K+ |
-| Jobs | 132 |
-| Hours | 4,155 |
+| Total earnings | $300K+ |
+| Jobs | 146 |
 | Usual reply time | 4 to 8 hours |
 
 >
@@ -88,4 +89,4 @@ Send me your site's address and a sentence about what's wrong. Email [cja@well.c
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 22, 2026
+Updated December 29, 2026

@@ -1,10 +1,10 @@
 > Christopher Abraham is an SEO consultant in Arlington, VA, working on AI search, rendering forensics, and modern stacks, with SEO experience dating to 1998.
 >
-> Source: https://christopherabraham.com/about/ · Updated 2026-12-22 · By Christopher Abraham
+> Source: https://christopherabraham.com/about/ · Updated 2026-12-29 · By Christopher Abraham
 
 # About Christopher Abraham
 
-I'm an independent SEO consultant in Arlington, Virginia, across the Potomac from Washington, DC. I've called the DC area home since college, and I take clients across the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand.
+I'm an independent SEO consultant in South Arlington, Virginia, across the Potomac from Washington, DC. I've called the DC area home since college, and I take clients across the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand.
 
 ## What I'm working on now
 - Testing how AI assistants describe businesses and people, and fixing what they get wrong.
@@ -18,10 +18,10 @@ I'm an independent SEO consultant in Arlington, Virginia, across the Potomac fro
 ## The short version
 | Full name | Christopher James Abraham |
 | Role | Independent SEO consultant |
-| Based in | Arlington, Virginia 22204, United States |
+| Based in | South Arlington, Virginia 22204, United States |
 | Specialties | Technical SEO audits, indexing, JavaScript SEO, Core Web Vitals, Cloudflare, migrations and 301 redirects, schema markup, AI search (GEO and AEO), WordPress, ecommerce, local SEO, and Umbraco and Next.js development |
 | Timeline | Web development since 1994, SEO since 1998, blogging since 1999 |
-| Upwork | [Christopher A.](https://www.upwork.com/freelancers/chrisjabraham): Top Rated, 100% Job Success, $200K+ earned, 132 jobs, 4,155 hours (as of November 2026); [client reviews](https://christopherabraham.com/about/reviews/) |
+| Upwork | [Christopher A.](https://www.upwork.com/freelancers/chrisjabraham): Top Rated, 100% Job Success, $300K+ earned, 146 jobs (as of December 2026); [client reviews](https://christopherabraham.com/about/reviews/) |
 | Education | BA in American Literature, The George Washington University; a year at the University of East Anglia in Norwich, England; French at the University of Hawaiʻi at Mānoa; German to level A2 at the Goethe-Institut |
 | CV | [Full CV and résumé](https://gerris.ai/about/cv/), with a PDF, for contract and full-time roles |
 | Email | [cja@well.com](mailto:cja@well.com) |
@@ -36,7 +36,7 @@ In the agency years I was the technology strategist at New Media Strategies, one
 
 A word about New Media Strategies, because it shaped everything after. I was employee number 13 there, from 2002 to 2006, in an open-plan former newsroom in a Rosslyn tower, back when word-of-mouth marketing meant joining online communities and becoming a real, contributing member of them for months before a client's name ever came up. The firm grew past 120 people and trained every new hire, me included, as if it were a discretion bootcamp. In 2002 I helped develop the practice that became online reputation management, which I've done in one form or another ever since. I've written the whole story up, tongue firmly in cheek, as ["I was a teenage Russian troll."](https://www.linkedin.com/pulse/i-teenage-russian-troll-chris-abraham) I was neither a teenager nor Russian. And yes, working under a nom de guerre is an old habit.
 
-I'm proud to work alongside two firms: as a digital strategist with [Meritus Media](https://meritusmedia.com/), a digital PR and marketing agency, where search, Google Business Profile, and reputation work sit beside the PR, and as a business partner at [Stainless Communications](https://stainlesscommunications.com/), a senior-led brand, PR, web, and growth firm.
+I'm proud to work alongside [Meritus Media](https://meritusmedia.com/) as a digital strategist. Meritus is a digital PR and marketing agency, where search, Google Business Profile, and reputation work sit beside the PR.
 
 My independent practice runs mostly through Upwork and centers on the technical end of search: why a page isn't indexed, why a template hides content from the crawler, why a migration lost traffic, and how a business shows up when someone asks an AI assistant about it.
 
@@ -81,7 +81,7 @@ For the technical inventory, every skill with the case study that proves it, see
 - [My Upwork profile](https://www.upwork.com/freelancers/chrisjabraham), with job history and client feedback.
 - [My LinkedIn profile](https://www.linkedin.com/in/chrisabraham).
 - [My CV](https://gerris.ai/about/cv/), the full career record kept current on Gerris AI.
-- [Gerris Corp](https://gerriscorp.com/), my consultancy since 2012, for reputation management, influencer marketing, and SEO.
+- [Gerris](https://gerriscorp.com/), my consultancy since 2012, for reputation management, influencer marketing, and SEO.
 - [Case studies](https://christopherabraham.com/case-studies/), written up with the evidence and anonymized.
 - [Guides](https://christopherabraham.com/guides/) that show how I think about indexing, audits, schema, and AI search.
 - [My GitHub](https://github.com/chrisabraham), where my open-source tools live, including [connectsaver](https://github.com/chrisabraham/connectsaver), a read-only Claude Code plugin that triages my Upwork feed and drafts pitches in my voice.
@@ -90,4 +90,4 @@ For the technical inventory, every skill with the case study that proves it, see
 
 If this page was useful, read this next: [SEO services](https://christopherabraham.com/services/).
 
-Updated December 22, 2026
+Updated December 29, 2026

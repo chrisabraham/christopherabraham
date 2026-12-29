@@ -1,6 +1,6 @@
 > Upwork client reviews of my schema, audit, local, and migration work, plus recommendations from colleagues, clients, and students, quoted as written.
 >
-> Source: https://christopherabraham.com/about/reviews/ · Updated 2026-11-05 · By Christopher Abraham
+> Source: https://christopherabraham.com/about/reviews/ · Updated 2026-12-29 · By Christopher Abraham
 
 # What clients and colleagues say about my work
 
@@ -8,7 +8,7 @@ The first set of quotes comes from the public work history on [my Upwork profile
 
 ## The record behind the quotes
 
-As of November 2026 the profile shows 132 jobs, 4,155 hours, more than $200K earned, a 100% Job Success Score, and the Top Rated badge. Upwork also tallies the endorsements clients tick when a contract ends. Here they are as the profile counts them:
+As of December 2026 the profile shows 146 jobs, more than $300K earned, a 100% Job Success Score, and the Top Rated badge. Upwork also tallies the endorsements clients tick when a contract ends. Here they are as the profile counts them:
 | Endorsement | Times given |
 | --- | --- |
 | Committed to Quality | 16 |
@@ -274,4 +274,4 @@ Reviews you can't verify are worth little, and my guide to [hiring an SEO on Upw
 
 If this page was useful, read this next: [Off the clock](https://christopherabraham.com/about/off-the-clock/).
 
-Updated November 5, 2026
+Updated December 29, 2026

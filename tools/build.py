@@ -150,12 +150,30 @@ LINKEDIN = "https://www.linkedin.com/in/chrisabraham"
 YOUTUBE = "https://www.youtube.com/@ChrisAbrahamShow"  # The Chris Abraham Show on YouTube
 GBP = "https://share.google/xZ98ksFq3nhO2OvuF"  # Google Business Profile "Chris Abraham" (verified)
 # Profiles and bylines published as Chris Abraham: the same person, for search engines and AI.
-PROFILES = [UPWORK, LINKEDIN, YOUTUBE, "https://chrisabraham.com/", "https://gerris.ai/", "https://gerris.io/",
-            "https://gerriscorp.com/", "https://thechrisabrahamshow.com/", "https://objectivedailynews.com/",
+# One sameAs list for Chris Abraham on every site in the fleet (Kay, Dec 29, 2026: "Unify and fix everything").
+# Hill Mole and Substack stay off this site by the island rule; the other sites carry them too.
+PROFILES = ["https://chrisabraham.com/",
+            "https://christopherabraham.com/",
+            "https://gerriscorp.com/",
+            "https://gerris.ai/",
+            "https://gerris.io/",
+            "https://gerrisgbp.com/",
+            "https://chrisabraham.net/",
+            "https://thechrisabrahamshow.com/",
+            "https://objectivedailynews.com/",
+            "https://www.linkedin.com/in/chrisabraham",
+            "https://x.com/chrisabraham",
+            "https://github.com/chrisabraham",
+            "https://www.upwork.com/freelancers/chrisjabraham",
+            "https://www.youtube.com/@ChrisAbrahamShow",
+            "https://www.youtube.com/chrisabraham",
+            "https://mastodon.social/@chrisa",
+            "https://www.reddit.com/user/chrisabraham/",
+            "https://muckrack.com/chrisabraham",
+            "https://www.huffpost.com/author/chris-abraham",
             "https://biznology.com/author/chrisabraham/",
-            "https://www.huffpost.com/author/chris-abraham", "https://muckrack.com/chrisabraham",
-            "https://rheingold.com/Associates/team_abraham.html", "https://www.reddit.com/user/chrisabraham/", "https://mastodon.social/@chrisa",
-            "https://adage.com/author/chris-abraham/1797", "https://chrisabraham.net/"]
+            "https://rheingold.com/Associates/team_abraham.html",
+            "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20"]
 
 
 
@@ -449,7 +467,7 @@ AREA_SERVED = ([{"@type": "City", "name": "Arlington, Virginia"}, {"@type": "Cit
                + ["Worldwide"])
 ADDRESS = {"@type": "PostalAddress", "addressLocality": "Arlington", "addressRegion": "VA", "postalCode": "22204",
            "addressCountry": "US"}
-HOME = {"@type": "Place", "@id": SITE + "#place", "name": "Arlington, Virginia",
+HOME = {"@type": "Place", "@id": SITE + "#place", "name": "South Arlington, Virginia",
         "address": ADDRESS, "geo": {"@type": "GeoCoordinates", "latitude": 38.86, "longitude": -77.10},
         "containedInPlace": {"@type": "AdministrativeArea", "name": "Arlington County, Virginia",
                              "containedInPlace": {"@type": "State", "name": "Virginia"}}}
@@ -469,12 +487,12 @@ ORG = {
     "publishingPrinciples": SITE + "about/editorial-policy/",
 }
 PERSON = {
-    "@type": "Person", "@id": AUTHOR, "name": "Christopher Abraham", "givenName": "Christopher",
-    "additionalName": "James", "familyName": "Abraham", "alternateName": ["Christopher James Abraham", "Chris Abraham"],
+    "@type": "Person", "@id": AUTHOR, "name": "Chris Abraham", "givenName": "Christopher",
+    "additionalName": "James", "familyName": "Abraham", "alternateName": ["Christopher Abraham", "Christopher James Abraham"],
     "image": {"@type": "ImageObject", "url": SITE + "christopher-abraham.jpg", "width": 225, "height": 225,
               "caption": "Christopher Abraham, SEO consultant"},
     "url": SITE, "jobTitle": "SEO consultant", "worksFor": {"@id": SITE + "#service-business"},
-    "description": "Christopher Abraham is an independent SEO consultant in Arlington, Virginia, building websites since 1994 and doing SEO since 1998.",
+    "description": "Christopher Abraham is an independent SEO consultant in South Arlington, Virginia, building websites since 1994 and doing SEO since 1998.",
     "alumniOf": [{"@type": "CollegeOrUniversity", "name": "The George Washington University",
                   "sameAs": "https://en.wikipedia.org/wiki/George_Washington_University"},
                  {"@type": "CollegeOrUniversity", "name": "University of East Anglia",
@@ -483,14 +501,15 @@ PERSON = {
                  {"@type": "EducationalOrganization", "name": "Goethe-Institut"},
                  {"@type": "HighSchool", "name": "Saint Louis School, Honolulu"},
                  {"@type": "ElementarySchool", "name": "Aliamanu Elementary School, Honolulu"}],
-    "affiliation": [{"@type": "Organization", "@id": "https://gerriscorp.com/#org", "name": "Gerris Corp", "url": "https://gerriscorp.com/",
-                     "description": "Chris Abraham's consultancy for online reputation management, influencer marketing, and SEO, Arlington, Virginia, founded 2012"},
+    "affiliation": [{"@type": "Organization", "@id": "https://gerriscorp.com/#org", "name": "Gerris", "legalName": "Gerris Corp", "url": "https://gerriscorp.com/",
+                     "foundingDate": "2012",
+                     "description": "Chris Abraham's consultancy for technical SEO, AI search, reputation management, and Google Business Profile work, South Arlington, Virginia, founded 2012"},
                     {"@type": "Organization", "@id": "https://gerris.ai/#organization", "name": "Gerris AI", "url": "https://gerris.ai/",
-                     "description": "The AI search visibility practice of Gerris Corp"},
+                     "description": "The AI search visibility practice of Gerris", "parentOrganization": {"@id": "https://gerriscorp.com/#org"}},
+                    {"@type": "Organization", "@id": "https://gerris.io/#organization", "name": "Gerris.io", "url": "https://gerris.io/",
+                     "description": "The Gerris practice that repairs websites living in code repositories", "parentOrganization": {"@id": "https://gerriscorp.com/#org"}},
                     {"@type": "Organization", "name": "Meritus Media", "url": "https://meritusmedia.com/",
-                     "description": "Digital PR and marketing agency"},
-                    {"@type": "Organization", "name": "Stainless Communications", "url": "https://stainlesscommunications.com/",
-                     "description": "Senior-led brand, PR, web, and growth firm"}],
+                     "description": "Digital PR and marketing agency"}],
     "memberOf": [{"@type": "Organization", "name": "Naval Lodge No. 4, F.A.A.M.", "description": "Masonic lodge on Capitol Hill, Washington, DC, chartered 1805"},
                  {"@type": "Organization", "name": "Scottish Rite of Freemasonry, Southern Jurisdiction", "description": "32nd degree"},
                  {"@type": "Organization", "name": "Phi Kappa Psi, DC Alpha chapter", "description": "Founding father"},
@@ -846,7 +865,7 @@ def render(p):
 <footer class="site-footer">
   <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="{CALENDLY}">Book a call</a>&nbsp;· <a href="{UPWORK}">Hire me on Upwork</a>&nbsp;· <a href="{LINKEDIN}">LinkedIn</a>&nbsp;· <a href="{YOUTUBE}">YouTube</a></p>
   <p>© {TODAY[:4]} Christopher Abraham, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}about/editorial-policy/">How I write</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}about/colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a></p>
-  <p>My other sites: <a href="https://gerriscorp.com/">Gerris Corp</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://gerris.io/">Gerris.io</a>, repo-native website operations&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
+  <p>My other sites: <a href="https://gerriscorp.com/">Gerris</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://gerris.io/">Gerris.io</a>, repo-native website operations&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
   <p>Unless a page says otherwise, everything I wrote or made here is free to reuse under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit me and link&nbsp;back.</p>
   <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
