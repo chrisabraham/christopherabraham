@@ -48,7 +48,6 @@ This page is the master record of who I am, what I do, and how my sites fit toge
 | 2007 | Co-founded Abraham Harrison with Mark Harrison, serving as president and COO. |
 | 2008 | Introduced by Advertising Age as one of its DigitalNext bloggers. |
 | 2012 | Founded Gerris. That January, Forbes contributor Haydn Shaughnessy ranked me 33rd among the top 50 social media power influencers. |
-| 2019 | Launched The Chris Abraham Show, my podcast. |
 | 2025 | Joined Meritus Media as a digital strategist. |
 | 2026 | Opened this site and two Gerris practices: Gerris AI for AI search visibility and Gerris.io for websites that live in code repositories. |
 
@@ -91,7 +90,7 @@ I studied literature, French, and German, I captained my high school speech and 
 
 Most people know me as Chris, and nearly two decades of my bylines carry that name. I am not the Canadian theatre director of the same name. These are all me:
 - [gerriscorp.com](https://gerriscorp.com/), [gerris.ai](https://gerris.ai/), [gerris.io](https://gerris.io/), and [gerrisgbp.com](https://gerrisgbp.com/), the sites of my firm, Gerris.
-- [chrisabraham.net](https://chrisabraham.net/), my weblog, and [The Chris Abraham Show](https://thechrisabrahamshow.com/), my podcast since 2019.
+- [chrisabraham.net](https://chrisabraham.net/), my weblog.
 - [GitHub](https://github.com/chrisabraham), [X](https://x.com/chrisabraham), [Mastodon](https://mastodon.social/@chrisa), and [YouTube](https://www.youtube.com/chrisabraham), all as chrisabraham or close to it.
 - [Upwork](https://www.upwork.com/freelancers/chrisjabraham), where I appear as Christopher A.
 - [chrisabraham.com](https://chrisabraham.com/), my personal site and archive since the early 2000s, built on Plone.
