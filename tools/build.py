@@ -46,7 +46,7 @@ LIVE = True
 SITE = "https://christopherabraham.com/"
 PREVIEW_BASE = "/christopherabraham/"
 TABS = [("", "Home"), ("services/", "Services"), ("guides/", "Guides"), ("case-studies/", "Case Studies"),
-        ("about/", "About"), ("hire-me/", "Hire Me"), ("contact/", "Contact")]
+        ("about/", "About"), ("hire-me/", "Hire Me"), ("paid-consultation/", "Paid Consultation"), ("contact/", "Contact")]
 FILES = ["index", "guides/seasonal-local-seo",
          "services/index",
          "services/sitewide-technical-seo", "services/seo-audit", "services/indexing", "services/javascript-seo", "services/site-speed",
@@ -62,7 +62,7 @@ FILES = ["index", "guides/seasonal-local-seo",
          "case-studies/event-app-links", "case-studies/headless-local", "case-studies/clinic-migration",
          "case-studies/shopify-cleanup", "case-studies/card-price-index", "case-studies/plugin-outage",
          "case-studies/closet-locations", "case-studies/profile-reinstated", "case-studies/training-gym", "case-studies/recruiting-answers", "case-studies/ai-visibility-baseline", "case-studies/podcast-site", "case-studies/movable-type-novel", "case-studies/squarespace-titles-headings", "case-studies/sitemap-consolidation", "case-studies/dog-training-alt-text", "case-studies/super-size-me-counter-campaign",
-         "about", "about/skills", "about/off-the-clock", "about/editorial-policy", "about/colophon", "hire-me", "faq", "contact", "book", "privacy", "family"]
+         "about", "about/skills", "about/off-the-clock", "about/editorial-policy", "about/colophon", "hire-me", "faq", "contact", "book", "paid-consultation", "privacy", "family"]
 SERVICE_GROUPS = [
     ("Technical SEO", ["services/sitewide-technical-seo/", "services/seo-audit/", "services/indexing/", "services/javascript-seo/", "services/site-speed/",
                        "services/search-console/", "services/migrations/"]),
