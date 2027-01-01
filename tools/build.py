@@ -62,7 +62,7 @@ FILES = ["index", "guides/seasonal-local-seo",
          "case-studies/event-app-links", "case-studies/headless-local", "case-studies/clinic-migration",
          "case-studies/shopify-cleanup", "case-studies/card-price-index", "case-studies/plugin-outage",
          "case-studies/closet-locations", "case-studies/profile-reinstated", "case-studies/training-gym", "case-studies/recruiting-answers", "case-studies/ai-visibility-baseline", "case-studies/podcast-site", "case-studies/movable-type-novel", "case-studies/squarespace-titles-headings", "case-studies/sitemap-consolidation", "case-studies/dog-training-alt-text", "case-studies/super-size-me-counter-campaign",
-         "about", "about/skills", "about/off-the-clock", "about/editorial-policy", "about/colophon", "hire-me", "faq", "contact", "privacy"]
+         "about", "about/skills", "about/off-the-clock", "about/editorial-policy", "about/colophon", "hire-me", "faq", "contact", "privacy", "family"]
 SERVICE_GROUPS = [
     ("Technical SEO", ["services/sitewide-technical-seo/", "services/seo-audit/", "services/indexing/", "services/javascript-seo/", "services/site-speed/",
                        "services/search-console/", "services/migrations/"]),
@@ -269,7 +269,7 @@ def site_map_body():
            'Search engines read the same list in <a href="{root}sitemap.xml">sitemap.xml</a>, and AI tools in '
            '<a href="{root}llms.txt">llms.txt</a>.</p>',
            '<h2>Main pages</h2>', '<ul>']
-    out += [li(by_path[x]) for x in ["", "services/", "guides/", "case-studies/", "about/", "hire-me/", "faq/", "contact/", "privacy/"]]
+    out += [li(by_path[x]) for x in ["", "services/", "guides/", "case-studies/", "about/", "hire-me/", "faq/", "contact/", "family/", "privacy/"]]
     out.append('  <li><a href="{root}site-index/">Index</a>: every person, tool, platform, and topic on the site, A to Z, with links to the pages that cover each one.</li>')
     out.append('</ul>')
     for title, paths in SERVICE_GROUPS:
@@ -793,7 +793,7 @@ def render(p):
     nav = "\n".join(
         f'    <li><a href="{(r + path) or "./"}"{(" aria-current=" + chr(34) + ("page" if path == p["path"] else "true") + chr(34)) if path == p["tab"] else ""}>{label}</a></li>'
         for path, label in TABS)
-    nav += '\n    <li><a href="https://abrahamseo.com/family/">Family</a></li>'  # the fleet family page
+    nav += '\n    <li><a href="' + (r + 'family/') + '"' + (' aria-current="page"' if p["path"] == "family/" else '') + '>Family</a></li>'  # this site's own family page
     crumbs = ""
     if p["path"] and p["tab"] != p["path"] and p["tab"] in by_path:
         crumbs = ('\n<nav class="crumbs" aria-label="Breadcrumb"><ol>'
