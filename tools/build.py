@@ -139,7 +139,7 @@ FILES += ["guides/out-of-stock-products"]
 MIN_WORDS = {"guide": 700, "service": 450, "case": 250, "page": 250}
 TODAY = datetime.date.today().isoformat()
 os.chdir(os.path.join(os.path.dirname(__file__), ".."))
-AUTHOR = SITE + "#person"
+AUTHOR = "https://abrahamseo.com/#person"  # one canonical Person @id across the fleet (Dec 31, 2026)
 # Contact details: the only ones the site publishes. Change EMAIL here to switch every page.
 EMAIL = "cja@well.com"
 PHONE = "+1 202-352-5051"
@@ -152,24 +152,28 @@ GBP = "https://share.google/xZ98ksFq3nhO2OvuF"  # Google Business Profile "Chris
 # Profiles and bylines published as Chris Abraham: the same person, for search engines and AI.
 # One sameAs list for Chris Abraham on every site in the fleet (Kay, Dec 29, 2026: "Unify and fix everything").
 # Hill Mole and Substack stay off this site by the island rule; the other sites carry them too.
-PROFILES = ["https://chrisabraham.com/",
-            "https://christopherabraham.com/",
-            "https://gerriscorp.com/",
+PROFILES = ["https://christopherabraham.com/",
             "https://gerris.ai/",
+            "https://gerriscorp.com/",
             "https://gerris.io/",
             "https://gerrisgbp.com/",
             "https://chrisabraham.net/",
-            "https://objectivedailynews.com/",
+            "https://thechrisabrahamshow.com/",
+            "https://chrisabraham.com/",
+            "https://www.upwork.com/freelancers/chrisjabraham",
             "https://www.linkedin.com/in/chrisabraham",
+            "https://www.youtube.com/@ChrisAbrahamShow",
+            "https://biznology.com/author/chrisabraham/",
+            "https://www.huffpost.com/author/chris-abraham",
+            "https://muckrack.com/chrisabraham",
+            "https://www.reddit.com/user/chrisabraham/",
+            "https://mastodon.social/@chrisa",
+            "https://adage.com/author/chris-abraham/1797",
+            "https://share.google/xZ98ksFq3nhO2OvuF",
+            "https://objectivedailynews.com/",
             "https://x.com/chrisabraham",
             "https://github.com/chrisabraham",
-            "https://www.upwork.com/freelancers/chrisjabraham",
             "https://www.youtube.com/chrisabraham",
-            "https://mastodon.social/@chrisa",
-            "https://www.reddit.com/user/chrisabraham/",
-            "https://muckrack.com/chrisabraham",
-            "https://www.huffpost.com/author/chris-abraham",
-            "https://biznology.com/author/chrisabraham/",
             "https://rheingold.com/Associates/team_abraham.html",
             "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20"]
 
@@ -789,6 +793,7 @@ def render(p):
     nav = "\n".join(
         f'    <li><a href="{(r + path) or "./"}"{(" aria-current=" + chr(34) + ("page" if path == p["path"] else "true") + chr(34)) if path == p["tab"] else ""}>{label}</a></li>'
         for path, label in TABS)
+    nav += '\n    <li><a href="https://abrahamseo.com/family/">Family</a></li>'  # the fleet family page
     crumbs = ""
     if p["path"] and p["tab"] != p["path"] and p["tab"] in by_path:
         crumbs = ('\n<nav class="crumbs" aria-label="Breadcrumb"><ol>'
