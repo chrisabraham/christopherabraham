@@ -62,7 +62,7 @@ FILES = ["index", "guides/seasonal-local-seo",
          "case-studies/event-app-links", "case-studies/headless-local", "case-studies/clinic-migration",
          "case-studies/shopify-cleanup", "case-studies/card-price-index", "case-studies/plugin-outage",
          "case-studies/closet-locations", "case-studies/profile-reinstated", "case-studies/training-gym", "case-studies/recruiting-answers", "case-studies/ai-visibility-baseline", "case-studies/podcast-site", "case-studies/movable-type-novel", "case-studies/squarespace-titles-headings", "case-studies/sitemap-consolidation", "case-studies/dog-training-alt-text", "case-studies/super-size-me-counter-campaign",
-         "about", "about/skills", "about/off-the-clock", "about/editorial-policy", "about/colophon", "hire-me", "faq", "contact", "privacy", "family"]
+         "about", "about/skills", "about/off-the-clock", "about/editorial-policy", "about/colophon", "hire-me", "faq", "contact", "book", "privacy", "family"]
 SERVICE_GROUPS = [
     ("Technical SEO", ["services/sitewide-technical-seo/", "services/seo-audit/", "services/indexing/", "services/javascript-seo/", "services/site-speed/",
                        "services/search-console/", "services/migrations/"]),
@@ -868,7 +868,7 @@ def render(p):
 {body_html(p)}
 </main>
 <footer class="site-footer">
-  <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="{CALENDLY}">Book a call</a>&nbsp;· <a href="{UPWORK}">Hire me on Upwork</a>&nbsp;· <a href="{LINKEDIN}">LinkedIn</a>&nbsp;· <a href="{YOUTUBE}">YouTube</a></p>
+  <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="{r}book/">Book a call</a>&nbsp;· <a href="{UPWORK}">Hire me on Upwork</a>&nbsp;· <a href="{LINKEDIN}">LinkedIn</a>&nbsp;· <a href="{YOUTUBE}">YouTube</a></p>
   <p>© {TODAY[:4]} Christopher Abraham, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}about/editorial-policy/">How I write</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}about/colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a></p>
   <p>My other sites: <a href="https://gerriscorp.com/">Gerris</a>, reputation, influencer marketing, and SEO&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>, AI search visibility&nbsp;· <a href="https://gerris.io/">Gerris.io</a>, repo-native website operations&nbsp;· <a href="https://chrisabraham.net/">my weblog</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
   <p>Unless a page says otherwise, everything I wrote or made here is free to reuse under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit me and link&nbsp;back.</p>
